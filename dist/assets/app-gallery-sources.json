@@ -1,0 +1,32 @@
+[
+  {
+    "image": "assets/app-fashion-reference.jpg",
+    "name": "Fashion shopping",
+    "width": 736,
+    "height": 552
+  },
+  {
+    "image": "assets/app-logistics.jpg",
+    "name": "Delivery & tracking",
+    "width": 735,
+    "height": 549
+  },
+  {
+    "image": "assets/app-finance.jpg",
+    "name": "Personal finance",
+    "width": 1199,
+    "height": 901
+  },
+  {
+    "image": "assets/app-flights.jpg",
+    "name": "Flight booking",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "image": "assets/app-sneakers.jpg",
+    "name": "Sneaker shopping",
+    "width": 1200,
+    "height": 900
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "type": "theme",
+    "slug": "astra",
+    "label": "Astra",
+    "image": "assets/expertise-images/theme-astra.jpg",
+    "url": "https://wordpress.org/themes/astra/",
+    "source": "https://ts.w.org/wp-content/themes/astra/screenshot.jpg?ver=4.14.1"
+  },
+  {
+    "type": "theme",
+    "slug": "blocksy",
+    "label": "Blocksy",
+    "image": "assets/expertise-images/theme-blocksy.jpg",
+    "url": "https://wordpress.org/themes/blocksy/",
+    "source": "https://ts.w.org/wp-content/themes/blocksy/screenshot.jpg?ver=2.1.60"
+  },
+  {
+    "type": "theme",
+    "slug": "kadence",
+    "label": "Kadence",
+    "image": "assets/expertise-images/theme-kadence.jpg",
+    "url": "https://wordpress.org/themes/kadence/",
+    "source": "https://ts.w.org/wp-content/themes/kadence/screenshot.png?ver=1.5.2"
+  },
+  {
+    "type": "theme",
+    "slug": "generatepress",
+    "label": "GeneratePress",
+    "image": "assets/expertise-images/theme-generatepress.jpg",
+    "url": "https://wordpress.org/themes/generatepress/",
+    "source": "https://ts.w.org/wp-content/themes/generatepress/screenshot.png?ver=3.6.1"
+  },
+  {
+    "type": "theme",
+    "slug": "neve",
+    "label": "Neve",
+    "image": "assets/expertise-images/theme-neve.jpg",
+    "url": "https://wordpress.org/themes/neve/",
+    "source": "https://ts.w.org/wp-content/themes/neve/screenshot.png?ver=4.2.17"
+  },
+  {
+    "type": "theme",
+    "slug": "oceanwp",
+    "label": "OceanWP",
+    "image": "assets/expertise-images/theme-oceanwp.jpg",
+    "url": "https://wordpress.org/themes/oceanwp/",
+    "source": "https://ts.w.org/wp-content/themes/oceanwp/screenshot.png?ver=4.2.8"
+  },
+  {
+    "type": "theme",
+    "slug": "hello-elementor",
+    "label": "Hello Elementor",
+    "image": "assets/expertise-images/theme-hello-elementor.jpg",
+    "url": "https://wordpress.org/themes/hello-elementor/",
+    "source": "https://ts.w.org/wp-content/themes/hello-elementor/screenshot.png?ver=3.5.1"
+  },
+  {
+    "type": "theme",
+    "slug": "twentytwentyfive",
+    "label": "Twenty Twenty-Five",
+    "image": "assets/expertise-images/theme-twentytwentyfive.jpg",
+    "url": "https://wordpress.org/themes/twentytwentyfive/",
+    "source": "https://ts.w.org/wp-content/themes/twentytwentyfive/screenshot.png?ver=1.5"
+  },
+  {
+    "type": "ai",
+    "slug": "rag",
+    "url": "https://www.langchain.com",
+    "source": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a907b277587adb77be09e34_Website%20preview%20.png",
+    "image": "assets/expertise-images/rag.png"
+  },
+  {
+    "type": "ai",
+    "slug": "automation",
+    "url": "https://n8n.io",
+    "source": "https://n8niostorageaccount.blob.core.windows.net/n8nio-strapi-blobs-prod/assets/og_image_website_3_afd66761a9.png",
+    "image": "assets/expertise-images/automation.png"
+  },
+  {
+    "type": "ai",
+    "slug": "voice",
+    "url": "https://elevenlabs.io/agents",
+    "source": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xwcen4uv3-Convo%20AI%20OG.webp",
+    "image": "assets/expertise-images/voice.webp"
+  },
+  {
+    "type": "ai",
+    "slug": "chatbots",
+    "url": "https://flowiseai.com",
+    "source": "https://remarkable-smakager-ddb2b7.netlify.app/opengraph-image.png?9ccfc0cd89ea0cda",
+    "image": "assets/expertise-images/chatbots.png"
+  },
+  {
+    "type": "ai",
+    "slug": "models",
+    "url": "https://huggingface.co",
+    "source": "https://huggingface.co/front/thumbnails/v2-2.png",
+    "image": "assets/expertise-images/models.png"
+  },
+  {
+    "type": "ai",
+    "slug": "search",
+    "url": "https://qdrant.tech",
+    "source": "https://qdrant.tech/images/social_preview.png",
+    "image": "assets/expertise-images/search.png"
+  },
+  {
+    "type": "ai",
+    "slug": "analytics",
+    "url": "https://www.metabase.com",
+    "source": "https://cdn.metabase.com/images/opengraph/home-og.webp",
+    "image": "assets/expertise-images/analytics.webp"
+  },
+  {
+    "type": "ai",
+    "slug": "agents",
+    "url": "https://www.langchain.com/langgraph",
+    "source": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a905274663537b8f4c327c8_Website%20preview-LangGraph%20product%20page.png",
+    "image": "assets/expertise-images/agents.png"
+  },
+  {
+    "type": "style",
+    "slug": "glass",
+    "source": "https://github.com/heypoom/glassmorphic-ui",
+    "image": "assets/expertise-images/glass-reference.png"
+  },
+  {
+    "type": "style",
+    "slug": "retro",
+    "source": "https://neobrutalism.com",
+    "image": "assets/expertise-images/retro-reference.png"
+  }
+]
