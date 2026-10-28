@@ -2747,57 +2747,68 @@ export default function Page() {
               <span>05 / THE PEOPLE BEHIND THE BUILD</span>
               <span>GO CONNECTIVO</span>
             </div>
-            <div className="studio-layout">
+            <div className="studio-layout studio-plan-layout">
               <div className="studio-copy">
                 <span className="studio-small">
-                  DIFFERENT DISCIPLINES. SHARED DIRECTION.
+                  ONE TEAM. FROM IDEA TO LAUNCH.
                 </span>
                 <h2>
-                  THINK
+                  YOU BRING THE IDEA.
                   <br />
-                  CLEARLY.
-                  <br />
-                  <em>
-                    BUILD
-                    <br />
-                    TOGETHER.
-                  </em>
+                  <em>WE BUILD WHAT’S NEXT.</em>
                 </h2>
                 <p>
-                  Designers and engineers in the same conversation. From the
-                  first question to the final detail, we connect ideas with the
-                  people who bring them to life.
+                  We turn business needs into websites, apps and connected
+                  systems. Design and development work together, so the
+                  experience you approve is the experience we build.
                 </p>
                 <a className="design-link" href="/studio">
-                  INSIDE THE STUDIO <span>↗</span>
+                  MEET YOUR DIGITAL TEAM <span>↗</span>
                 </a>
               </div>
-              <div className="studio-composition studio-emblem">
-                <div className="emblem-grid" aria-hidden="true" />
-                <div className="emblem-label">
-                  <span>THE CONNECTIVO WAY</span>
-                  <span>↗</span>
+              <div className="studio-delivery">
+                <div className="delivery-heading">
+                  <span>WHAT WORKING TOGETHER LOOKS LIKE</span>
+                  <b>↗</b>
                 </div>
-                <div className="emblem-rings" aria-hidden="true">
-                  <i />
-                  <i />
-                  <i />
-                  <strong>
-                    c<span>↗</span>
-                  </strong>
-                </div>
-                <span className="emblem-node node-one">01 / THINK</span>
-                <span className="emblem-node node-two">02 / MAKE</span>
-                <span className="emblem-node node-three">03 / CONNECT</span>
-                <div className="emblem-bottom">
-                  <span>
-                    GOOD QUESTIONS.
-                    <br />
-                    GREAT BUILDS.
-                  </span>
-                  <span>
-                    +<br />+
-                  </span>
+                <ol className="delivery-steps">
+                  <li>
+                    <span className="delivery-number">01</span>
+                    <div>
+                      <h3>A clear plan.</h3>
+                      <p>
+                        We define the problem, the people using it and the first
+                        milestone.
+                      </p>
+                      <small>Scope · User journeys · Priorities</small>
+                    </div>
+                  </li>
+                  <li>
+                    <span className="delivery-number">02</span>
+                    <div>
+                      <h3>Design you can explore.</h3>
+                      <p>
+                        Review the screens and interactions before development
+                        begins.
+                      </p>
+                      <small>Visual direction · UI / UX · Prototype</small>
+                    </div>
+                  </li>
+                  <li>
+                    <span className="delivery-number">03</span>
+                    <div>
+                      <h3>A product ready to use.</h3>
+                      <p>
+                        We build, connect and test the details, then help you
+                        launch.
+                      </p>
+                      <small>Development · Testing · Handover</small>
+                    </div>
+                  </li>
+                </ol>
+                <div className="delivery-note">
+                  <span className="delivery-dot" /> Clear milestones. Shared
+                  feedback. One connected team.
                 </div>
               </div>
             </div>
