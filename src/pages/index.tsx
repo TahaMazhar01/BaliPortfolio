@@ -2808,10 +2808,55 @@ export default function Page() {
                     className={"service-card-art art-" + card.shape}
                     aria-hidden="true"
                   >
-                    <i />
-                    <i />
-                    <i />
-                    <i />
+                    <svg
+                      viewBox="0 0 240 112"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    >
+                      {card.shape === "plan" ? (
+                        <>
+                          <rect x="42" y="10" width="156" height="94" rx="8" />
+                          <rect
+                            x="88"
+                            y="4"
+                            width="64"
+                            height="16"
+                            rx="5"
+                            fill="var(--visual-bg)"
+                          />
+                          <path d="m58 39 5 5 10-12m-15 31 5 5 10-12m-15 31 5 5 10-12M87 40h90M87 64h69M87 88h82" />
+                        </>
+                      ) : card.shape === "design" ? (
+                        <>
+                          <rect x="20" y="10" width="178" height="92" rx="7" />
+                          <path d="M20 29h178M29 20h4m7 0h4m7 0h4" />
+                          <rect x="32" y="41" width="49" height="49" rx="4" />
+                          <path d="M93 46h83M93 57h60M93 70h43" />
+                          <rect
+                            x="151"
+                            y="51"
+                            width="65"
+                            height="57"
+                            rx="5"
+                            fill="var(--visual-bg)"
+                          />
+                          <path d="m169 68 25 12-13 4-6 12z" />
+                        </>
+                      ) : (
+                        <>
+                          <rect x="20" y="13" width="136" height="86" rx="7" />
+                          <path d="M20 32h136m-103 17-12 13 12 13m47-26 12 13-12 13M83 45 70 79" />
+                          <circle
+                            cx="183"
+                            cy="63"
+                            r="36"
+                            fill="var(--visual-bg)"
+                          />
+                          <path d="m164 62 13 13 26-27M168 109h30" />
+                        </>
+                      )}
+                    </svg>
                   </div>
                 </article>
               ))}

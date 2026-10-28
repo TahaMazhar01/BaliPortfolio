@@ -21,3 +21,6 @@ const initializeSectionEntrance=()=>{
  document.addEventListener('focusin',e=>{groups.filter(g=>g.el.contains(e.target)).forEach(g=>play(g))});requestAnimationFrame(start);
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initializeSectionEntrance,{once:true});else initializeSectionEntrance();
+
+// Replay the studio cards when the section re-enters the viewport.
+(()=>{const section=document.querySelector('#home-studio');if(!section)return;const cards=[...section.querySelectorAll('.studio-service-card')];const reduce=matchMedia('(prefers-reduced-motion:reduce)');let active=false,animations=[];new IntersectionObserver(entries=>{const shown=entries[0].isIntersecting;if(shown&&!active){animations.forEach(a=>a.cancel());if(!reduce.matches&&!document.body.classList.contains('motion-paused'))animations=cards.map((card,i)=>card.animate([{opacity:0,transform:'translateX('+ (i%2?70:-70) +'px)'},{opacity:1,transform:'translateX(0)'}],{duration:850,delay:i*140,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}));}active=shown;},{threshold:.18}).observe(section);reduce.addEventListener('change',()=>{if(reduce.matches)animations.forEach(a=>a.cancel())});})();
