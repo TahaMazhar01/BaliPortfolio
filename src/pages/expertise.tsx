@@ -1365,31 +1365,7 @@ export default function Page() {
                 </h2>
                 <p>
                   A connected collection of platforms, frameworks and services.
-                  Turn the sphere to explore, or find a tool by name.
-                </p>
-                <label htmlFor="sphere-search">FIND A TOOL</label>
-                <input
-                  id="sphere-search"
-                  type="search"
-                  placeholder="Search MySQL, React, AI…"
-                  autoComplete="off"
-                />
-                <label htmlFor="sphere-picker">EXPLORE THE COLLECTION</label>
-                <select id="sphere-picker" aria-label="Choose a tool">
-                  <option>Loading tools…</option>
-                </select>
-                <div className="sphere-selected" aria-live="polite">
-                  <img alt="" width={44} height={44} />
-                  <div>
-                    <strong />
-                    <p />
-                    <a target="_blank" rel="noopener noreferrer">
-                      Visit official site ↗
-                    </a>
-                  </div>
-                </div>
-                <p className="sphere-count" aria-live="polite">
-                  Loading collection…
+                  Turn the sphere and tap a logo to explore.
                 </p>
               </div>
               <div className="sphere-interaction">

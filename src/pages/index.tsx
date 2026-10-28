@@ -2747,81 +2747,74 @@ export default function Page() {
               <span>05 / THE PEOPLE BEHIND THE BUILD</span>
               <span>GO CONNECTIVO</span>
             </div>
-            <div className="studio-layout studio-plan-layout">
-              <div className="studio-copy">
+            <div className="studio-card-intro">
+              <div>
                 <span className="studio-small">
                   ONE TEAM. FROM IDEA TO LAUNCH.
                 </span>
                 <h2>
-                  YOU BRING THE IDEA.
+                  YOUR IDEA.
                   <br />
-                  <em>WE BUILD WHAT’S NEXT.</em>
+                  <em>OUR NEXT BUILD.</em>
                 </h2>
+              </div>
+              <div>
                 <p>
-                  We turn business needs into websites, apps and connected
-                  systems. Design and development work together, so the
-                  experience you approve is the experience we build.
+                  From the first conversation to a product people can use.
+                  Here’s how we bring your website, app or connected system to
+                  life.
                 </p>
                 <a className="design-link" href="/studio">
                   MEET YOUR DIGITAL TEAM <span>↗</span>
                 </a>
               </div>
-              <div className="studio-delivery">
-                <div className="delivery-heading">
-                  <span>WHAT WORKING TOGETHER LOOKS LIKE</span>
-                  <b>↗</b>
-                </div>
-                <ol className="delivery-steps">
-                  <li>
-                    <span className="delivery-number">01</span>
-                    <div>
-                      <h3>A clear plan.</h3>
-                      <p>
-                        We define the problem, the people using it and the first
-                        milestone.
-                      </p>
-                      <small>Scope · User journeys · Priorities</small>
-                    </div>
-                  </li>
-                  <li>
-                    <span className="delivery-number">02</span>
-                    <div>
-                      <h3>Design you can explore.</h3>
-                      <p>
-                        Review the screens and interactions before development
-                        begins.
-                      </p>
-                      <small>Visual direction · UI / UX · Prototype</small>
-                    </div>
-                  </li>
-                  <li>
-                    <span className="delivery-number">03</span>
-                    <div>
-                      <h3>A product ready to use.</h3>
-                      <p>
-                        We build, connect and test the details, then help you
-                        launch.
-                      </p>
-                      <small>Development · Testing · Handover</small>
-                    </div>
-                  </li>
-                </ol>
-                <div className="delivery-note">
-                  <span className="delivery-dot" /> Clear milestones. Shared
-                  feedback. One connected team.
-                </div>
-              </div>
             </div>
-            <div className="studio-principles">
-              <span>
-                <b>01</b> Clear conversations
-              </span>
-              <span>
-                <b>02</b> Connected thinking
-              </span>
-              <span>
-                <b>03</b> Care in the details
-              </span>
+            <div className="studio-service-cards">
+              {[
+                {
+                  number: "01",
+                  title: "A clear plan.",
+                  text: "Define the problem, understand your users and agree on the first milestone.",
+                  tag: "SCOPE / USER JOURNEYS",
+                  shape: "plan",
+                },
+                {
+                  number: "02",
+                  title: "Design you can explore.",
+                  text: "See the screens and try the interactions before development begins.",
+                  tag: "UI / UX / PROTOTYPE",
+                  shape: "design",
+                },
+                {
+                  number: "03",
+                  title: "Ready for the real world.",
+                  text: "Build, connect and test your product. Launch with a clear handover.",
+                  tag: "BUILD / TEST / LAUNCH",
+                  shape: "build",
+                },
+              ].map((card) => (
+                <article
+                  className={"studio-service-card card-" + card.shape}
+                  key={card.number}
+                >
+                  <div className="service-card-top">
+                    <span>{card.number}</span>
+                    <span aria-hidden="true">↗</span>
+                  </div>
+                  <h3>{card.title}</h3>
+                  <p>{card.text}</p>
+                  <small>{card.tag}</small>
+                  <div
+                    className={"service-card-art art-" + card.shape}
+                    aria-hidden="true"
+                  >
+                    <i />
+                    <i />
+                    <i />
+                    <i />
+                  </div>
+                </article>
+              ))}
             </div>
           </section>
           <section
