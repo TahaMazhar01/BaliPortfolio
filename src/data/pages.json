@@ -1,0 +1,310 @@
+{
+  "contact": {
+    "title": "Start a project — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "expertise": {
+    "title": "Our expertise — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/technology.css",
+      "/assets/page-stack.css",
+      "/assets/expertise-library.css",
+      "/assets/site-type.css",
+      "/assets/gallery-sphere.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js",
+      "/assets/technology.js",
+      "/assets/expertise-library.js",
+      "/assets/tool-sphere.js"
+    ]
+  },
+  "index": {
+    "title": "Ideas into motion — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "home-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/screenshot-intro.css",
+      "/assets/technology.css",
+      "/assets/product-showcase.css",
+      "/assets/image-stream.css",
+      "/assets/page-stack.css",
+      "/assets/home-editorial.css",
+      "/assets/testimonials-marquee.css",
+      "/assets/site-type.css",
+      "/assets/gallery-sphere.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js",
+      "/assets/screenshot-intro.js",
+      "/assets/technology.js",
+      "/assets/product-showcase.js",
+      "/assets/image-stream.js",
+      "/assets/testimonials-marquee.js",
+      "/assets/web-gallery.js",
+      "/assets/app-gallery.js",
+      "/assets/ai-studio.js"
+    ]
+  },
+  "project-frontier": {
+    "title": "Frontier Bot — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-hrms": {
+    "title": "BaliTech HRMS — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-safequote": {
+    "title": "The Safe Quote — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-schedio": {
+    "title": "Schedio — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-school": {
+    "title": "School CRM — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "studio": {
+    "title": "Inside the studio — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "work": {
+    "title": "Selected work — Go Connectivo",
+    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "bodyClass": "inner-page work-cinema-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/work-cinema.css",
+      "/assets/image-stream.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/tilted-work.css",
+      "/assets/responsive-layout.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js",
+      "/assets/work-cinema.js",
+      "/assets/image-stream.js",
+      "/assets/work-pin.js",
+      "/assets/tilted-work.js"
+    ]
+  }
+}

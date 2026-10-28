@@ -1,0 +1,5 @@
+(()=>{const section=document.querySelector('.bali-workspace');if(!section)return;const reduced=matchMedia('(prefers-reduced-motion:reduce)');let frame=null,visible=false;
+function update(){frame=null;const r=section.getBoundingClientRect(),paused=reduced.matches||document.body.classList.contains('motion-paused');const p=Math.max(-1,Math.min(1,(r.top+r.height/2-innerHeight/2)/innerHeight));section.style.setProperty('--workspace-y',(paused?0:p*(innerWidth<700?8:25))+'px')}
+function schedule(){if(frame===null&&visible&&!document.hidden)frame=requestAnimationFrame(update)}
+new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;section.classList.toggle('workspace-visible',visible);schedule()},{rootMargin:'50px'}).observe(section);
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduced.addEventListener('change',schedule);document.addEventListener('connectivo:motion',schedule);document.addEventListener('visibilitychange',()=>{section.classList.toggle('workspace-visible',visible&&!document.hidden);schedule()});})();

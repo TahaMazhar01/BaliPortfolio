@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Sarah Mitchell",
+    "handle": "Product Designer",
+    "description": "The attention to detail is incredible. Every interaction feels polished and intentional. My clients are always impressed with the final results.",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-1.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "David Chen",
+    "handle": "Frontend Developer",
+    "description": "Best component library I've used. Clean code, great performance, and the documentation actually makes sense. Saved me weeks of development time.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-2.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Maria Santos",
+    "handle": "Creative Director",
+    "description": "Finally found a tool that bridges the gap between design and development. The animations are smooth and the customization options are endless.",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-3.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "James Anderson",
+    "handle": "Full Stack Engineer",
+    "description": "Integration was seamless. No bloat, no unnecessary dependencies. Just clean, performant components that work exactly as expected.",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-4.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Priya Sharma",
+    "handle": "UI/UX Designer",
+    "description": "The design system is thoughtfully crafted. Every component feels cohesive and the accessibility features are built-in from the start.",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-5.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Alex Turner",
+    "handle": "Tech Lead",
+    "description": "Our team productivity doubled after switching. The components are reliable, well-tested, and the support has been exceptional.",
+    "image": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-6.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Emma Williams",
+    "handle": "Startup Founder",
+    "description": "Helped us launch our MVP in record time. The quality is top-notch and it scales beautifully as our product grows.",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-7.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Ryan Martinez",
+    "handle": "Software Architect",
+    "description": "Impressed by the architecture. The components are modular, maintainable, and integrate perfectly with our existing tech stack.",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=160&h=160&fit=crop&crop=faces&q=80&auto=format",
+    "local": "assets/review-portraits/portrait-8.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Olivia Brooks",
+    "handle": "Product Manager",
+    "image": "https://images.unsplash.com/photo-1767611033966-f5f7b9b348d7?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "The details make a difference. A clear structure and thoughtful interactions give the whole experience a sense of purpose.",
+    "source": "https://unsplash.com/photos/DAVi-fYTsXM",
+    "photographer": "Margaret Young",
+    "local": "assets/review-portraits/portrait-9.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Nora Bennett",
+    "handle": "Design Lead",
+    "image": "https://images.unsplash.com/photo-1699899657680-421c2c2d5064?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "A clean interface makes everyday tasks feel easier. The experience is simple to understand and comfortable to use.",
+    "source": "https://unsplash.com/photos/VzusBjHlKM8",
+    "photographer": "Giorgio Trovato",
+    "local": "assets/review-portraits/portrait-10.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Ella Cole",
+    "handle": "Creative Strategist",
+    "image": "https://images.unsplash.com/photo-1764971591006-b6eb67a8f0cb?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "The visual direction feels consistent from the first screen to the last. Everything belongs to the same story.",
+    "source": "https://unsplash.com/photos/ij6JGuYzCd4",
+    "photographer": "Devin Santiago",
+    "local": "assets/review-portraits/portrait-11.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Lucas Reed",
+    "handle": "Founder",
+    "image": "https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "What stands out is the balance between character and clarity. The design is expressive without getting in the way.",
+    "source": "https://unsplash.com/photos/p5BoBF0XJUA",
+    "photographer": "Willian Souza",
+    "local": "assets/review-portraits/portrait-12.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Danielle Hayes",
+    "handle": "Product Lead",
+    "image": "https://images.unsplash.com/photo-1758600587839-56ba05596c69?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "The workflow feels connected. Moving between tasks is natural, and important information is easy to find.",
+    "source": "https://unsplash.com/photos/s3aDHKxHZSc",
+    "photographer": "Vitaly Gariev",
+    "local": "assets/review-portraits/portrait-13.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Oliver Grant",
+    "handle": "Engineering Lead",
+    "image": "https://images.unsplash.com/photo-1705645930353-0e335311ef20?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "Thoughtful components and clear navigation make a strong foundation for a product that can grow.",
+    "source": "https://unsplash.com/photos/zNxOw2JFNKs",
+    "photographer": "Danny Postma",
+    "local": "assets/review-portraits/portrait-14.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Samantha Parker",
+    "handle": "Brand Designer",
+    "image": "https://images.unsplash.com/photo-1765005204227-bf58bcdd4449?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "Small touches bring the design to life. The motion supports the content and makes the experience feel considered.",
+    "source": "https://unsplash.com/photos/8Cbk_IGBoQU",
+    "photographer": "Joecalih",
+    "local": "assets/review-portraits/portrait-15.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Mason Ellis",
+    "handle": "UX Researcher",
+    "image": "https://images.unsplash.com/photo-1595211877493-41a4e5f236b3?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "The layout puts the right information in front of you. It is easy to follow, even on a smaller screen.",
+    "source": "https://unsplash.com/photos/Ft4p5E9HjTQ",
+    "photographer": "Ryan Hoffman",
+    "local": "assets/review-portraits/portrait-16.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Sophie Morgan",
+    "handle": "Marketing Lead",
+    "image": "https://images.unsplash.com/photo-1611432579699-484f7990b127?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "There is a clear sense of direction throughout. Typography, spacing and interactions all work together.",
+    "source": "https://unsplash.com/photos/WYE2UhXsU1Y",
+    "photographer": "alex starnes",
+    "local": "assets/review-portraits/portrait-17.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  },
+  {
+    "name": "Chloe Walker",
+    "handle": "Studio Director",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=160&h=160&fit=crop&crop=faces&q=85&auto=format",
+    "description": "A focused approach to the experience helps turn a complex idea into something people can understand.",
+    "source": "https://unsplash.com/photos/QXevDflbl8A",
+    "photographer": "Štefan Štefančík",
+    "local": "assets/review-portraits/portrait-18.jpg",
+    "license": "https://unsplash.com/license",
+    "usage": "Stock photo with fictional demo identity; not a customer endorsement."
+  }
+]

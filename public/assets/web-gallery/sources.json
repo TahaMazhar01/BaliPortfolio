@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Haven",
+    "image": "assets/web-gallery/user-haven.jpg",
+    "width": 735,
+    "height": 544,
+    "providedBy": "User",
+    "sha256": "d37ac5bbd11b499e729aaebf8c52e3f999248ac1a8d1e47a0cdc965a0cfdfee6"
+  },
+  {
+    "name": "Railroad",
+    "image": "assets/web-gallery/user-railroad.jpg",
+    "width": 1200,
+    "height": 776,
+    "providedBy": "User",
+    "sha256": "df671ce51a8f4e7df62fc3ed2bf146dffc8e4d49bf78db6e20cc1db61ad7c1dc"
+  },
+  {
+    "name": "Hydraoo",
+    "image": "assets/web-gallery/user-hydraoo.jpg",
+    "width": 736,
+    "height": 460,
+    "providedBy": "User",
+    "sha256": "d8a8ca94fc9a1b3b476fea49ac4682075d0ea99e3af706fd410e11850cb06fee"
+  },
+  {
+    "name": "Padel Social Club",
+    "image": "assets/web-gallery/user-padel.jpg",
+    "width": 1200,
+    "height": 2400,
+    "providedBy": "User",
+    "sha256": "10e8ae411353ebefac7e251ee9ddd1172919a1dd36865853fe30b50ddfc49dcf"
+  },
+  {
+    "name": "LawnBuster",
+    "image": "assets/web-gallery/user-lawn.jpg",
+    "width": 1200,
+    "height": 2400,
+    "providedBy": "User",
+    "sha256": "e06a207beddc15c391b19773a348a369ae5e70adeca5c4cc9d7f50d473382249"
+  },
+  {
+    "name": "BrandLyft",
+    "image": "assets/web-gallery/user-brandlyft.jpg",
+    "width": 1080,
+    "height": 810,
+    "providedBy": "User",
+    "sha256": "59c9c20e87d725f2dd67488e3ded6a30a4eb60e220d0553a98fe895e993683ab"
+  },
+  {
+    "name": "Foods",
+    "image": "assets/web-gallery/user-foods.jpg",
+    "width": 735,
+    "height": 551,
+    "providedBy": "User",
+    "sha256": "5f15b19ec3bf1a62380b44a2c7a243f3ee80e05fdca8df5c362b3acb9bedd8ab"
+  },
+  {
+    "name": "Medical care",
+    "image": "assets/web-gallery/user-medical.jpg",
+    "width": 736,
+    "height": 1328,
+    "providedBy": "User",
+    "sha256": "d2283d11dd5a7fcc422b8892a29f981b4be41719faa5315811b9e9bb0dd3e0c0"
+  },
+  {
+    "name": "Olivia portfolio",
+    "image": "assets/web-gallery/user-olivia.jpg",
+    "width": 1200,
+    "height": 2133,
+    "providedBy": "User",
+    "sha256": "85aee0c822f57323d5ad01608eadc8ac18444251f14e70716349883379aee48d"
+  },
+  {
+    "name": "MK portfolio",
+    "image": "assets/web-gallery/user-mk.jpg",
+    "width": 736,
+    "height": 1307,
+    "providedBy": "User",
+    "sha256": "956d7bc1494113bd298cf022306147da884ce79e045cc4a875da96a73cdeb7f2"
+  },
+  {
+    "name": "Brutal agency",
+    "image": "assets/web-gallery/user-brutal.jpg",
+    "width": 736,
+    "height": 1106,
+    "providedBy": "User",
+    "sha256": "ba8a956c8dce4113114d74f13ad42d77528fed3674a92d6fe1702a0cb9aa0385"
+  },
+  {
+    "name": "Glowora skincare",
+    "image": "assets/web-gallery/user-glowora.jpg",
+    "width": 1055,
+    "height": 1491,
+    "providedBy": "User",
+    "sha256": "23f9ac1c2117ca31152967732824cee4819ffa0b6efa0e04915792997efd41ed"
+  }
+]

@@ -1,0 +1,444 @@
+{
+  "ai": [
+    {
+      "label": "RAG & knowledge",
+      "image": "assets/ai-previews/rag.png",
+      "title": "Answers grounded in your information.",
+      "description": "Connect document collections, retrieve relevant passages and return answers with sources. Useful for internal knowledge assistants, help centres and product documentation.",
+      "tags": [
+        "Document retrieval",
+        "Citations",
+        "Knowledge search"
+      ],
+      "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "link": "Explore platform ↗",
+      "imageAlt": "LangChain / retrieval & generation",
+      "caption": "LangChain / retrieval & generation",
+      "source": "https://github.com/langchain-ai/docs/blob/main/src/images/rag_retrieval_generation.png"
+    },
+    {
+      "label": "AI agents",
+      "image": "assets/ai-previews/agents.png",
+      "title": "Turn a conversation into a useful workflow.",
+      "description": "Plan multi-step tasks, call tools and keep state across a process. Add review points wherever an action needs a person’s decision.",
+      "tags": [
+        "Tool calling",
+        "Stateful flows",
+        "Human review"
+      ],
+      "url": "https://www.langchain.com/langgraph",
+      "link": "Explore platform ↗",
+      "imageAlt": "LangGraph / agent studio",
+      "caption": "LangGraph / agent studio",
+      "source": "https://github.com/langchain-ai/docs/blob/main/src/langsmith/images/lg-studio.png"
+    },
+    {
+      "label": "Workflow automation",
+      "image": "assets/ai-previews/automation.png",
+      "title": "Less copying. More connected work.",
+      "description": "Connect forms, CRM records, notifications and back-office systems. Route information through clear triggers, conditions and actions.",
+      "tags": [
+        "n8n / Make",
+        "App integrations",
+        "Event triggers"
+      ],
+      "url": "https://n8n.io",
+      "link": "Explore platform ↗",
+      "imageAlt": "n8n / workflow canvas",
+      "caption": "n8n / workflow canvas",
+      "source": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "label": "Voice AI",
+      "image": "assets/ai-previews/voice.webp",
+      "title": "A natural voice for everyday tasks.",
+      "description": "Build voice assistants for appointment requests, common questions and guided conversations, with a clear route to a human when needed.",
+      "tags": [
+        "Speech to text",
+        "Voice agents",
+        "Call handover"
+      ],
+      "url": "https://elevenlabs.io/agents",
+      "link": "Explore platform ↗",
+      "imageAlt": "LiveKit / voice assistant interface",
+      "caption": "LiveKit / voice assistant interface",
+      "source": "https://github.com/livekit-examples/agent-starter-react"
+    },
+    {
+      "label": "Conversational AI",
+      "image": "assets/ai-previews/chatbots.png",
+      "title": "Help users find their next step.",
+      "description": "Design chat interfaces that answer questions, gather context and connect to business tools, with conversation history and relevant knowledge.",
+      "tags": [
+        "Support assistants",
+        "Lead capture",
+        "Chat interfaces"
+      ],
+      "url": "https://flowiseai.com",
+      "link": "Explore platform ↗",
+      "imageAlt": "Open WebUI / conversation interface",
+      "caption": "Open WebUI / conversation interface",
+      "source": "https://github.com/open-webui/docs"
+    },
+    {
+      "label": "Document intelligence",
+      "image": "assets/ai-previews/documents.png",
+      "title": "Make unstructured information useful.",
+      "description": "Extract, classify and summarize text from documents. Combine model outputs with validation before sending structured results to your systems.",
+      "tags": [
+        "Extraction",
+        "Classification",
+        "Summaries"
+      ],
+      "url": "https://huggingface.co",
+      "link": "Explore platform ↗",
+      "imageAlt": "Docling / document processing",
+      "caption": "Docling / document processing",
+      "source": "https://github.com/docling-project/docling"
+    },
+    {
+      "label": "Semantic search",
+      "image": "assets/ai-previews/search.png",
+      "title": "Find meaning beyond an exact keyword.",
+      "description": "Use embeddings and vector search to surface related content, product matches or relevant documents from a larger collection.",
+      "tags": [
+        "Embeddings",
+        "Vector search",
+        "Recommendations"
+      ],
+      "url": "https://qdrant.tech",
+      "link": "Explore platform ↗",
+      "imageAlt": "Qdrant / vector database console",
+      "caption": "Qdrant / vector database console",
+      "source": "https://qdrant.tech/documentation/web-ui/"
+    },
+    {
+      "label": "Local AI models",
+      "image": "assets/ai-previews/local.png",
+      "title": "Choose where your model runs.",
+      "description": "Explore local inference and open model options when deployment control matters. Model choice depends on the task, hardware and quality requirements.",
+      "tags": [
+        "Ollama",
+        "Open models",
+        "Local inference"
+      ],
+      "url": "https://ollama.com",
+      "link": "Explore platform ↗",
+      "imageAlt": "Ollama / local model chat",
+      "caption": "Ollama / local model chat",
+      "source": "https://ollama.com/blog/new-app"
+    },
+    {
+      "label": "AI evaluation",
+      "image": "assets/ai-previews/evaluation.png",
+      "title": "Measure before you scale.",
+      "description": "Create representative test questions, review retrieval quality and compare model outputs against clear expectations. Track failures as the application evolves.",
+      "tags": [
+        "Test sets",
+        "Trace review",
+        "Quality checks"
+      ],
+      "url": "https://www.langchain.com",
+      "link": "Explore platform ↗",
+      "imageAlt": "Langfuse / execution trace",
+      "caption": "Langfuse / execution trace",
+      "source": "https://github.com/langfuse/langfuse"
+    },
+    {
+      "label": "Data & analytics",
+      "image": "assets/ai-previews/analytics.png",
+      "title": "Bring the important numbers into view.",
+      "description": "Connect data sources and build useful dashboards for operations, sales and product decisions. Start with the questions your team needs answered.",
+      "tags": [
+        "Dashboards",
+        "Reporting",
+        "Connected data"
+      ],
+      "url": "https://www.metabase.com",
+      "link": "Explore platform ↗",
+      "imageAlt": "Metabase / analytics dashboard",
+      "caption": "Metabase / analytics dashboard",
+      "source": "https://github.com/metabase/metabase"
+    }
+  ],
+  "styles": [
+    {
+      "label": "Glassmorphism",
+      "image": "assets/expertise-images/glass-reference.png",
+      "title": "Layered transparency. Clear hierarchy.",
+      "description": "Frosted panels, soft colour and depth for modern product experiences. Keep text contrast strong and use blur as a supporting detail.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "https://github.com/heypoom/glassmorphic-ui",
+      "link": "View style reference ↗",
+      "imageAlt": "Glassmorphic UI open-source demo by heypoom"
+    },
+    {
+      "label": "Retro UI",
+      "image": "assets/expertise-images/retro-reference.png",
+      "title": "A familiar mood with a modern interface.",
+      "description": "Warm paper tones, bold shapes and vintage-inspired type. A direction for expressive brands, portfolios and playful digital experiences.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "https://neobrutalism.com",
+      "link": "View style reference ↗",
+      "imageAlt": "RetroUI / NeoBrutalism official library preview"
+    },
+    {
+      "label": "Neobrutalism",
+      "image": "assets/ui-styles/brutal.svg",
+      "title": "Bold edges. Deliberate contrast.",
+      "description": "Strong outlines, flat colours and offset shadows create a confident interface with direct, visible interactions.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Neobrutalism interface style study"
+    },
+    {
+      "label": "Minimal UI",
+      "image": "assets/ui-styles/minimal.svg",
+      "title": "Only what the experience needs.",
+      "description": "Restrained colours, generous space and precise type make content and navigation the centre of attention.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Minimal UI interface style study"
+    },
+    {
+      "label": "Bento grids",
+      "image": "assets/ui-styles/bento.svg",
+      "title": "Different stories. One connected layout.",
+      "description": "Modular blocks bring product features, media and key details into a varied but consistent composition.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Bento grids interface style study"
+    },
+    {
+      "label": "Dark interfaces",
+      "image": "assets/ui-styles/dark.svg",
+      "title": "Focus through light and contrast.",
+      "description": "Charcoal surfaces, controlled highlights and clear states for dashboards, product sites and immersive digital experiences.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Dark interfaces interface style study"
+    },
+    {
+      "label": "Neumorphism",
+      "image": "assets/ui-styles/soft.svg",
+      "title": "Soft surfaces with a tactile feel.",
+      "description": "Gentle shadows and raised controls give a quiet, physical character. Use distinct labels and states to keep interactions clear.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Neumorphism interface style study"
+    },
+    {
+      "label": "Editorial design",
+      "image": "assets/ui-styles/editorial.svg",
+      "title": "Typography that carries the story.",
+      "description": "Large headlines, strong image placement and a deliberate reading rhythm for studios, publications and content-led brands.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Editorial design interface style study"
+    },
+    {
+      "label": "Gradient & mesh",
+      "image": "assets/ui-styles/mesh.svg",
+      "title": "Colour in motion, with a purpose.",
+      "description": "Layered gradients and atmospheric backgrounds give a product a distinctive tone while keeping content readable.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Gradient & mesh interface style study"
+    },
+    {
+      "label": "Dashboard UI",
+      "image": "assets/ui-styles/dashboard.svg",
+      "title": "Useful information, clearly arranged.",
+      "description": "Navigation, data cards and focused charts help people understand status and complete recurring tasks.",
+      "tags": [
+        "UI direction",
+        "Custom styling",
+        "Responsive design"
+      ],
+      "url": "contact.html",
+      "link": "Discuss this direction ↗",
+      "imageAlt": "Dashboard UI interface style study"
+    }
+  ],
+  "themes": [
+    {
+      "type": "theme",
+      "slug": "astra",
+      "label": "Astra",
+      "image": "assets/expertise-images/theme-astra.jpg",
+      "url": "https://wordpress.org/themes/astra/",
+      "source": "https://ts.w.org/wp-content/themes/astra/screenshot.jpg?ver=4.14.1",
+      "title": "A flexible foundation.",
+      "description": "Build a business site, portfolio or store around Astra and a matching page-building workflow.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Astra official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "blocksy",
+      "label": "Blocksy",
+      "image": "assets/expertise-images/theme-blocksy.jpg",
+      "url": "https://wordpress.org/themes/blocksy/",
+      "source": "https://ts.w.org/wp-content/themes/blocksy/screenshot.jpg?ver=2.1.60",
+      "title": "A versatile content platform.",
+      "description": "A WordPress starting point for business websites, publishing and commerce with flexible layout options.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Blocksy official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "kadence",
+      "label": "Kadence",
+      "image": "assets/expertise-images/theme-kadence.jpg",
+      "url": "https://wordpress.org/themes/kadence/",
+      "source": "https://ts.w.org/wp-content/themes/kadence/screenshot.png?ver=1.5.2",
+      "title": "A structured way to build.",
+      "description": "A theme and block-oriented workflow for content-rich business sites and editable marketing pages.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Kadence official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "generatepress",
+      "label": "GeneratePress",
+      "image": "assets/expertise-images/theme-generatepress.jpg",
+      "url": "https://wordpress.org/themes/generatepress/",
+      "source": "https://ts.w.org/wp-content/themes/generatepress/screenshot.png?ver=3.6.1",
+      "title": "A focused foundation.",
+      "description": "A restrained WordPress base for custom layouts, publishing and performance-conscious projects.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "GeneratePress official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "neve",
+      "label": "Neve",
+      "image": "assets/expertise-images/theme-neve.jpg",
+      "url": "https://wordpress.org/themes/neve/",
+      "source": "https://ts.w.org/wp-content/themes/neve/screenshot.png?ver=4.2.17",
+      "title": "A practical business starting point.",
+      "description": "A flexible WordPress theme for services, portfolios and websites that need straightforward content editing.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Neve official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "oceanwp",
+      "label": "OceanWP",
+      "image": "assets/expertise-images/theme-oceanwp.jpg",
+      "url": "https://wordpress.org/themes/oceanwp/",
+      "source": "https://ts.w.org/wp-content/themes/oceanwp/screenshot.png?ver=4.2.8",
+      "title": "A commerce-ready direction.",
+      "description": "A WordPress theme with options for business sites and WooCommerce stores.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "OceanWP official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "hello-elementor",
+      "label": "Hello Elementor",
+      "image": "assets/expertise-images/theme-hello-elementor.jpg",
+      "url": "https://wordpress.org/themes/hello-elementor/",
+      "source": "https://ts.w.org/wp-content/themes/hello-elementor/screenshot.png?ver=3.5.1",
+      "title": "A canvas for Elementor.",
+      "description": "A minimal theme foundation when the layout and site experience are built with Elementor.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Hello Elementor official theme screenshot"
+    },
+    {
+      "type": "theme",
+      "slug": "twentytwentyfive",
+      "label": "Twenty Twenty-Five",
+      "image": "assets/expertise-images/theme-twentytwentyfive.jpg",
+      "url": "https://wordpress.org/themes/twentytwentyfive/",
+      "source": "https://ts.w.org/wp-content/themes/twentytwentyfive/screenshot.png?ver=1.5",
+      "title": "Native WordPress blocks.",
+      "description": "A block theme for building content-led layouts with the WordPress Site Editor.",
+      "tags": [
+        "WordPress",
+        "Theme preview",
+        "Custom implementation"
+      ],
+      "link": "View official theme ↗",
+      "imageAlt": "Twenty Twenty-Five official theme screenshot"
+    }
+  ]
+}

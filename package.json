@@ -1,0 +1,37 @@
+{
+  "name": "bali-portfolio",
+  "version": "1.0.0",
+  "description": "Go Connectivo portfolio — Next.js, React and TypeScript",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "typecheck": "tsc --noEmit",
+    "test:browser": "node scripts/check-migration.cjs && node scripts/check-interactions.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TahaMazhar01/BaliPortfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TahaMazhar01/BaliPortfolio/issues"
+  },
+  "homepage": "https://github.com/TahaMazhar01/BaliPortfolio#readme",
+  "dependencies": {
+    "next": "^16.4.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.9.10",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

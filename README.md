@@ -1,32 +1,45 @@
-# BaliPortfolio — Go Connectivo
+# Go Connectivo / BaliPortfolio
 
-Responsive multi-page portfolio built with HTML, CSS and JavaScript. The served source lives in `dist/`; no build step is required.
+Next.js 16 + React 19 + TypeScript portfolio. The current application source is **src/** and its local images, fonts, styles and animation scripts are in **public/assets/**.
 
-## Run locally
+## Run
+
+Node.js 20.9+ is required.
 
 ```sh
-python -m http.server 8001 --directory dist
+npm ci
+npm run dev
 ```
 
-Open http://localhost:8001/.
+Open http://localhost:3000. For a production preview:
 
-## Current features
+```sh
+npm run typecheck
+npm run build
+npm start
+```
 
-- Home: Web/App galleries, interactive Automation (default), Knowledge/RAG and Voice AI demos, mixed visual-art corridor and testimonials.
-- Work: curved, sliced-cylinder website gallery and project case studies.
-- Expertise: AI capabilities, visual styles and technology logo sphere.
-- Studio, contact and dedicated project pages.
-- Responsive layouts, motion pause controls and reduced-motion support.
+## Architecture
 
-AI experiences are local illustrative simulations; they do not call live AI services or place calls. Gallery designs and stock portraits are visual references, not claims of client work. User-supplied images and original source metadata are retained in assets. Reference React components in `components/ui/` document the original designs; the running site adapts them to vanilla JavaScript and does not require React.
+- `src/pages/`: 10 prerendered React/TypeScript pages using Next.js Pages Router.
+- `src/components/`: shared header, footer, navigation, project brief and preview dialogs.
+- `src/data/pages.json`: page metadata, original stylesheet order and animation entry points.
+- `src/pages/_document.tsx`: server-rendered body classes and styles to preserve first-paint layout.
+- `src/pages/_app.tsx`: initializes existing GSAP/Canvas/gallery behavior sequentially after hydration.
+- `public/assets/`: original local artwork, CSS, fonts, JS and attribution manifests.
+- `components/ui/`: reference components supplied during design work; not application imports.
+- `dist/`: frozen pre-migration static snapshot for rollback/comparison. Do not edit or deploy it for new changes.
 
-## Main files
+Portfolio links deliberately use full-document navigation. Existing animation modules move DOM nodes and own document-level observers; a fresh document safely releases that state on navigation. Do not switch these links to `next/link` until those modules have explicit mount/unmount cleanup. The portfolio uses Pages Router to retain these document-scoped animations; this is a Next.js application, not a static HTML iframe or HTML injection wrapper. Pages are authored in TSX and shared UI is React components.
 
-- `dist/index.html`, `dist/work.html`, `dist/expertise.html`
-- `dist/assets/product-showcase.css` and `product-showcase.js`
-- `dist/assets/ai-studio.js`
-- `dist/assets/tilted-work.css` and `tilted-work.js`
-- `dist/assets/image-stream.js`
-- `dist/assets/page-stack.css` and `page-stack.js`
+Routes: `/`, `/work`, `/expertise`, `/studio`, `/contact`, and `/project-{schedio,safequote,hrms,frontier,school}`. Old `.html` URLs redirect to their equivalent clean route.
 
-Serve/deploy the `dist` folder. Keep gallery image manifests with their assets.
+## Scope
+
+Design, responsive layouts, animations and current project-brief modal are preserved. AI demos use sample data and do not call a live AI backend. No submissions database, authentication or admin dashboard is implemented yet; those are the next phase. The contact form retains its existing email-brief behavior.
+
+Use a Next.js/Node-capable host (e.g. Vercel or `npm run build` + `npm start`). The previous static `dist/` hosting setup is not the new deployment target.
+
+## Checks
+
+`npm run typecheck` and `npm run build` are required. Browser regression checks are in `scripts/`; run them against a running server. Install a Playwright browser with `npx playwright install chromium` if Chrome is unavailable.

@@ -1,0 +1,642 @@
+[
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "description": "Language model APIs",
+    "url": "https://anthropic.com",
+    "category": "AI & RAG",
+    "hex": "191919",
+    "source": "https://www.anthropic.com",
+    "logo": "assets/tool-logos/anthropic.svg"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "description": "AI assistant and coding",
+    "url": "https://claude.ai",
+    "category": "AI & RAG",
+    "hex": "D97757",
+    "source": "https://claude.ai",
+    "logo": "assets/tool-logos/claude.svg"
+  },
+  {
+    "slug": "googlegemini",
+    "name": "Gemini",
+    "description": "Multimodal AI",
+    "url": "https://gemini.google.com",
+    "category": "AI & RAG",
+    "hex": "8E75B2",
+    "source": "https://gemini.google.com",
+    "logo": "assets/tool-logos/googlegemini.svg"
+  },
+  {
+    "slug": "huggingface",
+    "name": "Hugging Face",
+    "description": "Models and datasets",
+    "url": "https://huggingface.co",
+    "category": "AI & RAG",
+    "hex": "FFD21E",
+    "source": "https://huggingface.co/brand",
+    "logo": "assets/tool-logos/huggingface.svg"
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "description": "Local model runtime",
+    "url": "https://ollama.com",
+    "category": "AI & RAG",
+    "hex": "000000",
+    "source": "https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922",
+    "logo": "assets/tool-logos/ollama.svg"
+  },
+  {
+    "slug": "langchain",
+    "name": "LangChain",
+    "description": "Retrieval and LLM applications",
+    "url": "https://langchain.com",
+    "category": "AI & RAG",
+    "hex": "7FC8FF",
+    "source": "https://www.langchain.com/langchain",
+    "logo": "assets/tool-logos/langchain.svg"
+  },
+  {
+    "slug": "langgraph",
+    "name": "LangGraph",
+    "description": "Stateful agent workflows",
+    "url": "https://langchain.com/langgraph",
+    "category": "AI & RAG",
+    "hex": "7FC8FF",
+    "source": "https://www.langchain.com/langgraph",
+    "logo": "assets/tool-logos/langgraph.svg"
+  },
+  {
+    "slug": "mistralai",
+    "name": "Mistral AI",
+    "description": "Open and hosted models",
+    "url": "https://mistral.ai",
+    "category": "AI & RAG",
+    "hex": "FA520F",
+    "source": "https://chat.mistral.ai",
+    "logo": "assets/tool-logos/mistralai.svg"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "description": "AI-powered research",
+    "url": "https://perplexity.ai",
+    "category": "AI & RAG",
+    "hex": "1FB8CD",
+    "source": "https://www.perplexity.ai",
+    "logo": "assets/tool-logos/perplexity.svg"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "description": "Connected workflow automation",
+    "url": "https://n8n.io",
+    "category": "Automation & voice",
+    "hex": "EA4B71",
+    "source": "https://n8n.io/press",
+    "logo": "assets/tool-logos/n8n.svg"
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "description": "Visual workflow builder",
+    "url": "https://make.com",
+    "category": "Automation & voice",
+    "hex": "6D00CC",
+    "source": "https://www.make.com/en/press",
+    "logo": "assets/tool-logos/make.svg"
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "description": "App-to-app automation",
+    "url": "https://zapier.com",
+    "category": "Automation & voice",
+    "hex": "FF4F00",
+    "source": "https://www.figma.com/file/NQFxTCE5pGR3dHZt0DkOyy/Zapier-Brand-Guidelines-%5BExternal%5D?type=design&node-id=101-9701&mode=design",
+    "logo": "assets/tool-logos/zapier.svg"
+  },
+  {
+    "slug": "apacheairflow",
+    "name": "Apache Airflow",
+    "description": "Data pipeline orchestration",
+    "url": "https://airflow.apache.org",
+    "category": "Automation & voice",
+    "hex": "017CEE",
+    "source": "https://apache.org/logos",
+    "logo": "assets/tool-logos/apacheairflow.svg"
+  },
+  {
+    "slug": "nodered",
+    "name": "Node-RED",
+    "description": "Event-driven flows",
+    "url": "https://nodered.org",
+    "category": "Automation & voice",
+    "hex": "8F0000",
+    "source": "https://nodered.org/about/resources/",
+    "logo": "assets/tool-logos/nodered.svg"
+  },
+  {
+    "slug": "temporal",
+    "name": "Temporal",
+    "description": "Durable workflow execution",
+    "url": "https://temporal.io",
+    "category": "Automation & voice",
+    "hex": "000000",
+    "source": "https://github.com/temporalio/temporaldotio/blob/b6b5f3ed1fda818d5d6c07e27ec15d51a61f2267/public/images/icons/temporal-no-text.svg",
+    "logo": "assets/tool-logos/temporal.svg"
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "description": "Voice synthesis and agents",
+    "url": "https://elevenlabs.io",
+    "category": "Automation & voice",
+    "hex": "000000",
+    "source": "https://elevenlabs.io/brand",
+    "logo": "assets/tool-logos/elevenlabs.svg"
+  },
+  {
+    "slug": "deepgram",
+    "name": "Deepgram",
+    "description": "Speech recognition and voice",
+    "url": "https://deepgram.com",
+    "category": "Automation & voice",
+    "hex": "13EF93",
+    "source": "https://deepgram.com/company/newsroom",
+    "logo": "assets/tool-logos/deepgram.svg"
+  },
+  {
+    "slug": "livekit",
+    "name": "LiveKit",
+    "description": "Realtime voice infrastructure",
+    "url": "https://livekit.io",
+    "category": "Automation & voice",
+    "hex": "FFFFFF",
+    "source": "https://livekit.io/brand",
+    "logo": "assets/tool-logos/livekit.svg"
+  },
+  {
+    "slug": "wordpress",
+    "name": "WordPress",
+    "description": "Content management",
+    "url": "https://wordpress.org",
+    "category": "Web & CMS",
+    "hex": "21759B",
+    "source": "https://wordpress.org/about/logos",
+    "logo": "assets/tool-logos/wordpress.svg"
+  },
+  {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "description": "WordPress commerce",
+    "url": "https://woocommerce.com",
+    "category": "Web & CMS",
+    "hex": "96588A",
+    "source": "https://woocommerce.com/style-guide",
+    "logo": "assets/tool-logos/woocommerce.svg"
+  },
+  {
+    "slug": "elementor",
+    "name": "Elementor",
+    "description": "Visual website builder",
+    "url": "https://elementor.com",
+    "category": "Web & CMS",
+    "hex": "92003B",
+    "source": "https://elementor.com/logos/",
+    "logo": "assets/tool-logos/elementor.svg"
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "description": "Visual web development",
+    "url": "https://webflow.com",
+    "category": "Web & CMS",
+    "hex": "146EF5",
+    "source": "https://brand-at.webflow.io/resources#logos",
+    "logo": "assets/tool-logos/webflow.svg"
+  },
+  {
+    "slug": "framer",
+    "name": "Framer",
+    "description": "Interactive website publishing",
+    "url": "https://framer.com",
+    "category": "Web & CMS",
+    "hex": "0055FF",
+    "source": "https://framer.com",
+    "logo": "assets/tool-logos/framer.svg"
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "description": "Commerce platform",
+    "url": "https://shopify.com",
+    "category": "Web & CMS",
+    "hex": "7AB55C",
+    "source": "https://www.shopify.com/brand-assets",
+    "logo": "assets/tool-logos/shopify.svg"
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "description": "Publishing and memberships",
+    "url": "https://ghost.org",
+    "category": "Web & CMS",
+    "hex": "15171A",
+    "source": "https://github.com/TryGhost/Admin/blob/e3e1fa3353767c3729b1658ad42cc35f883470c5/public/assets/icons/icon.svg",
+    "logo": "assets/tool-logos/ghost.svg"
+  },
+  {
+    "slug": "strapi",
+    "name": "Strapi",
+    "description": "Headless content management",
+    "url": "https://strapi.io",
+    "category": "Web & CMS",
+    "hex": "4945FF",
+    "source": "https://handbook.strapi.io/strapi-brand-book-2022/strapi-logo",
+    "logo": "assets/tool-logos/strapi.svg"
+  },
+  {
+    "slug": "directus",
+    "name": "Directus",
+    "description": "Data-backed content APIs",
+    "url": "https://directus.io",
+    "category": "Web & CMS",
+    "hex": "263238",
+    "source": "https://directus.io",
+    "logo": "assets/tool-logos/directus.svg"
+  },
+  {
+    "slug": "react",
+    "name": "React",
+    "description": "Component-based interfaces",
+    "url": "https://react.dev",
+    "category": "Frontend",
+    "hex": "61DAFB",
+    "source": "https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg",
+    "logo": "assets/tool-logos/react.svg"
+  },
+  {
+    "slug": "nextdotjs",
+    "name": "Next.js",
+    "description": "React application framework",
+    "url": "https://nextjs.org",
+    "category": "Frontend",
+    "hex": "000000",
+    "source": "https://vercel.com/design/brands#next-js",
+    "logo": "assets/tool-logos/nextdotjs.svg"
+  },
+  {
+    "slug": "vuedotjs",
+    "name": "Vue.js",
+    "description": "Progressive web interfaces",
+    "url": "https://vuejs.org",
+    "category": "Frontend",
+    "hex": "4FC08D",
+    "source": "https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/logo.svg",
+    "logo": "assets/tool-logos/vuedotjs.svg"
+  },
+  {
+    "slug": "angular",
+    "name": "Angular",
+    "description": "Web application framework",
+    "url": "https://angular.dev",
+    "category": "Frontend",
+    "hex": "0F0F11",
+    "source": "https://angular.dev/press-kit",
+    "logo": "assets/tool-logos/angular.svg"
+  },
+  {
+    "slug": "svelte",
+    "name": "Svelte",
+    "description": "Compiled user interfaces",
+    "url": "https://svelte.dev",
+    "category": "Frontend",
+    "hex": "FF3E00",
+    "source": "https://github.com/sveltejs/branding/blob/c4dfca6743572087a6aef0e109ffe3d95596e86a/svelte-logo.svg",
+    "logo": "assets/tool-logos/svelte.svg"
+  },
+  {
+    "slug": "typescript",
+    "name": "TypeScript",
+    "description": "Typed JavaScript",
+    "url": "https://typescriptlang.org",
+    "category": "Frontend",
+    "hex": "3178C6",
+    "source": "https://www.typescriptlang.org/branding",
+    "logo": "assets/tool-logos/typescript.svg"
+  },
+  {
+    "slug": "tailwindcss",
+    "name": "Tailwind CSS",
+    "description": "Utility-first styling",
+    "url": "https://tailwindcss.com",
+    "category": "Frontend",
+    "hex": "06B6D4",
+    "source": "https://tailwindcss.com/brand",
+    "logo": "assets/tool-logos/tailwindcss.svg"
+  },
+  {
+    "slug": "astro",
+    "name": "Astro",
+    "description": "Content-driven websites",
+    "url": "https://astro.build",
+    "category": "Frontend",
+    "hex": "BC52EE",
+    "source": "https://astro.build/press",
+    "logo": "assets/tool-logos/astro.svg"
+  },
+  {
+    "slug": "javascript",
+    "name": "JavaScript",
+    "description": "Browser and application logic",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "category": "Frontend",
+    "hex": "F7DF1E",
+    "source": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+    "logo": "assets/tool-logos/javascript.svg"
+  },
+  {
+    "slug": "sql",
+    "name": "SQL",
+    "description": "Queries, schemas & data modelling",
+    "url": "https://www.postgresql.org/docs/current/sql.html",
+    "hex": "E8792E",
+    "source": "Custom SQL language badge",
+    "category": "Backend & data",
+    "logo": "assets/tool-logos/sql.svg"
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "description": "Relational databases & SQL queries",
+    "url": "https://www.mysql.com/",
+    "hex": "4479A1",
+    "source": "https://www.mysql.com/",
+    "category": "Backend & data",
+    "logo": "assets/tool-logos/mysql.svg"
+  },
+  {
+    "slug": "nodedotjs",
+    "name": "Node.js",
+    "description": "JavaScript runtime",
+    "url": "https://nodejs.org",
+    "category": "Backend & data",
+    "hex": "5FA04E",
+    "source": "https://nodejs.org/en/about/branding",
+    "logo": "assets/tool-logos/nodedotjs.svg"
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "description": "AI and backend programming",
+    "url": "https://python.org",
+    "category": "Backend & data",
+    "hex": "3776AB",
+    "source": "https://www.python.org/community/logos/",
+    "logo": "assets/tool-logos/python.svg"
+  },
+  {
+    "slug": "fastapi",
+    "name": "FastAPI",
+    "description": "Python API development",
+    "url": "https://fastapi.tiangolo.com",
+    "category": "Backend & data",
+    "hex": "009688",
+    "source": "https://github.com/tiangolo/fastapi/blob/ffb4f77a11f83132b521ba0aac6c95792c19e797/docs/en/docs/img/icon-white.svg",
+    "logo": "assets/tool-logos/fastapi.svg"
+  },
+  {
+    "slug": "django",
+    "name": "Django",
+    "description": "Python web framework",
+    "url": "https://djangoproject.com",
+    "category": "Backend & data",
+    "hex": "092E20",
+    "source": "https://www.djangoproject.com/community/logos/",
+    "logo": "assets/tool-logos/django.svg"
+  },
+  {
+    "slug": "laravel",
+    "name": "Laravel",
+    "description": "PHP application framework",
+    "url": "https://laravel.com",
+    "category": "Backend & data",
+    "hex": "FF2D20",
+    "source": "https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211",
+    "logo": "assets/tool-logos/laravel.svg"
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "description": "Relational database",
+    "url": "https://postgresql.org",
+    "category": "Backend & data",
+    "hex": "4169E1",
+    "source": "https://wiki.postgresql.org/wiki/Logo",
+    "logo": "assets/tool-logos/postgresql.svg"
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "description": "Document database",
+    "url": "https://mongodb.com",
+    "category": "Backend & data",
+    "hex": "47A248",
+    "source": "https://www.mongodb.com/pressroom",
+    "logo": "assets/tool-logos/mongodb.svg"
+  },
+  {
+    "slug": "redis",
+    "name": "Redis",
+    "description": "Caching and data services",
+    "url": "https://redis.io",
+    "category": "Backend & data",
+    "hex": "FF4438",
+    "source": "https://redis.io/brand-guidelines",
+    "logo": "assets/tool-logos/redis.svg"
+  },
+  {
+    "slug": "supabase",
+    "name": "Supabase",
+    "description": "Postgres application platform",
+    "url": "https://supabase.com",
+    "category": "Backend & data",
+    "hex": "3FCF8E",
+    "source": "https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg",
+    "logo": "assets/tool-logos/supabase.svg"
+  },
+  {
+    "slug": "qdrant",
+    "name": "Qdrant",
+    "description": "Vector similarity search",
+    "url": "https://qdrant.tech",
+    "category": "Backend & data",
+    "hex": "DC244C",
+    "source": "https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.svg",
+    "logo": "assets/tool-logos/qdrant.svg"
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "description": "Containerized applications",
+    "url": "https://docker.com",
+    "category": "Cloud & delivery",
+    "hex": "2496ED",
+    "source": "https://www.docker.com/company/newsroom/media-resources",
+    "logo": "assets/tool-logos/docker.svg"
+  },
+  {
+    "slug": "kubernetes",
+    "name": "Kubernetes",
+    "description": "Container orchestration",
+    "url": "https://kubernetes.io",
+    "category": "Cloud & delivery",
+    "hex": "326CE5",
+    "source": "https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo",
+    "logo": "assets/tool-logos/kubernetes.svg"
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel",
+    "description": "Web application deployment",
+    "url": "https://vercel.com",
+    "category": "Cloud & delivery",
+    "hex": "000000",
+    "source": "https://vercel.com/geist/brands",
+    "logo": "assets/tool-logos/vercel.svg"
+  },
+  {
+    "slug": "netlify",
+    "name": "Netlify",
+    "description": "Website delivery platform",
+    "url": "https://netlify.com",
+    "category": "Cloud & delivery",
+    "hex": "00C7B7",
+    "source": "https://www.netlify.com/press/",
+    "logo": "assets/tool-logos/netlify.svg"
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "description": "Edge network and services",
+    "url": "https://cloudflare.com",
+    "category": "Cloud & delivery",
+    "hex": "F38020",
+    "source": "https://www.cloudflare.com/logo/",
+    "logo": "assets/tool-logos/cloudflare.svg"
+  },
+  {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "description": "Cloud infrastructure",
+    "url": "https://digitalocean.com",
+    "category": "Cloud & delivery",
+    "hex": "0080FF",
+    "source": "https://www.digitalocean.com/press/",
+    "logo": "assets/tool-logos/digitalocean.svg"
+  },
+  {
+    "slug": "railway",
+    "name": "Railway",
+    "description": "Application hosting",
+    "url": "https://railway.com",
+    "category": "Cloud & delivery",
+    "hex": "0B0D0E",
+    "source": "https://railway.app",
+    "logo": "assets/tool-logos/railway.svg"
+  },
+  {
+    "slug": "github",
+    "name": "GitHub",
+    "description": "Source code collaboration",
+    "url": "https://github.com",
+    "category": "Cloud & delivery",
+    "hex": "181717",
+    "source": "https://github.com/logos",
+    "logo": "assets/tool-logos/github.svg"
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "description": "Interface design and prototypes",
+    "url": "https://figma.com",
+    "category": "Design & quality",
+    "hex": "F24E1E",
+    "source": "https://www.figma.com/using-the-figma-brand/",
+    "logo": "assets/tool-logos/figma.svg"
+  },
+  {
+    "slug": "penpot",
+    "name": "Penpot",
+    "description": "Open-source design platform",
+    "url": "https://penpot.app",
+    "category": "Design & quality",
+    "hex": "000000",
+    "source": "https://penpot.app",
+    "logo": "assets/tool-logos/penpot.svg"
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "description": "3D creation and animation",
+    "url": "https://blender.org",
+    "category": "Design & quality",
+    "hex": "E87D0D",
+    "source": "https://www.blender.org/about/logo",
+    "logo": "assets/tool-logos/blender.svg"
+  },
+  {
+    "slug": "sketch",
+    "name": "Sketch",
+    "description": "Interface design",
+    "url": "https://sketch.com",
+    "category": "Design & quality",
+    "hex": "F7B500",
+    "source": "https://www.sketch.com/about-us/#press",
+    "logo": "assets/tool-logos/sketch.svg"
+  },
+  {
+    "slug": "storybook",
+    "name": "Storybook",
+    "description": "Component documentation",
+    "url": "https://storybook.js.org",
+    "category": "Design & quality",
+    "hex": "FF4785",
+    "source": "https://github.com/storybookjs/brand/tree/6f4d67f65f8275c53c310a73a8da6c6e96c8488c",
+    "logo": "assets/tool-logos/storybook.svg"
+  },
+  {
+    "slug": "postman",
+    "name": "Postman",
+    "description": "API development and testing",
+    "url": "https://postman.com",
+    "category": "Design & quality",
+    "hex": "FF6C37",
+    "source": "https://www.getpostman.com/resources/media-assets/",
+    "logo": "assets/tool-logos/postman.svg"
+  },
+  {
+    "slug": "vitest",
+    "name": "Vitest",
+    "description": "Application testing",
+    "url": "https://vitest.dev",
+    "category": "Design & quality",
+    "hex": "00FF74",
+    "source": "https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vitest/vitest-icon-color-bracketless.svg",
+    "logo": "assets/tool-logos/vitest.svg"
+  },
+  {
+    "slug": "cypress",
+    "name": "Cypress",
+    "description": "Browser testing",
+    "url": "https://cypress.io",
+    "category": "Design & quality",
+    "hex": "69D3A7",
+    "source": "https://www.cypress.io/press-kit",
+    "logo": "assets/tool-logos/cypress.svg"
+  }
+]

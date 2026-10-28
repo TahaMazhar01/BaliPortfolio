@@ -1,6 +1,13 @@
 node_modules/
-.DS_Store
+.next/
+out/
+*.tsbuildinfo
 .env
 .env.*
+!.env.example
+.DS_Store
 *.zip
 *.tar.gz
+.next/
+next-qa.json
+next-home-*.png
