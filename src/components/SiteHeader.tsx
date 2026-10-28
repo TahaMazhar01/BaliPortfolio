@@ -10,9 +10,7 @@ export default function SiteHeader() {
         />
       </a>
       <nav className="main-nav" aria-label="Main navigation">
-        <a href="/work">
-          Work <sup>05</sup>
-        </a>
+        <a href="/work">Work</a>
         <a href="/expertise">Expertise</a>
         <a href="/studio">Studio</a>
         <a href="/studio#process">Process</a>

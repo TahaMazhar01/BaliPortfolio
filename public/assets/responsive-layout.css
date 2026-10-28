@@ -80,3 +80,16 @@
 @media(min-width:601px) and (max-height:650px){.studio-service-card{min-height:260px;padding:18px}.service-card-art{height:68px;min-height:58px;padding-top:12px}.service-card-top{margin-bottom:12px}.studio-service-card p{margin-bottom:10px}}
 @media(min-width:601px) and (max-width:700px){.studio-service-card{padding:15px;min-height:330px}.service-card-art{height:70px;min-height:60px}.studio-service-card small{font-size:9px}}
 @media(max-width:600px){.studio-service-card{min-height:310px}.service-card-art{height:96px}}
+/* Preserve the original hero's right-hand content while fitting the available viewport. */
+@media(min-width:1000px) and (max-height:950px){
+.has-page-stack .hero-surface{grid-template-columns:minmax(0,1.2fr) minmax(0,1.25fr) minmax(210px,.8fr);column-gap:24px}
+.hero h1{font-size:clamp(46px,min(5.6vw,10svh),86px)}
+.hero-surface .hero-rail{display:flex!important;position:relative;inset:auto;grid-column:3;grid-row:2;width:100%;min-width:0;align-self:center;flex-direction:column;gap:14px}
+.hero-rail .bracket-panel{padding:16px}.hero-rail .disciplines-panel{display:block}.hero-rail .bali-panel h2{font-size:clamp(32px,5.7svh,52px);line-height:1.04;margin:14px 0}.has-page-stack .hero-rail .bali-panel p{font-size:14px;line-height:1.5}.hero-rail .panel-kicker{font-size:10px}.hero-rail .bali-signature{margin:14px 0;font-size:9px}.hero-rail .text-link{font-size:11px}.hero-rail .disciplines-panel b{font-size:24px}.hero-rail .disciplines-panel small{font-size:9px}
+}
+@media(min-width:601px) and (max-width:999px){
+.has-page-stack .hero-surface{grid-template-rows:auto minmax(0,1fr) auto auto;gap:10px 0}
+.hero-surface .hero-rail{display:grid!important;position:relative;inset:auto;grid-row:3;grid-column:1/-1;grid-template-columns:1.25fr 1fr;gap:16px;width:100%;align-items:center}
+.hero-rail .bracket-panel{padding:12px}.hero-rail .disciplines-panel{display:block}.hero-rail .bali-panel h2{font-size:26px;line-height:1.05;margin:8px 0}.hero-rail .bali-panel h2 br{display:none}.has-page-stack .hero-rail .bali-panel p{font-size:12px;line-height:1.4;margin:8px 0}.hero-rail .bali-panel p br{display:none}.hero-rail .panel-kicker{font-size:9px}.hero-rail .bali-signature{margin:8px 0;font-size:8px}.hero-rail .text-link{font-size:10px}.hero-rail .disciplines-panel b{font-size:25px}.hero-rail .disciplines-panel small{font-size:9px}.hero-actions{grid-row:4}.hero h1{margin:10px 0}.hero-meta{margin-top:10px}.hero-summary{margin-top:10px}
+}
+@media(min-width:601px) and (max-width:999px){.hero-rail .bali-panel h2 br{display:block}}
