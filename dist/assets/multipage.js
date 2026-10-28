@@ -1,7 +1,6 @@
 (() => {
  const current=location.pathname.split('/').pop()||'index.html';
  document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')===current)a.setAttribute('aria-current','page')});
- document.querySelectorAll('.header-contact').forEach(button=>{const a=document.createElement('a');a.className=button.className;a.href='contact.html';a.innerHTML=button.innerHTML;button.replaceWith(a)});
 
 })();
 
