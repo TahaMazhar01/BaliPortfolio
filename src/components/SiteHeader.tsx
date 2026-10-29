@@ -3,7 +3,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <a className="brand" href="/" aria-label="Go Connectivo home">
         <img
-          src="/assets/logo.webp"
+          src="/assets/logo-header.png"
           alt="Go Connectivo"
           width={470}
           height={194}

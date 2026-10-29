@@ -91,6 +91,7 @@
   const railMarker = $('.timeline-rail > b');
   const grid = $('.work-grid');
   let scrollTick = false;
+    if (document.body.classList.contains('has-page-stack')) return;
   function updateReadingPosition() {
     scrollTick = false;
     const range = document.documentElement.scrollHeight - innerHeight;

@@ -1626,15 +1626,15 @@ export default function Page() {
                   <span>01</span>
                   <span>↗</span>
                 </div>
-                <div className="service-art art-web" aria-hidden="true">
+                <div className="service-art" aria-hidden="true">
                   <div className="mini-browser">
                     <i />
                     <strong>
-                      MAKE
+                      GO
                       <br />
-                      AN IMPACT.
+                      LIVE
                     </strong>
-                    <b>↗</b>
+                    <b>WEB</b>
                   </div>
                 </div>
                 <small>WEBSITES / E-COMMERCE</small>
@@ -1649,7 +1649,7 @@ export default function Page() {
                   <span>02</span>
                   <span>↗</span>
                 </div>
-                <div className="service-art art-software" aria-hidden="true">
+                <div className="service-art" aria-hidden="true">
                   <div className="mini-dashboard">
                     <i />
                     <div>
@@ -1658,7 +1658,6 @@ export default function Page() {
                       <b />
                       <b />
                     </div>
-                    <span />
                   </div>
                 </div>
                 <small>PLATFORMS / DASHBOARDS</small>
@@ -1673,19 +1672,18 @@ export default function Page() {
                   <span>03</span>
                   <span>↗</span>
                 </div>
-                <div className="service-art art-mobile" aria-hidden="true">
+                <div className="service-art" aria-hidden="true">
                   <div className="mini-phone">
                     <i />
-                    <strong>GO.</strong>
-                    <span>↗</span>
+                    <strong>03</strong>
+                    <span>APP</span>
                   </div>
                   <div className="phone-orbit" />
                 </div>
                 <small>IOS / ANDROID</small>
                 <h3>Mobile products</h3>
                 <p>
-                  Useful, intuitive experiences made for life beyond the
-                  desktop.
+                  Useful, intuitive experiences made for life beyond the desktop.
                 </p>
               </a>
               <a className="service-tile" href="/expertise">
@@ -1693,11 +1691,11 @@ export default function Page() {
                   <span>04</span>
                   <span>↗</span>
                 </div>
-                <div className="service-art art-ai" aria-hidden="true">
+                <div className="service-art" aria-hidden="true">
                   <div className="mini-network">
                     <i />
                     <i />
-                    <b>✳</b>
+                    <b>AI</b>
                     <i />
                     <i />
                   </div>
@@ -1708,8 +1706,7 @@ export default function Page() {
                   Connect the repetitive steps. Give your team room for better
                   work.
                 </p>
-              </a>
-            </div>
+              </a></div>
             <div className="design-baseline">
               <span>STRATEGY → DESIGN → DEVELOPMENT</span>
               <span>BUILT TO WORK TOGETHER ↗</span>
@@ -1810,7 +1807,7 @@ export default function Page() {
             </div>
           </section>
           <section
-            className="technology-section"
+            className="technology-section has-sphere-cradle"
             id="technologies"
             aria-labelledby="technology-title"
           >
@@ -1828,6 +1825,76 @@ export default function Page() {
               our portfolio and this website’s stack—chosen around the work, not
               just the trend.
             </p>
+            <div className="tech-orbit-top">
+              <div className="tech-orbit-left">
+                <div className="tech-kicker-line">
+                  <span>04 / CONNECTED TOOLKIT</span>
+                </div>
+                <p>
+                  Go Connectivo empowers teams to design, build and connect
+                  digital products globally.
+                </p>
+                <a className="tech-orbit-link" href="/expertise#toolkit">
+                  OUR TOOLKIT ↗
+                </a>
+              </div>
+              <div className="tech-orbit-center">
+                <div className="tech-sphere-cradle">
+                  <div
+                    className="tool-sphere"
+                    tabIndex={0}
+                    role="group"
+                    aria-label="Interactive tool sphere. Use arrow keys to rotate. Enter opens the front tool."
+                  >
+                    <div className="sphere-halo" aria-hidden="true" />
+                    <div className="sphere-meridians" aria-hidden="true" />
+                  </div>
+                </div>
+              </div>
+              <div className="tech-orbit-right">
+                <span className="tech-stat-pill">TOTAL TECHNOLOGIES</span>
+                <div className="tech-stat-row">
+                  <strong>64+</strong>
+                  <span>
+                    Platforms, AI Models &amp; Frameworks
+                    <br />
+                    Connected In Orbit
+                  </span>
+                </div>
+                <div className="tech-stat-actions">
+                  <a className="tech-orbit-link" href="/expertise#toolkit">
+                    VIEW FULL STACK ↑
+                  </a>
+                  <div className="tech-sphere-mini-btns">
+                    <button
+                      type="button"
+                      data-sphere-left
+                      aria-label="Rotate tools left"
+                    >
+                      ←
+                    </button>
+                    <button
+                      type="button"
+                      data-sphere-right
+                      aria-label="Rotate tools right"
+                    >
+                      →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="tech-dark-well">
+              <div className="tech-well-copy">
+                <h3 className="tech-well-title">
+                  GROW &amp; BUILD BEYOND BORDERS
+                </h3>
+                <p className="tech-well-sub">
+                  Whether you’re launching a high-converting website, scaling
+                  custom software, or automating workflows with AI—every tool
+                  works as one connected system.
+                </p>
+              </div>
             <div className="technology-stage">
               <div className="technology-name" aria-hidden="true">
                 JAVASCRIPT
@@ -2731,6 +2798,7 @@ export default function Page() {
                 </button>
               </div>
             </div>
+            </div>
             <div className="technology-detail">
               <p className="technology-category">INTERFACE ENGINEERING</p>
               <p className="technology-description">
@@ -2863,1112 +2931,127 @@ export default function Page() {
             </div>
           </section>
           <section
-            className="testimonials-marquee"
-            id="testimonials"
-            aria-labelledby="testimonials-title"
+            className="pricing-section"
+            id="pricing"
+            aria-labelledby="pricing-title"
           >
-            <div className="tm-heading">
-              <p className="tm-eyebrow">TESTIMONIALS / DESIGN PREVIEW</p>
-              <h2 id="testimonials-title">
-                Good words.
-                <br />
-                <em>Great connections.</em>
-              </h2>
-              <p>
-                Design preview with sample reviews, fictional names and stock
-                portraits. Real client feedback will replace these before
-                publishing.
-              </p>
+            <div className="pricing-skyline-bg" aria-hidden="true">
+              <img src="/assets/pricing-skyline.jpg" alt="" loading="lazy" />
             </div>
-            <div className="tm-rows">
-              <div className="tm-row">
-                <div className="tm-group">
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-1.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sarah Mitchell</strong>
-                        <span>Product Designer</span>
-                      </div>
-                      <p>
-                        The attention to detail is incredible. Every interaction
-                        feels polished and intentional. My clients are always
-                        impressed with the final results.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-2.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>David Chen</strong>
-                        <span>Frontend Developer</span>
-                      </div>
-                      <p>
-                        Best component library I've used. Clean code, great
-                        performance, and the documentation actually makes sense.
-                        Saved me weeks of development time.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-3.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Maria Santos</strong>
-                        <span>Creative Director</span>
-                      </div>
-                      <p>
-                        Finally found a tool that bridges the gap between design
-                        and development. The animations are smooth and the
-                        customization options are endless.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-4.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>James Anderson</strong>
-                        <span>Full Stack Engineer</span>
-                      </div>
-                      <p>
-                        Integration was seamless. No bloat, no unnecessary
-                        dependencies. Just clean, performant components that
-                        work exactly as expected.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-5.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Priya Sharma</strong>
-                        <span>UI/UX Designer</span>
-                      </div>
-                      <p>
-                        The design system is thoughtfully crafted. Every
-                        component feels cohesive and the accessibility features
-                        are built-in from the start.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-6.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Alex Turner</strong>
-                        <span>Tech Lead</span>
-                      </div>
-                      <p>
-                        Our team productivity doubled after switching. The
-                        components are reliable, well-tested, and the support
-                        has been exceptional.
-                      </p>
-                    </div>
-                  </article>
+            <div className="pricing-inner">
+              <div className="pricing-header">
+                <div className="pricing-kicker-row">
+                  <span>06 / INVESTMENT &amp; PLANS</span>
+                  <div className="pricing-mode-switch" role="group" aria-label="Billing mode">
+                    <button type="button" className="is-active" data-pricing-mode="monthly">
+                      Monthly Care
+                    </button>
+                    <button type="button" data-pricing-mode="sprint">
+                      Project Sprint <em>SAVE 20%</em>
+                    </button>
+                  </div>
                 </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-1.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sarah Mitchell</strong>
-                        <span>Product Designer</span>
-                      </div>
-                      <p>
-                        The attention to detail is incredible. Every interaction
-                        feels polished and intentional. My clients are always
-                        impressed with the final results.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-2.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>David Chen</strong>
-                        <span>Frontend Developer</span>
-                      </div>
-                      <p>
-                        Best component library I've used. Clean code, great
-                        performance, and the documentation actually makes sense.
-                        Saved me weeks of development time.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-3.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Maria Santos</strong>
-                        <span>Creative Director</span>
-                      </div>
-                      <p>
-                        Finally found a tool that bridges the gap between design
-                        and development. The animations are smooth and the
-                        customization options are endless.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-4.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>James Anderson</strong>
-                        <span>Full Stack Engineer</span>
-                      </div>
-                      <p>
-                        Integration was seamless. No bloat, no unnecessary
-                        dependencies. Just clean, performant components that
-                        work exactly as expected.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-5.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Priya Sharma</strong>
-                        <span>UI/UX Designer</span>
-                      </div>
-                      <p>
-                        The design system is thoughtfully crafted. Every
-                        component feels cohesive and the accessibility features
-                        are built-in from the start.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-6.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Alex Turner</strong>
-                        <span>Tech Lead</span>
-                      </div>
-                      <p>
-                        Our team productivity doubled after switching. The
-                        components are reliable, well-tested, and the support
-                        has been exceptional.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-1.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sarah Mitchell</strong>
-                        <span>Product Designer</span>
-                      </div>
-                      <p>
-                        The attention to detail is incredible. Every interaction
-                        feels polished and intentional. My clients are always
-                        impressed with the final results.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-2.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>David Chen</strong>
-                        <span>Frontend Developer</span>
-                      </div>
-                      <p>
-                        Best component library I've used. Clean code, great
-                        performance, and the documentation actually makes sense.
-                        Saved me weeks of development time.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-3.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Maria Santos</strong>
-                        <span>Creative Director</span>
-                      </div>
-                      <p>
-                        Finally found a tool that bridges the gap between design
-                        and development. The animations are smooth and the
-                        customization options are endless.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-4.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>James Anderson</strong>
-                        <span>Full Stack Engineer</span>
-                      </div>
-                      <p>
-                        Integration was seamless. No bloat, no unnecessary
-                        dependencies. Just clean, performant components that
-                        work exactly as expected.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-5.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Priya Sharma</strong>
-                        <span>UI/UX Designer</span>
-                      </div>
-                      <p>
-                        The design system is thoughtfully crafted. Every
-                        component feels cohesive and the accessibility features
-                        are built-in from the start.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-6.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Alex Turner</strong>
-                        <span>Tech Lead</span>
-                      </div>
-                      <p>
-                        Our team productivity doubled after switching. The
-                        components are reliable, well-tested, and the support
-                        has been exceptional.
-                      </p>
-                    </div>
-                  </article>
-                </div>
+                <h2 id="pricing-title">
+                  Pricing <strong>Table</strong>
+                </h2>
+                <span className="pricing-title-bar" aria-hidden="true" />
               </div>
-              <div className="tm-row tm-reverse">
-                <div className="tm-group">
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-7.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Emma Williams</strong>
-                        <span>Startup Founder</span>
+              <div className="pricing-cards-grid">
+                {[
+                  {
+                    id: "basic",
+                    ribbon: "BASIC",
+                    subtitle: "Economic",
+                    monthlyWhole: "9",
+                    monthlyDec: ".99",
+                    monthlyUnit: "/month",
+                    sprintWhole: "990",
+                    sprintDec: ".00",
+                    sprintUnit: "/sprint",
+                    desc: "High-converting responsive website, clean UI/UX journeys, CMS setup and technical SEO foundation.",
+                    featured: false,
+                  },
+                  {
+                    id: "premium",
+                    ribbon: "PREMIUM",
+                    subtitle: "The Best",
+                    monthlyWhole: "19",
+                    monthlyDec: ".99",
+                    monthlyUnit: "/month",
+                    sprintWhole: "1,990",
+                    sprintDec: ".00",
+                    sprintUnit: "/sprint",
+                    desc: "Custom Next.js web experience, interactive motion, client dashboard and connected API workflows.",
+                    featured: true,
+                  },
+                  {
+                    id: "pro",
+                    ribbon: "PRO",
+                    subtitle: "Business",
+                    monthlyWhole: "29",
+                    monthlyDec: ".99",
+                    monthlyUnit: "/month",
+                    sprintWhole: "2,990",
+                    sprintDec: ".00",
+                    sprintUnit: "/sprint",
+                    desc: "Full-stack SaaS or iOS & Android mobile product, custom CRM/ERP portals and real-time analytics.",
+                    featured: false,
+                  },
+                  {
+                    id: "ultra",
+                    ribbon: "ULTRA",
+                    subtitle: "The Big",
+                    monthlyWhole: "39",
+                    monthlyDec: ".99",
+                    monthlyUnit: "/month",
+                    sprintWhole: "3,990",
+                    sprintDec: ".00",
+                    sprintUnit: "/sprint",
+                    desc: "Autonomous AI agents, voice AI pipelines, n8n/LangGraph automation and dedicated engineering squad.",
+                    featured: false,
+                  },
+                ].map((plan) => (
+                  <article
+                    key={plan.id}
+                    className={
+                      "pricing-card3d" +
+                      (plan.featured ? " is-featured is-selected" : "")
+                    }
+                    data-plan-id={plan.id}
+                    data-plan-name={`${plan.ribbon} (${plan.subtitle})`}
+                    data-whole-monthly={plan.monthlyWhole}
+                    data-dec-monthly={plan.monthlyDec}
+                    data-unit-monthly={plan.monthlyUnit}
+                    data-whole-sprint={plan.sprintWhole}
+                    data-dec-sprint={plan.sprintDec}
+                    data-unit-sprint={plan.sprintUnit}
+                  >
+                    <div className="pricing-ribbon">
+                      <span>{plan.ribbon}</span>
+                    </div>
+                    <div className="pricing-card-body">
+                      <h3>{plan.subtitle}</h3>
+                      <div className="pricing-price">
+                        <div className="pricing-amount">
+                          <sup>$</sup>
+                          <strong data-price-whole>{plan.monthlyWhole}</strong>
+                          <small data-price-dec>{plan.monthlyDec}</small>
+                        </div>
+                        <span className="pricing-unit" data-price-unit>
+                          {plan.monthlyUnit}
+                        </span>
                       </div>
-                      <p>
-                        Helped us launch our MVP in record time. The quality is
-                        top-notch and it scales beautifully as our product
-                        grows.
-                      </p>
+                      <p>{plan.desc}</p>
+                      <button
+                        type="button"
+                        className="pricing-select-btn"
+                        data-select-plan={plan.id}
+                      >
+                        Select
+                      </button>
                     </div>
                   </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-8.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ryan Martinez</strong>
-                        <span>Software Architect</span>
-                      </div>
-                      <p>
-                        Impressed by the architecture. The components are
-                        modular, maintainable, and integrate perfectly with our
-                        existing tech stack.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-9.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Olivia Brooks</strong>
-                        <span>Product Manager</span>
-                      </div>
-                      <p>
-                        The details make a difference. A clear structure and
-                        thoughtful interactions give the whole experience a
-                        sense of purpose.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-10.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Nora Bennett</strong>
-                        <span>Design Lead</span>
-                      </div>
-                      <p>
-                        A clean interface makes everyday tasks feel easier. The
-                        experience is simple to understand and comfortable to
-                        use.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-11.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ella Cole</strong>
-                        <span>Creative Strategist</span>
-                      </div>
-                      <p>
-                        The visual direction feels consistent from the first
-                        screen to the last. Everything belongs to the same
-                        story.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-12.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Lucas Reed</strong>
-                        <span>Founder</span>
-                      </div>
-                      <p>
-                        What stands out is the balance between character and
-                        clarity. The design is expressive without getting in the
-                        way.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-7.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Emma Williams</strong>
-                        <span>Startup Founder</span>
-                      </div>
-                      <p>
-                        Helped us launch our MVP in record time. The quality is
-                        top-notch and it scales beautifully as our product
-                        grows.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-8.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ryan Martinez</strong>
-                        <span>Software Architect</span>
-                      </div>
-                      <p>
-                        Impressed by the architecture. The components are
-                        modular, maintainable, and integrate perfectly with our
-                        existing tech stack.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-9.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Olivia Brooks</strong>
-                        <span>Product Manager</span>
-                      </div>
-                      <p>
-                        The details make a difference. A clear structure and
-                        thoughtful interactions give the whole experience a
-                        sense of purpose.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-10.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Nora Bennett</strong>
-                        <span>Design Lead</span>
-                      </div>
-                      <p>
-                        A clean interface makes everyday tasks feel easier. The
-                        experience is simple to understand and comfortable to
-                        use.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-11.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ella Cole</strong>
-                        <span>Creative Strategist</span>
-                      </div>
-                      <p>
-                        The visual direction feels consistent from the first
-                        screen to the last. Everything belongs to the same
-                        story.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-12.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Lucas Reed</strong>
-                        <span>Founder</span>
-                      </div>
-                      <p>
-                        What stands out is the balance between character and
-                        clarity. The design is expressive without getting in the
-                        way.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-7.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Emma Williams</strong>
-                        <span>Startup Founder</span>
-                      </div>
-                      <p>
-                        Helped us launch our MVP in record time. The quality is
-                        top-notch and it scales beautifully as our product
-                        grows.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-8.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ryan Martinez</strong>
-                        <span>Software Architect</span>
-                      </div>
-                      <p>
-                        Impressed by the architecture. The components are
-                        modular, maintainable, and integrate perfectly with our
-                        existing tech stack.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-9.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Olivia Brooks</strong>
-                        <span>Product Manager</span>
-                      </div>
-                      <p>
-                        The details make a difference. A clear structure and
-                        thoughtful interactions give the whole experience a
-                        sense of purpose.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-10.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Nora Bennett</strong>
-                        <span>Design Lead</span>
-                      </div>
-                      <p>
-                        A clean interface makes everyday tasks feel easier. The
-                        experience is simple to understand and comfortable to
-                        use.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-11.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Ella Cole</strong>
-                        <span>Creative Strategist</span>
-                      </div>
-                      <p>
-                        The visual direction feels consistent from the first
-                        screen to the last. Everything belongs to the same
-                        story.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-12.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Lucas Reed</strong>
-                        <span>Founder</span>
-                      </div>
-                      <p>
-                        What stands out is the balance between character and
-                        clarity. The design is expressive without getting in the
-                        way.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-              </div>
-              <div className="tm-row">
-                <div className="tm-group">
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-13.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Danielle Hayes</strong>
-                        <span>Product Lead</span>
-                      </div>
-                      <p>
-                        The workflow feels connected. Moving between tasks is
-                        natural, and important information is easy to find.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-14.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Oliver Grant</strong>
-                        <span>Engineering Lead</span>
-                      </div>
-                      <p>
-                        Thoughtful components and clear navigation make a strong
-                        foundation for a product that can grow.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-15.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Samantha Parker</strong>
-                        <span>Brand Designer</span>
-                      </div>
-                      <p>
-                        Small touches bring the design to life. The motion
-                        supports the content and makes the experience feel
-                        considered.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-16.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Mason Ellis</strong>
-                        <span>UX Researcher</span>
-                      </div>
-                      <p>
-                        The layout puts the right information in front of you.
-                        It is easy to follow, even on a smaller screen.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-17.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sophie Morgan</strong>
-                        <span>Marketing Lead</span>
-                      </div>
-                      <p>
-                        There is a clear sense of direction throughout.
-                        Typography, spacing and interactions all work together.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-18.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Chloe Walker</strong>
-                        <span>Studio Director</span>
-                      </div>
-                      <p>
-                        A focused approach to the experience helps turn a
-                        complex idea into something people can understand.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-13.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Danielle Hayes</strong>
-                        <span>Product Lead</span>
-                      </div>
-                      <p>
-                        The workflow feels connected. Moving between tasks is
-                        natural, and important information is easy to find.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-14.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Oliver Grant</strong>
-                        <span>Engineering Lead</span>
-                      </div>
-                      <p>
-                        Thoughtful components and clear navigation make a strong
-                        foundation for a product that can grow.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-15.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Samantha Parker</strong>
-                        <span>Brand Designer</span>
-                      </div>
-                      <p>
-                        Small touches bring the design to life. The motion
-                        supports the content and makes the experience feel
-                        considered.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-16.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Mason Ellis</strong>
-                        <span>UX Researcher</span>
-                      </div>
-                      <p>
-                        The layout puts the right information in front of you.
-                        It is easy to follow, even on a smaller screen.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-17.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sophie Morgan</strong>
-                        <span>Marketing Lead</span>
-                      </div>
-                      <p>
-                        There is a clear sense of direction throughout.
-                        Typography, spacing and interactions all work together.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-18.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Chloe Walker</strong>
-                        <span>Studio Director</span>
-                      </div>
-                      <p>
-                        A focused approach to the experience helps turn a
-                        complex idea into something people can understand.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-                <div className="tm-group" aria-hidden="true" inert>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-13.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Danielle Hayes</strong>
-                        <span>Product Lead</span>
-                      </div>
-                      <p>
-                        The workflow feels connected. Moving between tasks is
-                        natural, and important information is easy to find.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-14.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Oliver Grant</strong>
-                        <span>Engineering Lead</span>
-                      </div>
-                      <p>
-                        Thoughtful components and clear navigation make a strong
-                        foundation for a product that can grow.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-15.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Samantha Parker</strong>
-                        <span>Brand Designer</span>
-                      </div>
-                      <p>
-                        Small touches bring the design to life. The motion
-                        supports the content and makes the experience feel
-                        considered.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-16.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Mason Ellis</strong>
-                        <span>UX Researcher</span>
-                      </div>
-                      <p>
-                        The layout puts the right information in front of you.
-                        It is easy to follow, even on a smaller screen.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-17.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Sophie Morgan</strong>
-                        <span>Marketing Lead</span>
-                      </div>
-                      <p>
-                        There is a clear sense of direction throughout.
-                        Typography, spacing and interactions all work together.
-                      </p>
-                    </div>
-                  </article>
-                  <article className="tm-card">
-                    <img
-                      src="/assets/review-portraits/portrait-18.jpg"
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                    />
-                    <div>
-                      <div className="tm-person">
-                        <strong>Chloe Walker</strong>
-                        <span>Studio Director</span>
-                      </div>
-                      <p>
-                        A focused approach to the experience helps turn a
-                        complex idea into something people can understand.
-                      </p>
-                    </div>
-                  </article>
-                </div>
+                ))}
               </div>
             </div>
           </section>

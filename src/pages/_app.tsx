@@ -14,6 +14,7 @@ export default function App({ Component, pageProps, router }: AppProps) {
     async function start() {
       for (const src of page.scripts) {
         if (cancelled) return;
+        if (typeof document !== 'undefined' && document.querySelector('script[src="' + src + '"]')) continue;
         await new Promise<void>((resolve, reject) => {
           const s = document.createElement("script");
           s.src = src;

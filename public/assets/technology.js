@@ -1,1 +1,126 @@
-document.querySelectorAll('.technology-section').forEach(section=>{const deck=section.querySelector('.technology-deck'),name=section.querySelector('.technology-name'),cards=[...deck.children],reduced=matchMedia('(prefers-reduced-motion:reduce)');const track=document.createElement('div');track.className='technology-track';const group=document.createElement('div');group.className='technology-group';group.append(...cards);const clone=group.cloneNode(true);clone.setAttribute('aria-hidden','true');clone.inert=true;track.append(group,clone);deck.append(track);const all=[...track.querySelectorAll('.technology-card')];let offset=0,last=0,visible=false,raf=0,current='',holdUntil=0,animations=[];const quiet=()=>reduced.matches||document.body.classList.contains('motion-paused');function display(card){const text=card.dataset.techName.toUpperCase();all.forEach(c=>{const active=c.dataset.techName===card.dataset.techName;c.classList.toggle('is-active',active);c.setAttribute('aria-pressed',String(active))});if(text===current)return;current=text;animations.forEach(a=>a.cancel());name.replaceChildren(...[...text].map(c=>{const s=document.createElement('span');s.textContent=c===' '?'\u00a0':c;return s}));fit();if(!quiet())animations=[...name.children].map((s,i)=>s.animate([{opacity:0,transform:`translateY(${i%2?70:-70}%)`},{opacity:1,transform:'none'}],{duration:550,delay:i*22,easing:'cubic-bezier(.16,1,.3,1)'}))}function fit(){name.style.fontSize=Math.min(240,section.clientWidth*.88/(Math.max(current.length,4)*.62))+'px'}function tick(t){raf=0;if(!visible||document.hidden||quiet()){last=0;return}const dt=last?Math.min(t-last,50):0;last=t;if(t>holdUntil&&!section.contains(document.activeElement)){const period=clone.offsetLeft-group.offsetLeft;if(!period){raf=requestAnimationFrame(tick);return}offset=(offset+dt*.032)%period;deck.scrollLeft=0;track.style.transform=`translateX(${-offset}px)`;const center=deck.clientWidth/2+offset;let closest=all[0],distance=Infinity;all.forEach(c=>{const x=c.offsetLeft+c.offsetWidth/2,d=Math.abs(x-center);if(d<distance){distance=d;closest=c}});display(closest)}raf=requestAnimationFrame(tick)}function schedule(){if(raf)cancelAnimationFrame(raf);raf=0;last=0;if(quiet()){track.style.transform='none';offset=0}if(visible&&!document.hidden&&!quiet())raf=requestAnimationFrame(tick)}cards.forEach(c=>{const activate=()=>{holdUntil=performance.now()+2500;display(c)};c.addEventListener('pointerenter',activate);c.addEventListener('focus',activate);c.addEventListener('click',activate)});new IntersectionObserver(e=>{visible=e[0].isIntersecting;schedule()}).observe(section);new ResizeObserver(()=>{fit();const period=clone.offsetLeft-group.offsetLeft;if(period)offset%=period;}).observe(section);reduced.addEventListener('change',schedule);document.addEventListener('visibilitychange',schedule);document.addEventListener('connectivo:motion',schedule);display(cards[0]);});
+document.querySelectorAll('.technology-section').forEach(section => {
+  if (section.dataset.techInit === 'true') return;
+  section.dataset.techInit = 'true';
+  const deck = section.querySelector('.technology-deck');
+  if (!deck || deck.querySelector('.technology-track')) return;
+  const name = section.querySelector('.technology-name');
+  if (!deck || !name) return;
+  const cards = [...deck.children];
+  const reduced = matchMedia('(prefers-reduced-motion:reduce)');
+  const track = document.createElement('div');
+  track.className = 'technology-track';
+  const group = document.createElement('div');
+  group.className = 'technology-group';
+  group.append(...cards);
+  const clone = group.cloneNode(true);
+  clone.setAttribute('aria-hidden', 'true');
+  clone.inert = true;
+  track.append(group, clone);
+  deck.append(track);
+
+  const all = [...track.querySelectorAll('.technology-card')];
+  const layer = section.closest('[data-stack-layer]');
+  const surface = section.closest('[data-stack-surface]');
+  let offset = 0, last = 0, visible = false, raf = 0, current = '', holdUntil = 0, animations = [];
+  let period = 0, cardCenters = [], deckCenterOffset = 0;
+
+  const quiet = () => reduced.matches || document.body.classList.contains('motion-paused') || (layer && layer.dataset.stackCovered === 'true') || (surface && surface.inert);
+
+  function measure() {
+    period = clone.offsetLeft - group.offsetLeft;
+    deckCenterOffset = deck.clientWidth / 2;
+    cardCenters = all.map(c => c.offsetLeft + c.offsetWidth / 2);
+    if (period) offset %= period;
+    fit();
+  }
+
+  function display(card) {
+    const text = card.dataset.techName.toUpperCase();
+    all.forEach(c => {
+      const active = c.dataset.techName === card.dataset.techName;
+      c.classList.toggle('is-active', active);
+      c.setAttribute('aria-pressed', String(active));
+    });
+    if (text === current) return;
+    current = text;
+    animations.forEach(a => a.cancel());
+    name.replaceChildren(...[...text].map(c => {
+      const s = document.createElement('span');
+      s.textContent = c === ' ' ? '\u00a0' : c;
+      return s;
+    }));
+    fit();
+    if (!quiet()) {
+      animations = [...name.children].map((s, i) => s.animate([
+        { opacity: 0, transform: `translateY(${i % 2 ? 70 : -70}%)` },
+        { opacity: 1, transform: 'none' }
+      ], { duration: 550, delay: i * 22, easing: 'cubic-bezier(.16,1,.3,1)' }));
+    }
+  }
+
+  function fit() {
+    name.style.fontSize = Math.min(240, section.clientWidth * 0.88 / (Math.max(current.length, 4) * 0.62)) + 'px';
+  }
+
+  function tick(t) {
+    raf = 0;
+    if (!visible || document.hidden || quiet()) {
+      last = 0;
+      return;
+    }
+    const dt = last ? Math.min(t - last, 50) : 0;
+    last = t;
+    if (t > holdUntil && !section.contains(document.activeElement)) {
+      if (!period) {
+        measure();
+        if (!period) { raf = requestAnimationFrame(tick); return; }
+      }
+      offset = (offset + dt * 0.032) % period;
+      track.style.transform = 'translate3d(' + (-offset).toFixed(1) + 'px,0,0)';
+      const center = deckCenterOffset + offset;
+      let closestIdx = 0, distance = Infinity;
+      for (let i = 0; i < cardCenters.length; i++) {
+        const d = Math.abs(cardCenters[i] - center);
+        if (d < distance) {
+          distance = d;
+          closestIdx = i;
+        }
+      }
+      display(all[closestIdx]);
+    }
+    raf = requestAnimationFrame(tick);
+  }
+
+  function schedule() {
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    last = 0;
+    if (quiet()) {
+      track.style.transform = 'none';
+      offset = 0;
+    }
+    if (visible && !document.hidden && !quiet()) raf = requestAnimationFrame(tick);
+  }
+
+  cards.forEach(c => {
+    const activate = () => {
+      holdUntil = performance.now() + 2500;
+      display(c);
+    };
+    c.addEventListener('pointerenter', activate);
+    c.addEventListener('focus', activate);
+    c.addEventListener('click', activate);
+  });
+
+  new IntersectionObserver(e => {
+    visible = e[0].isIntersecting;
+    schedule();
+  }).observe(section);
+
+  new ResizeObserver(measure).observe(section);
+  reduced.addEventListener('change', schedule);
+  document.addEventListener('visibilitychange', schedule);
+  document.addEventListener('connectivo:motion', schedule);
+  measure();
+  display(cards[0]);
+});
