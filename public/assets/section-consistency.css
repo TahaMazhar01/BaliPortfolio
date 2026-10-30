@@ -320,3 +320,22 @@
 @media(prefers-reduced-motion:reduce){.together-motion .wave-body>a,.together-motion .wave-body>a::before,.together-motion .wave-body>a>span,.together-motion .together-bottom button,.together-motion .together-bottom button>span{transition:none}}
 .together-motion .wave-stage:nth-child(2) .wave-header,.together-motion .wave-stage:nth-child(3) .wave-header{background:var(--card-tone)}
 @keyframes plan-rise{0%,100%{transform:translateY(5px);opacity:1}45%,70%{transform:translateY(-5px);opacity:1}}
+
+/* White pill controls and staggered horizontal section entrances. */
+.together-motion .wave-body>a{background:#fff;color:#25282d;border:1px solid #e2e2e2;border-radius:100px;padding:11px 22px;gap:10px;box-shadow:none}
+.together-motion .wave-body>a::before{display:none}
+.together-motion .wave-body>a>span{width:auto;height:auto;background:transparent;color:inherit;font-size:15px;border-radius:0}
+.together-motion .wave-body>a:is(:hover,:focus-visible){background:#fff;color:#b64e00;border-color:#b64e00}
+.together-motion .wave-body>a:focus-visible{outline:2px solid #df6500;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+ .together-motion.is-playing .wave-stage{animation:studio-card-side 850ms cubic-bezier(.16,1,.3,1) backwards}
+ .together-motion.is-playing .wave-stage:nth-child(2){animation-delay:180ms}
+ .together-motion.is-playing .wave-stage:nth-child(3){animation-delay:360ms}
+ .together-motion.is-playing .together-heading{animation:studio-content-side 800ms cubic-bezier(.16,1,.3,1) backwards}
+}
+@keyframes studio-card-side{from{translate:70px 0;opacity:0}to{translate:0 0;opacity:1}}
+@keyframes studio-content-side{from{translate:-35px 0;opacity:.3}to{translate:0 0;opacity:1}}
+@keyframes studio-copy-arrive{from{transform:translateX(-40px)}to{transform:translateX(0)}}
+/* Original image restored in a dedicated slot; text never overlays its content. */
+#home-studio .card-design .studio-card-photo{top:155px;height:calc(100% - 245px);object-fit:contain;object-position:center;padding:0 14px;box-sizing:border-box}
+@media(max-width:700px){#home-studio .card-design .studio-card-photo{top:170px;height:calc(100% - 270px)}}

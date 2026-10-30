@@ -2425,7 +2425,7 @@ export default function Page() {
             <div className="studio-service-cards">
               {[
                 {number:"01",title:"A clear plan.",text:"Define the problem, understand your users and agree on the first milestone.",tag:"SCOPE / USER JOURNEYS",image:"planning",alt:"Planning tasks on a glass project board",shape:"plan"},
-                {number:"02",title:"Design you can explore.",text:"See the screens and try the interactions before development begins.",tag:"UI / UX / PROTOTYPE",image:"design-portfolio",alt:"Black and red portfolio website with bold typography and selected project designs",shape:"design"},
+                {number:"02",title:"Design you can explore.",text:"See the screens and try the interactions before development begins.",tag:"UI / UX / PROTOTYPE",image:"design",alt:"Travel website interface design reference",shape:"design"},
                 {number:"03",title:"Ready for the real world.",text:"Build, connect and test your product. Launch with a clear handover.",tag:"BUILD / TEST / LAUNCH",image:"launch",alt:"Team collaborating at a project handover",shape:"build"}
               ].map(card=><article className={"studio-service-card glass-studio-card card-"+card.shape} key={card.number}>
                 <img className="studio-card-photo" src={"/assets/studio-glass/"+card.image+".jpg"} alt={card.alt} loading="lazy" />
@@ -2450,6 +2450,7 @@ export default function Page() {
     </>
   );
 }
+
 
 
 
