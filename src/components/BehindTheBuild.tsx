@@ -1,26 +1,29 @@
 import { useState } from 'react';
+
 const projects = [
- {id:'schedio',name:'Schedio',kind:'PRODUCTIVITY / WEB + MOBILE',headline:'One working day. One connected workspace.',problem:'Meetings, tasks and notes belong to the same working day. The product needs to keep those journeys connected.',decision:'Bring scheduling and availability into a shared workspace, with consistent journeys across web and mobile.',scope:['Booking & availability','Tasks & notes','Flutter mobile app'],image:'/assets/intro-schedio.jpg',href:'/project-schedio',note:'Interface study · sample content'},
- {id:'hrms',name:'BaliTech HRMS',kind:'OPERATIONS / CUSTOM SOFTWARE',headline:'People operations, with a place for every role.',problem:'Employees and managers need different views of attendance, leave, recruitment and payroll.',decision:'Organise the platform around those roles and connect everyday HR workflows in one system.',scope:['Employee & manager portals','Attendance & leave','Payroll workflows'],image:'/assets/intro-hrms.jpg',href:'/project-hrms',note:'Interface study · sample content'},
- {id:'frontier',name:'Frontier Bot',kind:'CONVERSATIONS / VOICE AI',headline:'Automation that knows when to hand over.',problem:'A qualification call needs a clear next step when the conversation is ready for a human team.',decision:'Connect conversational call handling, qualification and transfer within the wider dialer workflow.',scope:['Conversational call handling','Qualification flow','Human handoff'],image:'/assets/intro-frontier.jpg',href:'/project-frontier',note:'Visual simulation · no live calls'}
+ { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: 'https://cdn.21st.dev/assets/mirror/13/136a9ebd61301d447caa0b36be502f9ee34efbf02d3fc5b486d4e1b58665e325.jpg' },
+ { title: 'BaliTech HRMS', category: 'People operations / Software', href: '/project-hrms', image: 'https://cdn.21st.dev/assets/mirror/29/2960d6713f067e764e9d6dc6efda70bf3bd5f4565622a172b66e322db6dd2e92.jpg' },
+ { title: 'Frontier Bot', category: 'Conversations / Voice AI', href: '/project-frontier', image: 'https://cdn.21st.dev/assets/mirror/49/49bbd3006839a54893ff0c73dfe07e05210806d2805413d9440b3d8cc9bcfd95.jpg' },
+ { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: 'https://cdn.21st.dev/assets/mirror/3e/3ec3530692fd0fdaf48ea23992a81be8e1a179245feb0f34962e69967765f861.jpg' },
 ];
-export default function BehindTheBuild(){
- const [active,setActive]=useState(0);const project=projects[active];
- return <section id="home-expertise" className="build-stories" aria-labelledby="build-stories-title">
-  <div className="build-stories-kicker"><span>02 / BEHIND THE BUILD</span><span>THE THINKING BEHIND THE SCREENS</span></div>
-  <div className="build-stories-layout">
-   <div className="build-stories-intro"><h2 id="build-stories-title">GOOD DESIGN.<br/><em>A CLEAR <br/>REASON.</em></h2><p>Look beyond the interface. Explore the product need, the decisions behind it and what each build connects.</p>
-    <div className="build-story-selector" role="group" aria-label="Choose a project breakdown">{projects.map((p,i)=><button key={p.id} type="button" aria-pressed={active===i} aria-controls="build-story-detail" onClick={()=>setActive(i)}><span>0{i+1}</span><strong>{p.name}</strong><span aria-hidden="true">↗</span></button>)}</div>
-    <a className="build-all-work" href="/work">EXPLORE ALL PROJECTS <span>↗</span></a>
-   </div>
-   <div className="build-story-detail" id="build-story-detail" aria-live="polite" aria-atomic="true">
-    <div className="build-story-visual" key={project.id}><img src={project.image} alt={project.name+' — '+project.note} loading="lazy"/><span className="build-story-counter">0{active+1} / 03</span></div>
-    <div className="build-story-caption"><span>{project.kind}</span><span>{project.note}</span></div>
-    <h3>{project.headline}</h3>
-    <div className="build-story-reason"><div><span>01 / THE PRODUCT NEED</span><p>{project.problem}</p></div><div><span>02 / THE DESIGN DECISION</span><p>{project.decision}</p></div></div>
-    <div className="build-story-delivery"><div><span>CONNECTED IN THIS BUILD</span><ul>{project.scope.map(item=><li key={item}>{item}</li>)}</ul></div><a href={project.href}>View project <span aria-hidden="true">↗</span></a></div>
+
+export default function BehindTheBuild() {
+ const [active, setActive] = useState<number | null>(null);
+ return <section id="home-expertise" className="cinematic-projects" aria-labelledby="cinematic-title">
+  <div className="cinematic-inner">
+   <header className="cinematic-header"><div><span>02 / SELECTED PROJECTS</span><h2 id="cinematic-title">Behind the build.</h2></div><a href="/work">Explore the collection <span aria-hidden="true">↗</span></a></header>
+   <div className="cinematic-list" onMouseLeave={() => setActive(null)}>
+    {projects.map((project, index) => <article key={project.title} className={`cinematic-row${active === index ? ' is-active' : ''}`} onMouseEnter={() => setActive(index)} onFocus={() => setActive(index)} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setActive(null); }}>
+     <div className="cinematic-photo" aria-hidden="true"><img src={project.image} alt="" loading="lazy"/><div/></div>
+     <button className="cinematic-trigger" type="button" aria-expanded={active === index} aria-controls={`cinematic-detail-${index}`} onClick={() => setActive(index)}>
+      <span className="cinematic-index">0{index + 1}</span><h3>{project.title}</h3>
+     </button>
+     <div className="cinematic-meta" id={`cinematic-detail-${index}`}><span>{project.category}</span></div>
+     <a className="cinematic-link" href={project.href} aria-label={`View ${project.title} project`}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </article>)}
    </div>
   </div>
  </section>;
 }
+
 
