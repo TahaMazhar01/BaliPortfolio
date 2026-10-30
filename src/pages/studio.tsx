@@ -1,3 +1,4 @@
+import { RollingTextList } from "@/components/ui/rolling-list";
 import ServicesAccordion from "@/components/ServicesAccordion";
 import PricingSection from "@/components/PricingSection";
 import Head from "next/head";
@@ -188,77 +189,11 @@ export default function Page() {
               <span>[ 03 ] BUILT TOGETHER</span>
             </div>
           </section>
-          <section
-            className="process-section"
-            id="process"
-            aria-labelledby="process-title"
-          >
-            <div className="process-heading">
-              <p className="eyebrow">05 / THE WAY FORWARD</p>
-              <h2 id="process-title">
-                FROM A CONVERSATION
-                <br />
-                TO SOMETHING REAL.
-              </h2>
-              <p>
-                Four clear steps.
-                <br /> One shared direction.
-              </p>
-            </div>
-            <div className="process-grid">
-              <article className="process-step reveal">
-                <span className="process-number">01</span>
-                <div className="process-line">
-                  <i />
-                </div>
-                <h3>DISCOVER</h3>
-                <p>
-                  The right questions.
-                  <br /> A focused brief.
-                </p>
-                <span>YOUR IDEA, UNDERSTOOD.</span>
-              </article>
-              <article className="process-step reveal">
-                <span className="process-number">02</span>
-                <div className="process-line">
-                  <i />
-                </div>
-                <h3>DESIGN</h3>
-                <p>
-                  The flows, the feeling.
-                  <br /> A direction you can see.
-                </p>
-                <span>YOUR EXPERIENCE, SHAPED.</span>
-              </article>
-              <article className="process-step reveal">
-                <span className="process-number">03</span>
-                <div className="process-line">
-                  <i />
-                </div>
-                <h3>DEVELOP</h3>
-                <p>
-                  Working code.
-                  <br /> Considered details.
-                </p>
-                <span>YOUR PRODUCT, CONNECTED.</span>
-              </article>
-              <article className="process-step reveal">
-                <span className="process-number">04</span>
-                <div className="process-line">
-                  <i />
-                </div>
-                <h3>LAUNCH</h3>
-                <p>
-                  Out in the world.
-                  <br /> Ready for what’s next.
-                </p>
-                <span>YOUR NEXT CHAPTER.</span>
-              </article>
-            </div>
-          </section>
-          <ServicesAccordion />
+          <RollingTextList />
+
           <WorkingTogether />
           <PricingSection />
+          <ServicesAccordion />
        <SiteFooter />
         </main>
         <NavigationDialog />
@@ -274,3 +209,4 @@ export default function Page() {
     </>
   );
 }
+
