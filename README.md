@@ -46,3 +46,10 @@ Use a Next.js/Node-capable host (e.g. Vercel or `npm run build` + `npm start`). 
 
 ### AI analytics showcase
 The home AI tab adapts the supplied Analytics Bento component in src/components/ui/analytics-bento.tsx. All metrics are illustrative sample data. Tailwind utilities compile only for that component and are scoped to .ai-dashboard; no global reset is installed. Run npm run build:dashboard after editing its classes or src/styles/ai-dashboard.layout.css (also runs automatically during npm run build). The surrounding site keeps its existing CSS and animations.
+
+### Stable local preview (Windows)
+After `npm run build`, run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-preview.ps1`.
+This starts a hidden Node process independently of the terminal and avoids starting a duplicate on port 3000.
+Logs are in `%TEMP%\connectivo-preview`. The script prints the process ID.
+For a new production build, stop that specific preview PID first, build, then launch the script again; do not overwrite `.next` while the production server is serving it.
+Use `npm run dev` instead when actively editing and hot reload is needed. Run only one server on port 3000.

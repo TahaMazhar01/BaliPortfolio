@@ -1,11 +1,24 @@
-export default function PricingSection() {return (
+import { useEffect, useRef } from "react";
+export default function PricingSection() {
+ const videoRef = useRef<HTMLVideoElement>(null);
+ useEffect(() => {
+  const video=videoRef.current;
+  if(!video)return;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let visible=false;
+  const sync=()=>{if(visible&&!reduced.matches&&!document.hidden)video.play().catch(()=>{});else video.pause();};
+  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();});
+  observer.observe(video);reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
+  return()=>{observer.disconnect();reduced.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);};
+ },[]);
+ return (
           <section
             className="pricing-section"
             id="pricing"
             aria-labelledby="pricing-title"
           >
             <div className="pricing-skyline-bg" aria-hidden="true">
-              <img src="/assets/pricing-skyline.jpg" alt="" loading="lazy" />
+              <video ref={videoRef} src="/assets/pricing-background.mp4" muted loop playsInline preload="metadata" tabIndex={-1} />
             </div>
             <div className="pricing-inner">
               <div className="pricing-header">
