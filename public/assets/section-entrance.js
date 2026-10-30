@@ -24,3 +24,21 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 
 // Replay the studio cards when the section re-enters the viewport.
 (()=>{const section=document.querySelector('#home-studio');if(!section)return;const cards=[...section.querySelectorAll('.studio-service-card')];const reduce=matchMedia('(prefers-reduced-motion:reduce)');let active=false,animations=[];new IntersectionObserver(entries=>{const shown=entries[0].isIntersecting;if(shown&&!active){animations.forEach(a=>a.cancel());if(!reduce.matches&&!document.body.classList.contains('motion-paused'))animations=cards.map((card,i)=>card.animate([{opacity:0,transform:'translateX('+ (i%2?70:-70) +'px)'},{opacity:1,transform:'translateX(0)'}],{duration:850,delay:i*140,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}));}active=shown;},{threshold:.18}).observe(section);reduce.addEventListener('change',()=>{if(reduce.matches)animations.forEach(a=>a.cancel())});})();
+
+// Individual expertise cards reveal again on return, without hiding static content.
+(() => {
+ const section = document.querySelector('#home-expertise');
+ if (!section) return;
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+ const animations = new Map();
+ const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+  if (!entry.isIntersecting) { animations.get(entry.target)?.cancel(); animations.delete(entry.target); return; }
+  if (reduce.matches || animations.has(entry.target)) return;
+  const index = [...section.querySelectorAll('.service-tile')].indexOf(entry.target);
+  animations.set(entry.target, entry.target.animate([
+   {opacity:0, translate:'0 38px'}, {opacity:1, translate:'0 0'}
+  ], {duration:750, delay:index*100, easing:'cubic-bezier(.16,1,.3,1)', fill:'backwards'}));
+ }), {threshold:.2});
+ section.querySelectorAll('.service-tile').forEach(card => observer.observe(card));
+ reduce.addEventListener('change', () => {if(reduce.matches) {animations.forEach(a=>a.cancel()); animations.clear();}});
+})();

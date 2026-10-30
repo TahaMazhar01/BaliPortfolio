@@ -94,3 +94,11 @@
 :is(.tech-orbit-left>p,.tech-stat-row>span){color:#22262d;font-weight:500;}
 :is(.tech-kicker-line,.tech-stat-pill,.tech-orbit-link){color:#252a32;font-weight:600;}
 :is(.tech-well-sub,.technology-intro,.product-top,.product-description,.product-bottom,.preview-disclaimer,.app-demo-label){color:var(--reading-ink);font-weight:500;}
+
+/* Connected Expertise: tactile cards, with keyboard and reduced-motion parity. */
+#home-expertise .service-tile{transition:transform .35s ease,box-shadow .35s ease}
+#home-expertise .service-tile:is(:hover,:focus-visible){transform:translateY(-7px);box-shadow:0 14px 30px #0005;outline:2px solid #ff7900;outline-offset:3px}
+#home-expertise .tile-top>span:last-child{transition:transform .35s ease}
+#home-expertise .service-tile:is(:hover,:focus-visible) .tile-top>span:last-child{transform:translate(3px,-3px)}
+#home-expertise .service-tile:focus-visible .service-art>*{transform:translateY(-6px) rotate(-3deg)}
+@media(prefers-reduced-motion:reduce){#home-expertise .service-tile,#home-expertise .tile-top>span:last-child{transition:none}#home-expertise .service-tile:is(:hover,:focus-visible),#home-expertise .service-tile:is(:hover,:focus-visible) .service-art>*,#home-expertise .service-tile:is(:hover,:focus-visible) .tile-top>span:last-child{transform:none}}

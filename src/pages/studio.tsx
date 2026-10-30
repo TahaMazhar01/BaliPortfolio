@@ -1,3 +1,5 @@
+import ServicesAccordion from "@/components/ServicesAccordion";
+import PricingSection from "@/components/PricingSection";
 import Head from "next/head";
 import WorkingTogether from "@/components/WorkingTogether";
 import data from "@/data/pages.json";
@@ -254,71 +256,9 @@ export default function Page() {
               </article>
             </div>
           </section>
-          <section className="faq-section" aria-labelledby="faq-title">
-            <div>
-              <p className="eyebrow">A LITTLE CLARITY</p>
-              <h2 className="display" id="faq-title">
-                GOOD
-                <br />
-                <span>QUESTIONS.</span>
-              </h2>
-            </div>
-            <div className="faq-list">
-              <details name="studio-faq">
-                <summary>
-                  Can you design and develop the whole product?
-                  <svg>
-                    <use href="#i-plus" />
-                  </svg>
-                </summary>
-                <p>
-                  Yes. We can work from structure and interface design through
-                  development and launch, or focus on a specific part of an
-                  existing product.
-                </p>
-              </details>
-              <details name="studio-faq">
-                <summary>
-                  Can you work with our existing systems?
-                  <svg>
-                    <use href="#i-plus" />
-                  </svg>
-                </summary>
-                <p>
-                  Yes. We start by understanding the current system, then agree
-                  on the changes that will make a practical difference: an
-                  interface update, a new feature or an integration.
-                </p>
-              </details>
-              <details name="studio-faq">
-                <summary>
-                  What kinds of AI projects can we explore?
-                  <svg>
-                    <use href="#i-plus" />
-                  </svg>
-                </summary>
-                <p>
-                  AI assistants, voice workflows, automated handoffs and tools
-                  for your business information. The right scope depends on your
-                  systems, data and review requirements.
-                </p>
-              </details>
-              <details name="studio-faq">
-                <summary>
-                  How do pricing and timelines work?
-                  <svg>
-                    <use href="#i-plus" />
-                  </svg>
-                </summary>
-                <p>
-                  Share what you want to build, your current systems and your
-                  target launch date. We can then discuss scope, milestones and
-                  a project estimate.
-                </p>
-              </details>
-            </div>
-          </section>
+          <ServicesAccordion />
           <WorkingTogether />
+          <PricingSection />
        <SiteFooter />
         </main>
         <NavigationDialog />
