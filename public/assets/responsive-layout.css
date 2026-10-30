@@ -269,3 +269,15 @@ html{scroll-behavior:smooth}
 /* Animate the copy without transforming the interactive demo's scroll container. */
 .product-panel.is-entering{animation:none}.product-panel.is-entering .product-copy{animation:product-enter .45s ease both}
 @media(prefers-reduced-motion:reduce){.product-panel.is-entering .product-copy{animation:none}}
+/* Keep the toolkit's typography inside the visible well at laptop heights. */
+.technology-section.has-sphere-cradle{height:auto;min-height:100svh;--orbit-size:clamp(170px,27svh,270px);--orbit-overlap:calc(var(--orbit-size)*.48)}
+.technology-section.has-sphere-cradle .tech-sphere-cradle{margin-bottom:calc(var(--orbit-overlap)*-1);padding:12px}
+.technology-section.has-sphere-cradle .tech-sphere-cradle .tool-sphere{width:var(--orbit-size);height:var(--orbit-size)}
+.technology-section.has-sphere-cradle .tech-dark-well{padding-top:calc(var(--orbit-overlap) + 22px);flex:1 0 auto;gap:12px}
+.technology-section.has-sphere-cradle .technology-name{height:clamp(64px,12svh,120px);line-height:1;display:flex;align-items:center;justify-content:center;overflow:visible}
+.technology-section.has-sphere-cradle .technology-stage{flex:0 0 auto;gap:8px}
+.technology-section.has-sphere-cradle .technology-deck,.technology-section.has-sphere-cradle .technology-group{height:96px}
+.technology-section.has-sphere-cradle .technology-card,.technology-section.has-sphere-cradle .technology-card.is-active{width:58px;height:58px;flex-basis:58px}
+@media(min-width:901px) and (max-height:700px){.technology-section.has-sphere-cradle{padding-block:12px;--orbit-size:180px}.technology-section.has-sphere-cradle .tech-well-title{font-size:25px}.technology-section.has-sphere-cradle .tech-well-sub{font-size:13px}.technology-section.has-sphere-cradle .tech-dark-well{padding-bottom:12px;gap:6px}}
+@media(max-width:600px){.technology-section.has-sphere-cradle{--orbit-size:210px}.technology-section.has-sphere-cradle .tech-well-copy{padding-inline:4px}.technology-section.has-sphere-cradle .tech-well-sub{font-size:14px}.technology-section.has-sphere-cradle .technology-name{height:70px}}
+@media(max-width:600px) and (max-height:650px){.technology-section.has-sphere-cradle{--orbit-size:160px;padding-block:10px}.technology-section.has-sphere-cradle .tech-well-title{font-size:22px}.technology-section.has-sphere-cradle .tech-well-sub{font-size:13px}.technology-section.has-sphere-cradle .tech-dark-well{padding-bottom:12px;gap:8px}.technology-section.has-sphere-cradle .technology-name{height:60px}.technology-section.has-sphere-cradle .technology-deck,.technology-section.has-sphere-cradle .technology-group{height:86px}}

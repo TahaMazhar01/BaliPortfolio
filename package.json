@@ -4,11 +4,13 @@
   "description": "Go Connectivo portfolio — Next.js, React and TypeScript",
   "scripts": {
     "dev": "next dev --port 3000",
-    "build": "next build",
+    "build": "npm run build:dashboard && next build",
     "start": "next start --port 3000",
     "typecheck": "tsc --noEmit",
     "test:browser": "node scripts/check-migration.cjs && node scripts/check-interactions.cjs",
-    "test:responsive": "node scripts/check-responsive.cjs"
+    "test:responsive": "node scripts/check-responsive.cjs",
+    "build:dashboard": "node scripts/build-dashboard-css.cjs",
+    "test:dashboard": "node scripts/check-dashboard.cjs"
   },
   "repository": {
     "type": "git",
@@ -28,10 +30,13 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.64.1",
+    "@tailwindcss/cli": "^4.3.3",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.32",
     "prettier": "^3.9.10",
+    "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3"
   },
   "private": true

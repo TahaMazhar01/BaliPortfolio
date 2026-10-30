@@ -1,6 +1,6 @@
 (()=>{
 const root=document.querySelector('.product-showcase');if(!root)return;
-const tabs=[...root.querySelectorAll('[role=tab]')],panels=[...root.querySelectorAll('[role=tabpanel]')],reduced=matchMedia('(prefers-reduced-motion:reduce)');
+const tabs=[...root.querySelectorAll('.product-tabs [role=tab]')],panels=[...root.querySelectorAll('[role=tabpanel]')],reduced=matchMedia('(prefers-reduced-motion:reduce)');
 let timers=[],active='web',visible=false;
 const paused=()=>reduced.matches||document.body.classList.contains('motion-paused');
 function stopWeb(){root.classList.remove('gallery-running','app-gallery-running')}

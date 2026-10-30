@@ -82,7 +82,8 @@
       "/assets/testimonials-marquee.css",
       "/assets/site-type.css",
       "/assets/gallery-sphere.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/ai-dashboard.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -101,7 +102,6 @@
       "/assets/testimonials-marquee.js",
       "/assets/web-gallery.js",
       "/assets/app-gallery.js",
-      "/assets/ai-studio.js",
       "/assets/tool-sphere.js"
     ]
   },

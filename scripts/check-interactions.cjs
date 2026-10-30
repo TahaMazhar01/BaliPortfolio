@@ -42,19 +42,24 @@ const assert = require("node:assert/strict");
       before,
     );
     await p.locator("#cap-ai").click();
-    for (const mode of ["automation", "rag", "voice"]) {
-      await p.locator(`[data-ai-mode=${mode}]`).click();
-      await p.locator("[data-ai-play]").click();
-      await p.waitForTimeout(3650);
-      assert.equal(
-        await p.locator("[data-ai-state]").textContent(),
-        "Demo complete",
-      );
+    for (const mode of ["Automation", "RAG", "Voice"]) {
+      const button = p.getByRole("button", { name: mode, exact: true });
+      await button.click();
+      assert.equal(await button.getAttribute("aria-pressed"), "true");
     }
+    const model = p.getByRole("tab", { name: "Model B", exact: true });
+    await model.click();
+    assert.equal(await model.getAttribute("aria-selected"), "true");
     await locate("#technologies");
-    const name = await p.locator(".technology-name").textContent();
-    await p.waitForTimeout(3500);
-    assert.notEqual(await p.locator(".technology-name").textContent(), name);
+    await p.mouse.move(0, 0);
+    await p.waitForTimeout(2700);
+    const marquee = p.locator(".technology-track");
+    const marqueeBefore = await marquee.evaluate((e) => e.style.transform);
+    await p.waitForTimeout(700);
+    assert.notEqual(
+      await marquee.evaluate((e) => e.style.transform),
+      marqueeBefore,
+    );
     await p.goto("http://localhost:3000/work.html");
     await p.waitForFunction(
       () => document.documentElement.dataset.portfolioReady === "true",

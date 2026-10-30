@@ -60,7 +60,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
   }
 
   function fit() {
-    name.style.fontSize = Math.min(240, section.clientWidth * 0.88 / (Math.max(current.length, 4) * 0.62)) + 'px';
+    name.style.fontSize = Math.min(240, name.clientHeight * .86, name.clientWidth / (Math.max(current.length, 4) * 0.62)) + 'px';
   }
 
   function tick(t) {

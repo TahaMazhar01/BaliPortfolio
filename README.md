@@ -43,3 +43,6 @@ Use a Next.js/Node-capable host (e.g. Vercel or `npm run build` + `npm start`). 
 ## Checks
 
 `npm run typecheck` and `npm run build` are required. Browser regression checks are in `scripts/`; run them against a running server. Install a Playwright browser with `npx playwright install chromium` if Chrome is unavailable.
+
+### AI analytics showcase
+The home AI tab adapts the supplied Analytics Bento component in src/components/ui/analytics-bento.tsx. All metrics are illustrative sample data. Tailwind utilities compile only for that component and are scoped to .ai-dashboard; no global reset is installed. Run npm run build:dashboard after editing its classes or src/styles/ai-dashboard.layout.css (also runs automatically during npm run build). The surrounding site keeps its existing CSS and animations.
