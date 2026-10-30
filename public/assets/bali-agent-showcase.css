@@ -1,18 +1,18 @@
 /* Focused AI image gallery: the original curved interaction, without the prism mashup. */
-#ai-solutions{background:#0e1013;background-image:none;padding:clamp(24px,4svh,46px) 4%;}
-#ai-solutions .ex-heading{margin:0 0 24px;display:block;text-align:center;}
-#ai-solutions .ex-heading h2{font-size:clamp(32px,3.4vw,60px);line-height:1.1;}
-#ai-solutions .wheel-layout{height:clamp(280px,55svh,620px);gap:4%;margin:0;width:100%;}
-#ai-solutions .wheel-preview{position:relative;width:64%;border:1px solid #ffffff25;border-radius:16px;background:#15181e;box-shadow:0 20px 70px #0004;}
-#ai-solutions .preview-toolbar{position:absolute;right:12px;top:12px;z-index:4;padding:0;border:0;}
-#ai-solutions .preview-toolbar>span,#ai-solutions .preview-caption,#ai-solutions .wheel-detail{display:none;}
-#ai-solutions .preview-expand{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff50;border-radius:50%;background:#111820e8;color:white;font-size:24px;}
-#ai-solutions .wheel-preview .wheel-photo,#ai-solutions .wheel-preview .wheel-photo img{background:#15181e;}
-#ai-solutions .wheel-preview .wheel-photo img{padding:10px;object-fit:contain;}
-#ai-solutions .wheel-option{left:16%;font-size:clamp(18px,1.5vw,26px);line-height:1.25;white-space:normal;max-width:84%;}
-#ai-solutions .wheel-marker{left:calc(16% - 24px);width:9px;height:9px;}
-#ai-solutions .wheel-controls{margin:16px 0 0;justify-content:flex-end;gap:20px;}
-#ai-solutions .wheel-controls button{width:44px;height:44px;border-radius:50%;}
+:is(#ai-solutions,#ui-styles,#website-themes){background:#0e1013;background-image:none;padding:clamp(24px,4svh,46px) 4%;}
+:is(#ai-solutions,#ui-styles,#website-themes) .ex-heading{margin:0 0 24px;display:block;text-align:center;}
+:is(#ai-solutions,#ui-styles,#website-themes) .ex-heading h2{font-size:clamp(32px,3.4vw,60px);line-height:1.1;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-layout{height:clamp(280px,55svh,620px);gap:4%;margin:0;width:100%;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview{position:relative;width:64%;border:1px solid #ffffff25;border-radius:16px;background:#15181e;box-shadow:0 20px 70px #0004;}
+:is(#ai-solutions,#ui-styles,#website-themes) .preview-toolbar{position:absolute;right:12px;top:12px;z-index:4;padding:0;border:0;}
+:is(#ai-solutions,#ui-styles,#website-themes) .preview-toolbar>span,:is(#ai-solutions,#ui-styles,#website-themes) .preview-caption,:is(#ai-solutions,#ui-styles,#website-themes) .wheel-detail{display:none;}
+:is(#ai-solutions,#ui-styles,#website-themes) .preview-expand{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff50;border-radius:50%;background:#111820e8;color:white;font-size:24px;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview .wheel-photo,:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview .wheel-photo img{background:#15181e;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview .wheel-photo img{padding:10px;object-fit:contain;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-option{left:16%;font-size:clamp(18px,1.5vw,26px);line-height:1.25;white-space:normal;max-width:84%;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-marker{left:calc(16% - 24px);width:9px;height:9px;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-controls{margin:16px 0 0;justify-content:flex-end;gap:20px;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-controls button{width:44px;height:44px;border-radius:50%;}
 .expertise-cosmic-hero{isolation:isolate;position:relative;display:grid;place-items:center;min-height:100svh;background:#100507;color:#fff;overflow:hidden;padding:130px 24px 46px;}
 .expertise-cosmic-hero .cosmic-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;}
 .expertise-cosmic-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(#08020822,#08020818 45%,#080208a6);z-index:-1;}
@@ -31,14 +31,18 @@
 .cosmic-content a:focus-visible,.cosmic-content button:focus-visible{outline:3px solid #ff7900;outline-offset:5px;}
 .cosmic-content{animation:cosmic-enter .8s ease both;}
 @keyframes cosmic-enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-@media(max-width:900px){#ai-solutions .wheel-preview{width:60%}#ai-solutions .wheel-option{font-size:18px}.expertise-cosmic-hero{padding-top:110px}}
-@media(max-width:600px){#ai-solutions{padding:24px 18px}#ai-solutions .ex-heading h2{font-size:30px}#ai-solutions .wheel-layout{height:auto;flex-direction:column;gap:8px}#ai-solutions .wheel-preview{width:100%;height:clamp(180px,30svh,280px)}#ai-solutions .wheel-stage{height:220px;width:100%;flex:none}#ai-solutions .wheel-option{left:30%;max-width:70%;font-size:18px}#ai-solutions .wheel-marker{left:calc(30% - 24px)}#ai-solutions .wheel-controls{margin-top:0}.expertise-cosmic-hero{padding:100px 20px 30px}.expertise-cosmic-hero h1{font-size:clamp(50px,13vw,76px)}.cosmic-badge{font-size:10px;gap:7px}.cosmic-links{gap:16px 22px}.cosmic-links a{font-size:12px}.cosmic-desktop-break{display:none}.cosmic-actions{gap:12px;margin-top:22px}.cosmic-actions a,.cosmic-actions button{font-size:13px;padding:12px 16px;gap:12px}}
-@media(max-width:600px) and (max-height:700px){#ai-solutions .wheel-preview{height:160px}#ai-solutions .wheel-stage{height:190px}#ai-solutions .ex-heading{margin-bottom:12px}.expertise-cosmic-hero{padding-top:86px}.expertise-cosmic-hero h1{font-size:48px;margin:16px 0}.cosmic-content>p{font-size:14px}.cosmic-links{margin-top:22px}}
+@media(max-width:900px){:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview{width:60%}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-option{font-size:18px}.expertise-cosmic-hero{padding-top:110px}}
+@media(max-width:600px){:is(#ai-solutions,#ui-styles,#website-themes){padding:24px 18px}:is(#ai-solutions,#ui-styles,#website-themes) .ex-heading h2{font-size:30px}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-layout{height:auto;flex-direction:column;gap:8px}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview{width:100%;height:clamp(180px,30svh,280px)}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-stage{height:220px;width:100%;flex:none}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-option{left:30%;max-width:70%;font-size:18px}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-marker{left:calc(30% - 24px)}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-controls{margin-top:0}.expertise-cosmic-hero{padding:100px 20px 30px}.expertise-cosmic-hero h1{font-size:clamp(50px,13vw,76px)}.cosmic-badge{font-size:10px;gap:7px}.cosmic-links{gap:16px 22px}.cosmic-links a{font-size:12px}.cosmic-desktop-break{display:none}.cosmic-actions{gap:12px;margin-top:22px}.cosmic-actions a,.cosmic-actions button{font-size:13px;padding:12px 16px;gap:12px}}
+@media(max-width:600px) and (max-height:700px){:is(#ai-solutions,#ui-styles,#website-themes) .wheel-preview{height:160px}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-stage{height:190px}:is(#ai-solutions,#ui-styles,#website-themes) .ex-heading{margin-bottom:12px}.expertise-cosmic-hero{padding-top:86px}.expertise-cosmic-hero h1{font-size:48px;margin:16px 0}.cosmic-content>p{font-size:14px}.cosmic-links{margin-top:22px}}
 @media(prefers-reduced-motion:reduce){.cosmic-content{animation:none}}
 /* The shared navigation overlays this hero, so it must not add a second viewport offset. */
-body:has(.expertise-cosmic-hero) .site-header{position:absolute!important;top:0;left:0;width:100%;z-index:100;background:transparent;border:0;padding:20px 4%;color:white;}
-body:has(.expertise-cosmic-hero) .site-header .main-nav a,body:has(.expertise-cosmic-hero) .site-header .header-contact{color:white;}
+body:has(.expertise-cosmic-hero) .site-header{position:absolute!important;top:0;left:0;width:100%;z-index:100;background:white;border:0;padding:16px 4%;color:#111317;}
+body:has(.expertise-cosmic-hero) .site-header .main-nav a,body:has(.expertise-cosmic-hero) .site-header .header-contact{color:#111317;}
 body:has(.expertise-cosmic-hero) .site-header .brand{background:#ffffffed!important;padding:6px!important;border-radius:6px;}
 @media(min-width:601px) and (max-height:750px){.expertise-cosmic-hero{padding:112px 24px 20px}.expertise-cosmic-hero h1{font-size:54px;margin:12px 0}.cosmic-content>p{font-size:16px;line-height:1.5}.cosmic-badge{padding:5px 12px 5px 6px}.cosmic-actions{margin-top:18px}.cosmic-actions a,.cosmic-actions button{padding:11px 20px}.cosmic-links{margin-top:20px}}
-body:has(.expertise-cosmic-hero) .site-header .menu-toggle span{background:white;}
+body:has(.expertise-cosmic-hero) .site-header .menu-toggle span{background:#111317;}
 @media(max-width:600px) and (max-height:700px){.expertise-cosmic-hero{padding-top:80px;padding-bottom:16px}.expertise-cosmic-hero h1{font-size:44px;margin:12px 0}.cosmic-links{margin-top:16px}}
+
+:is(#ai-solutions,#ui-styles,#website-themes){color:#f5f5f5;background:#0e1013!important;background-image:none!important;}
+:is(#ai-solutions,#ui-styles,#website-themes) .ex-kicker,:is(#ai-solutions,#ui-styles,#website-themes) .ex-heading>p,:is(#ai-solutions,#ui-styles,#website-themes) .wheel-controls>p{display:none;}
+:is(#ai-solutions,#ui-styles,#website-themes) .wheel-option{color:#b8bdc9}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-option[aria-selected=true]{color:#ff8a29}:is(#ai-solutions,#ui-styles,#website-themes) .wheel-controls button{color:white;border-color:#ffffff35;}

@@ -13,7 +13,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -45,7 +46,8 @@
       "/assets/site-type.css",
       "/assets/gallery-sphere.css",
       "/assets/responsive-layout.css",
-      "/assets/bali-agent-showcase.css"
+      "/assets/bali-agent-showcase.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -84,7 +86,8 @@
       "/assets/site-type.css",
       "/assets/gallery-sphere.css",
       "/assets/responsive-layout.css",
-      "/assets/ai-dashboard.css"
+      "/assets/ai-dashboard.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -120,7 +123,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -148,7 +152,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -176,7 +181,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -204,7 +210,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -232,7 +239,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -260,7 +268,8 @@
       "/assets/multipage.css",
       "/assets/page-stack.css",
       "/assets/site-type.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",
@@ -291,7 +300,8 @@
       "/assets/page-stack.css",
       "/assets/site-type.css",
       "/assets/tilted-work.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",

@@ -523,7 +523,7 @@ export default function Page() {
                     className="preview-expand"
                     aria-label="Enlarge selected preview"
                   >
-                    EXPAND ↗
+                    ↗
                   </button>
                 </div>
                 <div className="wheel-photo">
@@ -705,7 +705,7 @@ export default function Page() {
                     className="preview-expand"
                     aria-label="Enlarge selected preview"
                   >
-                    EXPAND ↗
+                    ↗
                   </button>
                 </div>
                 <div className="wheel-photo">

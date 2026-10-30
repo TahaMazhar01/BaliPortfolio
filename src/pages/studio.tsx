@@ -1,4 +1,5 @@
 import Head from "next/head";
+import WorkingTogether from "@/components/WorkingTogether";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
 import NavigationDialog from "@/components/NavigationDialog";
@@ -263,7 +264,7 @@ export default function Page() {
               </h2>
             </div>
             <div className="faq-list">
-              <details>
+              <details name="studio-faq">
                 <summary>
                   Can you design and develop the whole product?
                   <svg>
@@ -276,7 +277,7 @@ export default function Page() {
                   existing product.
                 </p>
               </details>
-              <details>
+              <details name="studio-faq">
                 <summary>
                   Can you work with our existing systems?
                   <svg>
@@ -289,7 +290,7 @@ export default function Page() {
                   interface update, a new feature or an integration.
                 </p>
               </details>
-              <details>
+              <details name="studio-faq">
                 <summary>
                   What kinds of AI projects can we explore?
                   <svg>
@@ -302,7 +303,7 @@ export default function Page() {
                   systems, data and review requirements.
                 </p>
               </details>
-              <details>
+              <details name="studio-faq">
                 <summary>
                   How do pricing and timelines work?
                   <svg>
@@ -317,48 +318,8 @@ export default function Page() {
               </details>
             </div>
           </section>
-          <section className="editorial-content">
-            <p className="eyebrow">WORKING TOGETHER</p>
-            <div className="editorial-heading">
-              <h2>
-                LESS GUESSWORK.
-                <br />
-                MORE SHARED CONTEXT.
-              </h2>
-              <p>Start with the context. Shape the right next step.</p>
-            </div>
-            <div className="editorial-grid">
-              <article>
-                <span className="editorial-number">01</span>
-                <h3>Bring the business context</h3>
-                <p>
-                  Tell us what your team does, who the product serves and where
-                  the current experience creates friction. Existing screens,
-                  examples and real workflows are useful starting points.
-                </p>
-              </article>
-              <article>
-                <span className="editorial-number">02</span>
-                <h3>Make decisions visible</h3>
-                <p>
-                  A clear brief and an agreed design direction make feedback
-                  more useful. We aim to connect design choices to the people,
-                  tasks and constraints they need to support.
-                </p>
-              </article>
-              <article>
-                <span className="editorial-number">03</span>
-                <h3>Keep the whole journey in view</h3>
-                <p>
-                  A polished homepage is one part of the experience. Navigation,
-                  forms, internal screens and handoffs deserve the same
-                  attention because they determine how the product works day to
-                  day.
-                </p>
-              </article>
-            </div>
-          </section>
-          <SiteFooter />
+          <WorkingTogether />
+       <SiteFooter />
         </main>
         <NavigationDialog />
         <ProjectDialog />
