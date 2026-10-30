@@ -265,3 +265,26 @@
 @media(min-width:901px) and (max-height:720px){.wave-stages{max-width:970px;gap:22px}.wave-header{padding:14px 12px 48px}.wave-number{font-size:44px;margin-bottom:8px}.wave-header h3{font-size:20px;margin-bottom:7px}.together-motion svg.wave-divider{height:48px}.wave-body{padding:0 20px 15px}.wave-body .stage-illustration{height:76px;margin-bottom:4px}.wave-body p{font-size:14px;min-height:44px}.wave-body footer{margin:10px 0 12px;font-size:11px}.wave-body>a{padding:7px 14px}}
 @media(max-width:800px){.wave-stages{max-width:420px;gap:24px}.wave-header{padding:24px 16px 65px}.wave-number{font-size:60px}.wave-body{padding:0 26px 24px}.wave-body p{min-height:0}.wave-stage.is-current{transform:none}}
 @media(prefers-reduced-motion:reduce){.wave-stage,.wave-body>a{transition:none!important}}
+
+/* Flat brand orange for all milestone cards and animated symbols. */
+.together-motion{--milestone-orange:#db6000}
+.together-motion .wave-header,.together-motion .wave-stage:nth-child(2) .wave-header,.together-motion .wave-stage:nth-child(3) .wave-header{background:var(--milestone-orange)}
+.together-motion .wave-stage,.together-motion .wave-stage.is-current{box-shadow:none}
+.together-motion .wave-echo,.together-motion .wave-line{display:none}
+.together-motion .stage-illustration{background:none}
+.together-motion .motion-plan i,.together-motion .motion-plan span,.together-motion .motion-preview span,.together-motion .motion-preview header i{background:var(--milestone-orange)}
+.together-motion .motion-preview{background:white;border-color:var(--milestone-orange)}
+.together-motion .motion-preview header{border-color:#ddd}
+.together-motion .motion-preview>b{background:none;border-left:3px solid var(--milestone-orange);width:2px;animation:flat-preview-scan 3.6s ease-in-out infinite}
+.together-motion .ring-progress,.together-motion .motion-deliver path{stroke:var(--milestone-orange)}
+.together-motion .ring-track{stroke:#e7e7e7}
+@keyframes flat-preview-scan{0%,100%{left:8%;opacity:0}20%,80%{opacity:1}90%{left:92%;opacity:0}}
+/* Frame the supplied portfolio's hero, with a top-aligned crop rather than squeezing the full page. */
+#home-studio .glass-studio-card.card-design{background:#0d0d0f}
+#home-studio .card-design .studio-card-photo{inset:112px 0 auto;width:100%;height:calc(100% - 192px);padding:0;object-fit:cover;object-position:center top;filter:none;transform:none}
+#home-studio .card-design::before,#home-studio .card-design::after{display:none}
+#home-studio .card-design:hover .studio-card-photo{transform:none}
+#home-studio .card-design .glass-card-heading,#home-studio .card-design .glass-card-caption{text-shadow:none}
+@media(max-width:700px){#home-studio .card-design .studio-card-photo{top:140px;height:calc(100% - 230px)}}
+#home-studio .card-design .studio-card-photo{top:140px;height:calc(100% - 220px)}
+@media(max-width:700px){#home-studio .card-design .studio-card-photo{top:150px;height:calc(100% - 240px)}}

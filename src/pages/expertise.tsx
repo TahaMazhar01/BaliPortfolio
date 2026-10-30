@@ -1,4 +1,4 @@
-import EngagementSection from "@/components/EngagementSection";
+
 import Head from "next/head";
 import ResponsiveHeroBanner from "@/components/ui/responsive-hero-banner";
 import data from "@/data/pages.json";
@@ -784,7 +784,7 @@ export default function Page() {
             </div>
             <div className="stack-shade" data-stack-shade aria-hidden="true" />
           </section>
-          <EngagementSection />
+
           <section
             className="technology-section"
             id="technologies"
@@ -1034,3 +1034,4 @@ export default function Page() {
     </>
   );
 }
+
