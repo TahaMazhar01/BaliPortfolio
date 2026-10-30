@@ -84,6 +84,7 @@
      item.layer.dataset.covered = String(isCovered);
      item.layer.dataset.stackCovered = String(isCovered);
      item.surface.style.visibility = isCovered ? 'hidden' : '';
+     item.section.dispatchEvent(new CustomEvent('connectivo:coverage', {detail:{covered:isCovered}}));
     }
    }
   });
@@ -117,12 +118,13 @@
   const modeBtns = [...pricingSec.querySelectorAll('[data-pricing-mode]')];
   const badge = pricingSec.querySelector('[data-active-plan-badge]');
   const sel = pricingSec.querySelector('[data-pricing-select]');
-  const form = pricingSec.querySelector('[data-pricing-form]');
 
   function syncPlan(id) {
    cards.forEach(c => {
     const active = c.dataset.planId === id;
     c.classList.toggle('is-selected', active);
+    const button=c.querySelector('[data-select-plan]');
+    if(button)button.setAttribute('aria-pressed',String(active));
     if (active && badge) {
      const w = c.getAttribute('data-whole-' + mode);
      const d = c.getAttribute('data-dec-' + mode);
@@ -135,7 +137,7 @@
 
   modeBtns.forEach(btn => btn.addEventListener('click', () => {
    mode = btn.dataset.pricingMode;
-   modeBtns.forEach(b => b.classList.toggle('is-active', b === btn));
+   modeBtns.forEach(b => {b.classList.toggle('is-active', b === btn);b.setAttribute('aria-pressed',String(b===btn));});
    cards.forEach(c => {
     const w = c.querySelector('[data-price-whole]');
     const d = c.querySelector('[data-price-dec]');
@@ -155,6 +157,7 @@
   cards.forEach(c => {
    c.addEventListener('click', () => syncPlan(c.dataset.planId));
    c.addEventListener('pointermove', e => {
+    if(reduced.matches || e.pointerType==='touch')return;
     const r = c.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width - 0.5;
     const y = (e.clientY - r.top) / r.height - 0.5;
@@ -170,26 +173,7 @@
   });
 
   if (sel) sel.addEventListener('change', () => syncPlan(sel.value));
-  if (form) form.addEventListener('submit', e => {
-   e.preventDefault();
-   const btn = form.querySelector('button[type="submit"]');
-   if (btn) {
-    const orig = btn.textContent;
-    btn.textContent = '✓ Plan Locked & Sent!';
-    btn.classList.add('is-sent');
-    setTimeout(() => {
-     btn.textContent = orig;
-     btn.classList.remove('is-sent');
-     form.reset();
-     syncPlan(sel ? sel.value : 'premium');
-    }, 3200);
-   }
-   const toast = document.getElementById('toast');
-   if (toast) {
-    toast.textContent = 'Plan request received — our team will reply within 24 hours.';
-    toast.classList.add('is-visible');
-    setTimeout(() => toast.classList.remove('is-visible'), 3500);
-   }
-  });
+  syncPlan(pricingSec.querySelector('.is-selected')?.dataset.planId || 'premium');
+
  }
 })();

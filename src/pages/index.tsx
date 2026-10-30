@@ -2943,10 +2943,10 @@ export default function Page() {
                 <div className="pricing-kicker-row">
                   <span>06 / INVESTMENT &amp; PLANS</span>
                   <div className="pricing-mode-switch" role="group" aria-label="Billing mode">
-                    <button type="button" className="is-active" data-pricing-mode="monthly">
+                    <button type="button" className="is-active" data-pricing-mode="monthly" aria-pressed="true">
                       Monthly Care
                     </button>
-                    <button type="button" data-pricing-mode="sprint">
+                    <button type="button" data-pricing-mode="sprint" aria-pressed="false">
                       Project Sprint <em>SAVE 20%</em>
                     </button>
                   </div>
@@ -3046,6 +3046,8 @@ export default function Page() {
                         type="button"
                         className="pricing-select-btn"
                         data-select-plan={plan.id}
+                        aria-pressed={plan.featured}
+                        aria-label={`Select ${plan.ribbon} plan`}
                       >
                         Select
                       </button>

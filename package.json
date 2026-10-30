@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start --port 3000",
     "typecheck": "tsc --noEmit",
-    "test:browser": "node scripts/check-migration.cjs && node scripts/check-interactions.cjs"
+    "test:browser": "node scripts/check-migration.cjs && node scripts/check-interactions.cjs",
+    "test:responsive": "node scripts/check-responsive.cjs"
   },
   "repository": {
     "type": "git",

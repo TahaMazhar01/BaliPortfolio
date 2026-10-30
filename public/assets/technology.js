@@ -24,7 +24,8 @@ document.querySelectorAll('.technology-section').forEach(section => {
   let offset = 0, last = 0, visible = false, raf = 0, current = '', holdUntil = 0, animations = [];
   let period = 0, cardCenters = [], deckCenterOffset = 0;
 
-  const quiet = () => reduced.matches || document.body.classList.contains('motion-paused') || (layer && layer.dataset.stackCovered === 'true') || (surface && surface.inert);
+  const quiet = () => reduced.matches || document.body.classList.contains('motion-paused');
+  const covered = () => (layer && layer.dataset.stackCovered === 'true') || (surface && surface.inert);
 
   function measure() {
     period = clone.offsetLeft - group.offsetLeft;
@@ -64,7 +65,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
 
   function tick(t) {
     raf = 0;
-    if (!visible || document.hidden || quiet()) {
+    if (!visible || document.hidden || quiet() || covered()) {
       last = 0;
       return;
     }
@@ -99,7 +100,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
       track.style.transform = 'none';
       offset = 0;
     }
-    if (visible && !document.hidden && !quiet()) raf = requestAnimationFrame(tick);
+    if (visible && !document.hidden && !quiet() && !covered()) raf = requestAnimationFrame(tick);
   }
 
   cards.forEach(c => {
@@ -121,6 +122,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
   reduced.addEventListener('change', schedule);
   document.addEventListener('visibilitychange', schedule);
   document.addEventListener('connectivo:motion', schedule);
+  section.addEventListener('connectivo:coverage', schedule);
   measure();
   display(cards[0]);
 });

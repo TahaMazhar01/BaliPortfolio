@@ -15,7 +15,8 @@
       reduced=matchMedia('(prefers-reduced-motion:reduce)'),
       inTech=root.classList.contains('technology-section');
     let tools=all,nodes=[],points=[],angleX=.26,angleY=.26,vx=0,vy=0,size=stage.clientWidth||320,frame=null,last=0,visible=false,userPaused=false,hover=false,drag=null,moved=false,front=0;
-    const motion=()=>!reduced.matches&&!document.body.classList.contains('motion-paused')&&!userPaused&&!hover&&!document.hidden;
+    const covered=()=>root.closest('[data-stack-surface]')?.inert;
+    const motion=()=>!covered()&&!reduced.matches&&!document.body.classList.contains('motion-paused')&&!userPaused&&!hover&&!document.hidden;
 
     function modal(t,origin){
       const d=document.createElement('dialog');
@@ -110,7 +111,7 @@
       frame=null;
       const dt=Math.min(2,(now-last)/16.67||1);
       last=now;
-      if(!visible)return;
+      if(!visible||covered())return;
       if(!drag&&motion()){
         angleY+=.0025*dt+vy*dt;
         angleX+=vx*dt;
@@ -182,6 +183,7 @@
     reduced.addEventListener('change',schedule);
     document.addEventListener('visibilitychange',schedule);
     document.addEventListener('connectivo:motion',schedule);
+    root.addEventListener('connectivo:coverage',schedule);
     size=stage.clientWidth||320;
     rebuild();
   });

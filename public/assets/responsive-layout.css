@@ -28,7 +28,7 @@ html{scroll-behavior:smooth}
 @media(max-width:600px) and (max-height:700px){.hero-surface>.site-header{padding-block:10px}.hero-surface>.site-header .brand img{width:96px}.hero-identity{padding-top:6px}.hero h1{margin:10px 0;font-size:clamp(38px,7.8svh,52px)}.hero-meta{margin-top:8px;font-size:12px;gap:3px}.hero-summary{margin-top:8px;font-size:13px}.hero-actions .hero-action-meta{display:none}}
 /* Explain the studio through concrete deliverables instead of an abstract emblem. */
 .home-studio.designed-section{background:#fff}.home-studio .studio-plan-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:6%;margin:32px 0}.home-studio .studio-plan-layout h2{font-size:clamp(38px,4.1vw,68px);line-height:1.08;margin:20px 0}.studio-plan-layout h2 em{color:#f47708;font-style:normal}.home-studio .studio-plan-layout .studio-copy p{max-width:48ch;font-size:17px;line-height:1.7;margin-bottom:24px}.studio-delivery{border:1px solid #dedfe1;background:#fff;padding:24px 28px;min-width:0}.delivery-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;letter-spacing:.045em;color:#555b63;border-bottom:1px solid #ddd;padding-bottom:16px}.delivery-heading b{font-size:28px;color:#ff7900}.delivery-steps{list-style:none;padding:0;margin:0}.delivery-steps li{display:flex;gap:20px;padding:21px 0;border-bottom:1px solid #e4e5e7}.delivery-number{font:500 30px/1.2 Oswald,sans-serif;color:#ed740d;flex-shrink:0}.delivery-steps h3{font:500 27px/1.2 Oswald,sans-serif;letter-spacing:-.02em;margin:0 0 8px}.delivery-steps p{font-size:15px;line-height:1.6;color:#51565e;margin:0 0 10px}.delivery-steps small{font-size:12px;line-height:1.5;color:#777c83}.delivery-note{display:flex;align-items:center;gap:10px;font-size:12px;line-height:1.6;padding-top:18px;color:#555b63}.delivery-dot{width:7px;height:7px;flex-shrink:0;background:#ff7900;border-radius:50%}
-@media(max-width:600px){.bali-stage{height:clamp(340px,58svh,520px)}.has-page-stack .hero-surface{padding-bottom:20px;gap:12px 0}.hero-identity{padding:12px 0}.hero h1{font-size:clamp(60px,6.2vw,84px)}.hero-surface>.site-header{padding-block:16px}.home-studio.designed-section{padding:40px 5%}.home-studio .studio-plan-layout h2{font-size:48px}.studio-delivery{padding:20px 24px}.delivery-steps li{padding:17px 0}.has-page-stack .work-chapter{height:auto;min-height:100svh}.work-chapter-art{max-height:480px}.product-heading{margin-block:22px}.product-preview{max-width:100%}}
+@media(min-width:1025px) and (max-width:1440px) and (max-height:900px){.bali-stage{height:clamp(340px,58svh,520px)}.has-page-stack .hero-surface{padding-bottom:20px;gap:12px 0}.hero-identity{padding:12px 0}.hero h1{font-size:clamp(60px,6.2vw,84px)}.hero-surface>.site-header{padding-block:16px}.home-studio.designed-section{padding:40px 5%}.home-studio .studio-plan-layout h2{font-size:48px}.studio-delivery{padding:20px 24px}.delivery-steps li{padding:17px 0}.has-page-stack .work-chapter{height:auto;min-height:100svh}.work-chapter-art{max-height:480px}.product-heading{margin-block:22px}.product-preview{max-width:100%}}
 @media(max-width:800px){.home-studio .studio-plan-layout{grid-template-columns:1fr;gap:28px}.home-studio .studio-plan-layout h2{font-size:clamp(36px,7vw,52px)}.studio-delivery{padding:20px}.home-studio .studio-plan-layout .studio-copy p{font-size:16px}.delivery-steps li{gap:16px}.delivery-steps h3{font-size:25px}.delivery-heading{font-size:11px}}
 /* Studio cards: concise copy and geometric artwork, inspired by the supplied reference. */
 .home-studio.designed-section{padding:clamp(24px,4svh,48px) 5%;background:#fff;box-sizing:border-box}
@@ -138,7 +138,7 @@ html{scroll-behavior:smooth}
 .technology-section.has-sphere-cradle .technology-stage{height:auto;max-height:none;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(6px,1.4svh,16px);padding:0;margin:0}
 .technology-section.has-sphere-cradle .technology-deck{height:clamp(84px,11.5svh,112px)}
 .technology-section.has-sphere-cradle .technology-group{height:clamp(84px,11.5svh,112px);padding:10px 11px}
-.technology-section.has-sphere-cradle .technology-name{height:clamp(90px,15svh,145px);font-size:clamp(60px,min(12vw,14svh),150px)!important}
+.technology-section.has-sphere-cradle .technology-name{height:clamp(90px,15svh,145px);font-size:clamp(60px,min(12vw,14svh),150px)}
 @media(max-width:900px){
 .technology-section.has-sphere-cradle .tech-orbit-left,.technology-section.has-sphere-cradle .tech-orbit-right{display:none}
 .technology-section.has-sphere-cradle .tech-orbit-top{grid-template-columns:1fr}
@@ -245,3 +245,23 @@ html{scroll-behavior:smooth}
 .pricing-card3d{transform:none!important}
 .pricing-inline-form{grid-template-columns:1fr}
 }
+/* Content-sized grids must grow when pricing wraps onto additional rows. */
+.pricing-section{height:auto;min-height:100svh;overflow:clip;padding-block:clamp(24px,4svh,48px)}
+.pricing-inner{height:auto;flex:1;gap:24px}
+.pricing-cards-grid{flex:none;max-height:none;min-height:0;grid-auto-rows:auto;row-gap:40px}
+.pricing-card3d{min-width:0;min-height:330px}
+.pricing-card-body{min-width:0;gap:18px}.pricing-select-btn{min-height:44px}
+.pricing-mode-switch{max-width:100%;flex-wrap:wrap;justify-content:center}.pricing-mode-switch button{min-height:44px}
+.pricing-card3d.is-selected{outline:3px solid #ff7900;outline-offset:6px}.pricing-card3d.is-featured.is-selected{outline-color:#242a35}
+.pricing-select-btn:focus-visible,.pricing-mode-switch button:focus-visible{outline:3px solid #ff7900;outline-offset:4px}
+@media(max-width:1024px){.pricing-cards-grid{padding-inline:8px}.pricing-card3d{transform:none}.pricing-kicker-row{flex-wrap:wrap;justify-content:center}.pricing-section{padding-block:28px}}
+@media(prefers-reduced-motion:reduce){.pricing-card3d,.pricing-card3d:hover,.pricing-ribbon,.pricing-card3d:hover .pricing-ribbon,.pricing-price,.pricing-card3d.is-flipping .pricing-price{transform:none!important;transition:none!important;opacity:1}}
+/* Keep the framed hero inside its available columns, including browser zoom. */
+@media(min-width:1000px) and (max-width:1199px){.hero h1{font-size:clamp(40px,4.5vw,54px)}.hero-rail .disciplines-panel small{font-size:10px;letter-spacing:-.02em}.hero-rail .disciplines-panel>div{gap:6px}}
+@media(max-width:600px){.hero h1{font-size:clamp(38px,min(12vw,7.6svh),66px)}.hero-surface>.site-header{padding-block:10px}.hero-identity{padding-top:6px}.hero-actions .hero-action-meta{font-size:10px!important}}
+@media(max-width:1024px){.product-panel{grid-template-columns:minmax(0,1fr)}.product-copy{order:2}.product-preview{order:1}.product-heading{flex-wrap:wrap}.product-heading>*{min-width:0}.product-tabs{flex-wrap:wrap}.product-preview.ai-studio{height:auto;min-height:440px}}
+/* Long technology names should respect the measured width of the well. */
+.technology-section.has-sphere-cradle .technology-name{font-size:clamp(40px,10vw,140px);max-width:94%;overflow:hidden}
+@media(max-width:600px){.technology-section.has-sphere-cradle .tech-sphere-cradle .tool-sphere{width:min(260px,70vw);height:min(260px,70vw)}.technology-section.has-sphere-cradle .tech-sphere-cradle{padding:10px}.pricing-mode-switch{gap:4px;padding:4px}.pricing-mode-switch button{padding:10px 12px;font-size:12px}.pricing-mode-switch em{font-size:9px}}
+
+@media(min-width:1000px) and (max-width:1199px){.has-page-stack .hero h1{font-size:clamp(40px,4.5vw,54px)}}

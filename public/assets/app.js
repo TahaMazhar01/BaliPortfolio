@@ -91,13 +91,13 @@
   const railMarker = $('.timeline-rail > b');
   const grid = $('.work-grid');
   let scrollTick = false;
-    if (document.body.classList.contains('has-page-stack')) return;
+
   function updateReadingPosition() {
     scrollTick = false;
     const range = document.documentElement.scrollHeight - innerHeight;
     const p = range > 0 ? Math.max(0, Math.min(1,scrollY/range)) : 0;
-    progressBar.style.transform = `scaleX(${p})`;
-    if(rail && !grid.classList.contains('filtered')) {
+    if (progressBar) progressBar.style.transform = `scaleX(${p})`;
+    if(rail && grid && !grid.classList.contains('filtered')) {
       const box = rail.getBoundingClientRect();
       const travel = Math.max(0, Math.min(box.height,innerHeight*.5-box.top));
       railLine.style.transform = `scaleY(${box.height?travel/box.height:0})`;
@@ -105,9 +105,11 @@
     }
   }
   function onScroll() { if(!scrollTick){scrollTick=true;requestAnimationFrame(updateReadingPosition);} }
-  addEventListener('scroll',onScroll,{passive:true});
-  addEventListener('resize',onScroll,{passive:true});
-  updateReadingPosition();
+  if (progressBar || rail) {
+    addEventListener('scroll',onScroll,{passive:true});
+    addEventListener('resize',onScroll,{passive:true});
+    updateReadingPosition();
+  }
 
   const projectCards = $$('.work-card');
   $$('.filter-button').forEach(button => button.addEventListener('click', () => {
