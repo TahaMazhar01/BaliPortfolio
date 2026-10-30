@@ -82,17 +82,15 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-          <section className="page-intro">
-            <p className="eyebrow">03 / GO CONNECTIVO</p>
-            <h1>
-              GOOD QUESTIONS.
-              <br />
-              <span>GREAT BUILDS.</span>
-            </h1>
-            <p className="intro-copy">
-              We’re Go Connectivo. A digital studio connecting thoughtful design
-              with practical engineering.
-            </p>
+          <section className="page-intro studio-brand-hero" aria-labelledby="studio-hero-title">
+            <div className="studio-brand-copy">
+              <p className="eyebrow">03 / GO CONNECTIVO</p>
+              <h1 id="studio-hero-title">GOOD QUESTIONS.<br /><span>GREAT BUILDS.</span></h1>
+              <p className="intro-copy">We’re Go Connectivo. A digital studio connecting thoughtful design with practical engineering.</p>
+            </div>
+            <div className="studio-brand-visual">
+              <img src="/assets/studio-bali-brand-1200.webp" srcSet="/assets/studio-bali-brand-640.webp 640w, /assets/studio-bali-brand-1200.webp 1200w" sizes="(max-width: 700px) 85vw, 46vw" width={1254} height={1254} alt="Bali, the Go Connectivo robot mascot, with our orange triple-C emblem" fetchPriority="high" decoding="async" />
+            </div>
           </section>
           <section
             className="studio-section"
