@@ -173,3 +173,10 @@
 #home-studio .glass-card-panel a{font-size:13px;min-height:40px;padding:9px 15px}
 @media(min-width:701px) and (max-width:1400px){#home-studio .glass-card-number{display:none}#home-studio .glass-card-caption strong{font-size:15px}#home-studio .glass-card-caption>span{font-size:12px}}
 @media(max-width:700px){#home-studio .glass-card-heading h3{font-size:30px}#home-studio .glass-card-number{display:none}#home-studio .glass-card-caption>span{font-size:13px}#home-studio .glass-studio-card{height:500px}}
+
+/* Reference proportions: equal portrait cards with a centered, bounded row. */
+#home-studio.studio-glass-section .studio-service-cards{width:min(100%,1080px);margin-inline:auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#home-studio .glass-studio-card{height:auto;aspect-ratio: .77;min-height:0;width:100%;border-radius:24px}
+@media(min-width:701px) and (max-height:750px){#home-studio.studio-glass-section .studio-service-cards{width:min(100%,calc((100svh - 250px)*2.31 + 44px))}#home-studio .glass-studio-card{height:auto;min-height:0;aspect-ratio:.77;padding:22px 18px}#home-studio .glass-card-heading h3{font-size:clamp(21px,2vw,27px)}}
+@media(max-width:700px){#home-studio.studio-glass-section .studio-service-cards{grid-template-columns:1fr;width:min(100%,390px)}#home-studio .glass-studio-card{height:auto;aspect-ratio:.77;min-height:0;padding:25px 18px}#home-studio .glass-card-heading h3{font-size:26px}}
+
