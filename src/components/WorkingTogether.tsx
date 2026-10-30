@@ -14,7 +14,13 @@ export default function WorkingTogether() {
   const { ref, index, playing } = useVisibleCycle(3, 3600);
   return <section ref={ref} className={`together-motion${playing ? ' is-playing' : ''}`} id="working-together" aria-labelledby="together-title">
     <div className="together-heading"><div><span className="eyebrow">WORKING TOGETHER / FROM PLAN TO PRODUCT</span><h2 id="together-title">CLEAR STEPS.<br/><em>SHARED PROGRESS.</em></h2></div><p>Know what comes next. From the first plan to the final handover, we make the work visible and the decisions together.</p></div>
-    <div className="together-stages">{steps.map((step, i) => <article key={step.label} className={`together-stage${index === i ? ' is-current' : ''}`}><div className="stage-top"><span>{step.label}</span><span className="stage-dot"/></div><div className="stage-illustration" aria-hidden="true"><StageIcon stage={i}/></div><h3>{step.title}</h3><p>{step.text}</p><footer>{step.detail}</footer></article>)}</div>
+    <div className="together-stages wave-stages">{steps.map((step, i) => <article key={step.label} className={`together-stage wave-stage${index === i ? ' is-current' : ''}`}>
+      <div className="wave-header"><span className="wave-number">0{i + 1}</span><h3>{step.title}</h3><span className="wave-caption">{['PLAN THE DIRECTION', 'PREVIEW THE EXPERIENCE', 'DELIVER THE PRODUCT'][i]}</span>
+        <svg className="wave-divider" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true"><path className="wave-echo" d="M0 10C130 120 240 -35 400 30V80H0Z"/><path className="wave-line" d="M0 20C130 105 250 -15 400 35"/><path fill="white" d="M0 65C95 -35 285 125 400 48V80H0Z"/></svg>
+      </div>
+      <div className="wave-body"><div className="stage-illustration" aria-hidden="true"><StageIcon stage={i}/></div><p>{step.text}</p><footer><span aria-hidden="true">✓</span>{step.detail}</footer><a href="#process">Explore the process <span aria-hidden="true">↗</span></a></div>
+    </article>)}</div>
     <div className="together-bottom"><span>ONE TEAM. EVERY STEP CONNECTED.</span><button type="button" data-contact>START A CONVERSATION <span aria-hidden="true">↗</span></button></div>
   </section>;
 }
+
