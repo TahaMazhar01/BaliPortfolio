@@ -1,24 +1,44 @@
-/* AI-only composition: keep the existing curved picker and its keyboard/drag controls. */
+/* Focused AI image gallery: the original curved interaction, without the prism mashup. */
 #ai-solutions{background:#0e1013;background-image:none;padding:clamp(24px,4svh,46px) 4%;}
-#ai-solutions .ex-heading{margin:0 0 24px;display:block;}
+#ai-solutions .ex-heading{margin:0 0 24px;display:block;text-align:center;}
 #ai-solutions .ex-heading h2{font-size:clamp(32px,3.4vw,60px);line-height:1.1;}
-#ai-solutions .wheel-layout{height:clamp(300px,58svh,620px);gap:2%;margin:0;width:100%;}
-#ai-solutions .wheel-preview{position:relative;width:59%;border:1px solid #ffffff20;border-radius:16px;background:#15181e;box-shadow:0 20px 70px #0004;}
+#ai-solutions .wheel-layout{height:clamp(280px,55svh,620px);gap:4%;margin:0;width:100%;}
+#ai-solutions .wheel-preview{position:relative;width:64%;border:1px solid #ffffff25;border-radius:16px;background:#15181e;box-shadow:0 20px 70px #0004;}
 #ai-solutions .preview-toolbar{position:absolute;right:12px;top:12px;z-index:4;padding:0;border:0;}
 #ai-solutions .preview-toolbar>span,#ai-solutions .preview-caption,#ai-solutions .wheel-detail{display:none;}
 #ai-solutions .preview-expand{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff50;border-radius:50%;background:#111820e8;color:white;font-size:24px;}
-#ai-solutions .wheel-preview .wheel-photo{background:#15181e;}
-#ai-solutions .wheel-preview .wheel-photo img{padding:14px;object-fit:contain;background:#15181e;}
-#ai-solutions .wheel-stage{isolation:isolate;mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);}
-#ai-solutions .bali-prism{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;}
-#ai-solutions .prism-rays{opacity:.27;animation:bali-spectrum-breathe 6s ease-in-out infinite alternate;}
-#ai-solutions .wheel-option{left:42%;font-size:clamp(16px,1.45vw,26px);line-height:1.25;white-space:normal;max-width:58%;text-shadow:0 2px 15px #000;}
-#ai-solutions .wheel-option[aria-selected=true]{color:#fff;}
+#ai-solutions .wheel-preview .wheel-photo,#ai-solutions .wheel-preview .wheel-photo img{background:#15181e;}
+#ai-solutions .wheel-preview .wheel-photo img{padding:10px;object-fit:contain;}
+#ai-solutions .wheel-option{left:16%;font-size:clamp(18px,1.5vw,26px);line-height:1.25;white-space:normal;max-width:84%;}
+#ai-solutions .wheel-marker{left:calc(16% - 24px);width:9px;height:9px;}
 #ai-solutions .wheel-controls{margin:16px 0 0;justify-content:flex-end;gap:20px;}
 #ai-solutions .wheel-controls button{width:44px;height:44px;border-radius:50%;}
-@keyframes bali-spectrum-breathe{from{opacity:.18}to{opacity:.4}}
-@media(min-width:901px) and (max-height:750px){#ai-solutions .ex-heading h2{font-size:clamp(30px,3vw,44px)}#ai-solutions .ex-heading{margin-bottom:16px}#ai-solutions .wheel-layout{height:52svh;min-height:270px}}
-@media(max-width:900px){#ai-solutions .wheel-preview{width:56%}#ai-solutions .wheel-option{left:37%;max-width:63%;font-size:17px}}
-@media(max-width:600px){#ai-solutions{padding:28px 20px}#ai-solutions .ex-heading h2{font-size:clamp(27px,7vw,40px)}#ai-solutions .wheel-layout{height:auto;flex-direction:column;gap:8px}#ai-solutions .wheel-preview{width:100%;height:clamp(210px,34svh,300px)}#ai-solutions .wheel-stage{height:240px;width:100%;flex:none}#ai-solutions .wheel-option{left:46%;max-width:54%;font-size:18px}#ai-solutions .wheel-preview .wheel-photo img{padding:6px}#ai-solutions .wheel-controls{margin-top:0}}
-@media(prefers-reduced-motion:reduce){#ai-solutions .prism-rays{animation:none}}
-@media(max-width:600px) and (max-height:700px){#ai-solutions{padding:20px}#ai-solutions .ex-heading{margin-bottom:12px}#ai-solutions .ex-heading h2{font-size:27px}#ai-solutions .wheel-preview{height:180px}#ai-solutions .wheel-stage{height:210px}#ai-solutions .wheel-option{font-size:16px}}
+.expertise-cosmic-hero{isolation:isolate;position:relative;display:grid;place-items:center;min-height:100svh;background:#100507;color:#fff;overflow:hidden;padding:130px 24px 46px;}
+.expertise-cosmic-hero .cosmic-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;}
+.expertise-cosmic-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(#08020822,#08020818 45%,#080208a6);z-index:-1;}
+.cosmic-content{width:min(100%,1040px);text-align:center;}
+.cosmic-badge{display:inline-flex;align-items:center;gap:12px;border:1px solid #ffffff35;background:#ffffff15;backdrop-filter:blur(12px);border-radius:50px;padding:8px 14px 8px 8px;font-size:13px;letter-spacing:.04em;}
+.cosmic-badge span{border-radius:30px;background:#fff;color:#181012;padding:4px 10px;}
+.expertise-cosmic-hero h1{font:400 clamp(56px,min(7.5vw,12svh),110px)/1.03 Georgia,serif;text-transform:none;letter-spacing:-.045em;margin:24px 0;}
+.expertise-cosmic-hero h1 em{font-style:italic;color:#fff;}
+.cosmic-content>p{font:400 clamp(16px,1.5vw,21px)/1.6 'Space Grotesk',sans-serif;color:#f3eceb;margin:0 auto;max-width:740px;}
+.cosmic-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:28px 0 0;}
+.cosmic-actions a,.cosmic-actions button{font:500 15px/1.3 'Space Grotesk',sans-serif;border:1px solid #ffffff45;border-radius:40px;padding:14px 24px;color:white;background:#ffffff18;backdrop-filter:blur(14px);cursor:pointer;display:flex;align-items:center;gap:20px;}
+.cosmic-actions button{background:white;color:#180b0a;}
+.cosmic-actions a:hover,.cosmic-actions button:hover{background:#ff7900;color:#151515;}
+.cosmic-links{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 36px;margin-top:clamp(28px,6svh,70px);}
+.cosmic-links a{font-size:14px;color:#eee3df;border-bottom:1px solid #ffffff40;padding-bottom:6px;}
+.cosmic-content a:focus-visible,.cosmic-content button:focus-visible{outline:3px solid #ff7900;outline-offset:5px;}
+.cosmic-content{animation:cosmic-enter .8s ease both;}
+@keyframes cosmic-enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:900px){#ai-solutions .wheel-preview{width:60%}#ai-solutions .wheel-option{font-size:18px}.expertise-cosmic-hero{padding-top:110px}}
+@media(max-width:600px){#ai-solutions{padding:24px 18px}#ai-solutions .ex-heading h2{font-size:30px}#ai-solutions .wheel-layout{height:auto;flex-direction:column;gap:8px}#ai-solutions .wheel-preview{width:100%;height:clamp(180px,30svh,280px)}#ai-solutions .wheel-stage{height:220px;width:100%;flex:none}#ai-solutions .wheel-option{left:30%;max-width:70%;font-size:18px}#ai-solutions .wheel-marker{left:calc(30% - 24px)}#ai-solutions .wheel-controls{margin-top:0}.expertise-cosmic-hero{padding:100px 20px 30px}.expertise-cosmic-hero h1{font-size:clamp(50px,13vw,76px)}.cosmic-badge{font-size:10px;gap:7px}.cosmic-links{gap:16px 22px}.cosmic-links a{font-size:12px}.cosmic-desktop-break{display:none}.cosmic-actions{gap:12px;margin-top:22px}.cosmic-actions a,.cosmic-actions button{font-size:13px;padding:12px 16px;gap:12px}}
+@media(max-width:600px) and (max-height:700px){#ai-solutions .wheel-preview{height:160px}#ai-solutions .wheel-stage{height:190px}#ai-solutions .ex-heading{margin-bottom:12px}.expertise-cosmic-hero{padding-top:86px}.expertise-cosmic-hero h1{font-size:48px;margin:16px 0}.cosmic-content>p{font-size:14px}.cosmic-links{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.cosmic-content{animation:none}}
+/* The shared navigation overlays this hero, so it must not add a second viewport offset. */
+body:has(.expertise-cosmic-hero) .site-header{position:absolute!important;top:0;left:0;width:100%;z-index:100;background:transparent;border:0;padding:20px 4%;color:white;}
+body:has(.expertise-cosmic-hero) .site-header .main-nav a,body:has(.expertise-cosmic-hero) .site-header .header-contact{color:white;}
+body:has(.expertise-cosmic-hero) .site-header .brand{background:#ffffffed!important;padding:6px!important;border-radius:6px;}
+@media(min-width:601px) and (max-height:750px){.expertise-cosmic-hero{padding:112px 24px 20px}.expertise-cosmic-hero h1{font-size:54px;margin:12px 0}.cosmic-content>p{font-size:16px;line-height:1.5}.cosmic-badge{padding:5px 12px 5px 6px}.cosmic-actions{margin-top:18px}.cosmic-actions a,.cosmic-actions button{padding:11px 20px}.cosmic-links{margin-top:20px}}
+body:has(.expertise-cosmic-hero) .site-header .menu-toggle span{background:white;}
+@media(max-width:600px) and (max-height:700px){.expertise-cosmic-hero{padding-top:80px;padding-bottom:16px}.expertise-cosmic-hero h1{font-size:44px;margin:12px 0}.cosmic-links{margin-top:16px}}

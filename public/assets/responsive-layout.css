@@ -143,12 +143,12 @@ html{scroll-behavior:smooth}
 .technology-section.has-sphere-cradle .tech-orbit-left,.technology-section.has-sphere-cradle .tech-orbit-right{display:none}
 .technology-section.has-sphere-cradle .tech-orbit-top{grid-template-columns:1fr}
 }
-/* 1. Footer-style orange outer frame applied across all Home page sections. */
-.home-page .page-stack-surface>section.page-stack-content:not(.hero),
-.home-page .hero>.hero-surface{border:14px solid var(--orange,#ff7900)!important;box-sizing:border-box!important}
+/* 1. Consistent orange outer frame across all page sections. */
+.page-stack-surface>section.page-stack-content:not(.hero),
+.hero>.hero-surface{border:14px solid var(--orange,#ff7900)!important;box-sizing:border-box!important}
 @media(max-width:600px){
-.home-page .page-stack-surface>section.page-stack-content:not(.hero),
-.home-page .hero>.hero-surface{border-width:8px!important}
+.page-stack-surface>section.page-stack-content:not(.hero),
+.hero>.hero-surface{border-width:8px!important}
 }
 /* 2. High-contrast readability fix for Section 03 / YOUR NEXT MOVE (#next-chapter). */
 #next-chapter.chapter-options .design-kicker{color:#14161b;font-size:12.5px;font-weight:700;border-bottom:1.5px solid rgba(20,22,27,.22)}

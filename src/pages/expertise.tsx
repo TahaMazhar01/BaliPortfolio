@@ -1,4 +1,5 @@
 import Head from "next/head";
+import ResponsiveHeroBanner from "@/components/ui/responsive-hero-banner";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
 import NavigationDialog from "@/components/NavigationDialog";
@@ -78,24 +79,7 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-          <section className="page-intro">
-            <p className="eyebrow">02 / GO CONNECTIVO</p>
-            <h1>
-              EVERY PART.
-              <br />
-              <span>CONNECTED.</span>
-            </h1>
-            <p className="intro-copy">
-              From the first screen to the systems behind it. Find the right
-              starting point for your next project.
-            </p>
-            <nav className="expertise-jumpnav" aria-label="Explore expertise">
-              <a href="#ai-solutions">AI solutions ↗</a>
-              <a href="#ui-styles">UI styles ↗</a>
-              <a href="#website-themes">Website themes ↗</a>
-              <a href="#toolkit">62 tools ↗</a>
-            </nav>
-          </section>
+          <ResponsiveHeroBanner />
           <section
             className="services-section"
             id="services"
@@ -337,7 +321,7 @@ export default function Page() {
             data-wheel="ai"
             aria-label="AI & CONNECTED SYSTEMS"
           >
-            <div className="ex-heading"><h2>BALI AGENT.<br /><em>INTELLIGENCE IN MOTION.</em></h2></div>
+            <div className="ex-heading"><h2>INTELLIGENCE.<br /><em>WITH A PURPOSE.</em></h2></div>
             <div className="wheel-layout">
               <div className="wheel-preview">
                 <div className="preview-toolbar">
@@ -382,10 +366,7 @@ export default function Page() {
                 tabIndex={0}
                 aria-label="AI & CONNECTED SYSTEMS; use arrow keys to explore"
               >
-                <svg className="bali-prism" viewBox="0 0 540 460" aria-hidden="true">
-<defs><linearGradient id="bali-glass" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#ffffff" stopOpacity=".16" /><stop offset="1" stopColor="#ffffff" stopOpacity=".01" /></linearGradient><filter id="bali-light"><feGaussianBlur stdDeviation="6" /></filter></defs>
-<g className="prism-rays" fill="none" strokeWidth="14" filter="url(#bali-light)"><path d="M108 230 C180 230 190 80 300 80 H540" stroke="#769aff" /><path d="M108 230 C180 230 210 155 300 155 H540" stroke="#b98aef" /><path d="M108 230 H540" stroke="#ed95bd" /><path d="M108 230 C180 230 210 305 300 305 H540" stroke="#f29982" /><path d="M108 230 C180 230 190 380 300 380 H540" stroke="#ff7900" /></g>
-<path d="M0 250 L108 230" stroke="white" strokeWidth="1.5" /><path d="M80 175 L28 280 H138 Z" fill="url(#bali-glass)" stroke="#bfc5d0" strokeWidth="1" /><path d="M80 175 L108 230 L138 280" fill="none" stroke="#ffffff40" /><text x="82" y="307" textAnchor="middle" fill="#f5f5f5" fontSize="12" letterSpacing="1">BALI AGENT</text></svg>
+                <span className="wheel-marker" aria-hidden="true" />
                 <div
                   className="wheel-option"
                   id="ai-option-0"
@@ -470,7 +451,7 @@ export default function Page() {
             </div>
             <div className="wheel-controls">
               <span className="wheel-counter">01 / 10</span>
-              
+
               <div>
                 <button
                   type="button"
