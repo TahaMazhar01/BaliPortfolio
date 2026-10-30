@@ -70,3 +70,27 @@
 }
 @media(max-width:700px){#services .service-item summary{padding-inline:12px;gap:10px}#services .service-content{padding:0 16px 18px}#services .service-item h3{font-size:21px}#services .service-toggle{margin-left:auto;width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){#services .service-item,#services .service-item summary,#services .service-item summary h3,#services .service-toggle,#services .service-item::details-content{transition:none}#services .service-item[open] .service-content{animation:none}#services .service-item summary:hover h3,#services .service-item summary:hover .service-toggle{transform:none}}
+/* Shared high-contrast reading ink. Keep display artwork and mock UI untouched. */
+:root{--copy-color:#22262d;--label-color:#252a32;--reading-ink:#22262d;--reading-caption:#252a32;}
+:is(.product-showcase,.image-stream,.home-expertise,.systems,.technology-section,.tool-sphere-section,.expertise-wheel-section,.work-chapter-dark,.site-footer,.expertise-cosmic-hero){--reading-ink:#e8ebf0;--reading-caption:#e0e5ed;}
+:is(.tm-card,.chapter-card,.studio-service-card,.pricing-card3d,.service-content,.together-values){--reading-ink:#22262d;--reading-caption:#252a32;}
+:is(.chapter-card:nth-child(3),.pricing-card3d.is-featured,.conversation-caption){--reading-ink:#fff;--reading-caption:#f4f5f7;}
+:is(.hero-summary,.intro-copy,.systems-intro,.work-intro,.studio-copy,.expertise-heading>p,.service-content>p,.process-heading>p:last-child,.process-step p,.faq-list p,.editorial-heading>p,.editorial-grid p,.design-heading p,.chapter-description,.case-story p,.case-story li,.contact-page p,.stream-content>p,.tm-heading>p:not(.tm-eyebrow),.home-studio .studio-copy p,.together-copy>p:not(.eyebrow),.service-tile p,.chapter-card p,.studio-service-card p,.project-description p,.feature-panel p,.bali-panel p,.sphere-copy>p,.product-heading>p,.cosmic-content>p){color:var(--reading-ink);font-weight:500;opacity:1;}
+:is(.eyebrow,.section-label,.ex-kicker,.design-kicker,.design-baseline,.studio-small,.service-tile small,.chapter-card-top,.work-chapter-top,.work-chapter-copy .eyebrow,.service-number,.service-short,.studio-annotation,.studio-values,.studio-principles,.process-step>span:last-child,.project-index small,.service-pills,.project-tags,.chapter-tags,.chapter-tags span,.case-meta,.case-disclosure,.next-project small,.work-count,.work-end p,.work-chapter-bottom>p,.hero-action-meta,.bali-signature,.disciplines-panel small,.footer-top p,.footer-main nav a>span,.footer-bottom,.tm-person span,.tool-footnote,.sphere-hint,.technology-credit,.together-values span){color:var(--reading-caption);font-weight:600;opacity:1;}
+/* Preserve brand accents while strengthening supporting copy on both surfaces. */
+.bali-panel .panel-kicker,.service-item[open] .service-number{color:#ad4700;}
+#services .expertise-heading>p{color:#22262d;font-weight:500;}
+#services :is(.section-label,.service-short,.service-pills){color:#252a32;font-weight:600;}
+#services .service-short{font-size:12px;letter-spacing:.015em;}
+#services .service-pills{font-size:13px;}
+#services .service-content>p{color:#22262d;}
+.working-together .conversation-caption p{color:#fff;font-weight:500;text-shadow:0 1px 3px #0006;}
+.conversation-caption{background:#111820a6;}
+.expertise-cosmic-hero .cosmic-links a{color:#fff;font-weight:500;}
+.site-footer .footer-bottom,.site-footer .footer-top p,.site-footer .footer-main nav a>span{color:#e1e5ec;}
+@media(max-width:700px){#services .service-pills{font-size:12px;}}
+.has-sphere-cradle{--reading-ink:#22262d;--reading-caption:#252a32;}
+.has-sphere-cradle .tech-dark-well{--reading-ink:#e8ebf0;--reading-caption:#e0e5ed;}
+:is(.tech-orbit-left>p,.tech-stat-row>span){color:#22262d;font-weight:500;}
+:is(.tech-kicker-line,.tech-stat-pill,.tech-orbit-link){color:#252a32;font-weight:600;}
+:is(.tech-well-sub,.technology-intro,.product-top,.product-description,.product-bottom,.preview-disclaimer,.app-demo-label){color:var(--reading-ink);font-weight:500;}
