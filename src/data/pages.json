@@ -44,7 +44,8 @@
       "/assets/expertise-library.css",
       "/assets/site-type.css",
       "/assets/gallery-sphere.css",
-      "/assets/responsive-layout.css"
+      "/assets/responsive-layout.css",
+      "/assets/bali-agent-showcase.css"
     ],
     "scripts": [
       "/assets/vendor/gsap.min.js",

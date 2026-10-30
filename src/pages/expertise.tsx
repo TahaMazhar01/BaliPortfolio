@@ -337,21 +337,7 @@ export default function Page() {
             data-wheel="ai"
             aria-label="AI & CONNECTED SYSTEMS"
           >
-            <div className="ex-kicker">
-              <span>02 / AI &amp; CONNECTED SYSTEMS</span>
-              <span>DESIGN × ENGINEERING</span>
-            </div>
-            <div className="ex-heading">
-              <h2>
-                INTELLIGENCE.
-                <br />
-                <em>WITH A PURPOSE.</em>
-              </h2>
-              <p>
-                AI that answers questions, connects your tools and takes
-                repetitive work off your team. Explore the workflows below.
-              </p>
-            </div>
+            <div className="ex-heading"><h2>BALI AGENT.<br /><em>INTELLIGENCE IN MOTION.</em></h2></div>
             <div className="wheel-layout">
               <div className="wheel-preview">
                 <div className="preview-toolbar">
@@ -368,7 +354,7 @@ export default function Page() {
                     className="preview-expand"
                     aria-label="Enlarge selected preview"
                   >
-                    EXPAND ↗
+                    ↗
                   </button>
                 </div>
                 <div className="wheel-photo">
@@ -396,7 +382,10 @@ export default function Page() {
                 tabIndex={0}
                 aria-label="AI & CONNECTED SYSTEMS; use arrow keys to explore"
               >
-                <span className="wheel-marker" aria-hidden="true" />
+                <svg className="bali-prism" viewBox="0 0 540 460" aria-hidden="true">
+<defs><linearGradient id="bali-glass" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#ffffff" stopOpacity=".16" /><stop offset="1" stopColor="#ffffff" stopOpacity=".01" /></linearGradient><filter id="bali-light"><feGaussianBlur stdDeviation="6" /></filter></defs>
+<g className="prism-rays" fill="none" strokeWidth="14" filter="url(#bali-light)"><path d="M108 230 C180 230 190 80 300 80 H540" stroke="#769aff" /><path d="M108 230 C180 230 210 155 300 155 H540" stroke="#b98aef" /><path d="M108 230 H540" stroke="#ed95bd" /><path d="M108 230 C180 230 210 305 300 305 H540" stroke="#f29982" /><path d="M108 230 C180 230 190 380 300 380 H540" stroke="#ff7900" /></g>
+<path d="M0 250 L108 230" stroke="white" strokeWidth="1.5" /><path d="M80 175 L28 280 H138 Z" fill="url(#bali-glass)" stroke="#bfc5d0" strokeWidth="1" /><path d="M80 175 L108 230 L138 280" fill="none" stroke="#ffffff40" /><text x="82" y="307" textAnchor="middle" fill="#f5f5f5" fontSize="12" letterSpacing="1">BALI AGENT</text></svg>
                 <div
                   className="wheel-option"
                   id="ai-option-0"
@@ -481,7 +470,7 @@ export default function Page() {
             </div>
             <div className="wheel-controls">
               <span className="wheel-counter">01 / 10</span>
-              <p>DRAG OR SCROLL THE LIST · USE ↑ ↓ KEYS</p>
+              
               <div>
                 <button
                   type="button"
@@ -495,7 +484,7 @@ export default function Page() {
                 </button>
               </div>
             </div>
-            <div className="wheel-detail">
+            <div className="wheel-detail" hidden>
               <div>
                 <h3>Answers grounded in your information.</h3>
                 <p>
