@@ -1,3 +1,4 @@
+import EngagementSection from "@/components/EngagementSection";
 import Head from "next/head";
 import ResponsiveHeroBanner from "@/components/ui/responsive-hero-banner";
 import data from "@/data/pages.json";
@@ -300,21 +301,20 @@ export default function Page() {
             className="expertise-wheel-section"
             id="ui-styles"
             data-wheel="styles"
-            aria-label="VISUAL UI STYLES"
+            aria-label="APPS & SOFTWARE"
           >
             <div className="ex-kicker">
-              <span>03 / VISUAL UI STYLES</span>
+              <span>03 / APPS & SOFTWARE</span>
               <span>DESIGN × ENGINEERING</span>
             </div>
             <div className="ex-heading">
               <h2>
-                A DIFFERENT LOOK.
+                APPS THAT WORK.
                 <br />
-                <em>THE SAME CLARITY.</em>
+                <em>WHEREVER YOU ARE.</em>
               </h2>
               <p>
-                From glassmorphism to retro, explore a visual direction before
-                we shape it around your brand.
+                Mobile products for shopping, finance, logistics and travel. Explore interface concepts for everyday tasks.
               </p>
             </div>
             <div className="wheel-layout">
@@ -338,8 +338,8 @@ export default function Page() {
                 </div>
                 <div className="wheel-photo">
                   <img
-                    src="/assets/expertise-images/glass-reference.png"
-                    alt="Glassmorphic UI open-source demo by heypoom"
+                    src="/assets/app-fashion-reference.jpg"
+                    alt="Fashion shopping mobile app interface concept"
                     draggable="false"
                   />
                 </div>
@@ -359,93 +359,23 @@ export default function Page() {
                 className="wheel-stage"
                 role="listbox"
                 tabIndex={0}
-                aria-label="VISUAL UI STYLES; use arrow keys to explore"
+                aria-label="APPS & SOFTWARE; use arrow keys to explore"
               >
-                <span className="wheel-marker" aria-hidden="true" />
-                <div
-                  className="wheel-option"
-                  id="styles-option-0"
-                  role="option"
-                  aria-selected="true"
-                >
-                  Glassmorphism
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-1"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Retro UI
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-2"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Neobrutalism
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-3"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Minimal UI
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-4"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Bento grids
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-5"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Dark interfaces
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-6"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Neumorphism
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-7"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Editorial design
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-8"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Gradient &amp; mesh
-                </div>
-                <div
-                  className="wheel-option"
-                  id="styles-option-9"
-                  role="option"
-                  aria-selected="false"
-                >
-                  Dashboard UI
-                </div>
+                <span className="wheel-marker" aria-hidden="true" /><div className="wheel-option" id="styles-option-0" role="option" aria-selected={true}>Shopping apps</div><div className="wheel-option" id="styles-option-1" role="option" aria-selected={false}>Delivery & tracking</div><div className="wheel-option" id="styles-option-2" role="option" aria-selected={false}>Finance apps</div><div className="wheel-option" id="styles-option-3" role="option" aria-selected={false}>Travel & booking</div><div className="wheel-option" id="styles-option-4" role="option" aria-selected={false}>Retail apps</div>
+
+
+
+
+
+
+
+
+
+
               </div>
             </div>
             <div className="wheel-controls">
-              <span className="wheel-counter">01 / 10</span>
+              <span className="wheel-counter">01 / 05</span>
               <p>DRAG OR SCROLL THE LIST · USE ↑ ↓ KEYS</p>
               <div>
                 <button
@@ -854,45 +784,7 @@ export default function Page() {
             </div>
             <div className="stack-shade" data-stack-shade aria-hidden="true" />
           </section>
-          <section className="editorial-content">
-            <p className="eyebrow">SHAPING THE ENGAGEMENT</p>
-            <div className="editorial-heading">
-              <h2>
-                A CLEAR SCOPE.
-                <br />A USEFUL NEXT STEP.
-              </h2>
-              <p>Start with the context. Shape the right next step.</p>
-            </div>
-            <div className="editorial-grid">
-              <article>
-                <span className="editorial-number">01</span>
-                <h3>Define the experience</h3>
-                <p>
-                  We discuss your audience, existing systems and the task people
-                  need to complete. That context helps identify the essential
-                  pages, roles and flows before visual details take over.
-                </p>
-              </article>
-              <article>
-                <span className="editorial-number">02</span>
-                <h3>Agree what belongs</h3>
-                <p>
-                  A focused website, a custom platform and a connected voice
-                  workflow require different work. We use the brief to discuss
-                  deliverables, dependencies and what can sensibly be phased.
-                </p>
-              </article>
-              <article>
-                <span className="editorial-number">03</span>
-                <h3>Plan the handover</h3>
-                <p>
-                  Content ownership, administration, integrations and ongoing
-                  changes matter after launch. We discuss these needs early so
-                  the proposed solution fits the team that will use it.
-                </p>
-              </article>
-            </div>
-          </section>
+          <EngagementSection />
           <section
             className="technology-section"
             id="technologies"
