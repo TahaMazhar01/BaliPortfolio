@@ -1,3 +1,4 @@
+import BehindTheBuild from "@/components/BehindTheBuild";
 import PricingSection from "@/components/PricingSection";
 import AIDashboard from "@/components/AIDashboard";
 import Head from "next/head";
@@ -1295,122 +1296,7 @@ export default function Page() {
               </p>
             </div>
           </section>
-          <section
-            className="home-expertise designed-section"
-            id="home-expertise"
-          >
-            <div className="design-kicker">
-              <span>02 / CONNECTED EXPERTISE</span>
-              <span>FOUR DISCIPLINES. ONE TEAM.</span>
-            </div>
-            <div className="design-heading">
-              <h2>
-                EVERY PART.
-                <br />
-                <em>CONNECTED.</em>
-              </h2>
-              <div>
-                <p>
-                  From the first impression to the systems behind it. We design
-                  and build the whole experience.
-                </p>
-                <a className="design-link" href="/expertise">
-                  EXPLORE OUR EXPERTISE <span>↗</span>
-                </a>
-              </div>
-            </div>
-            <div className="service-deck expertise-links">
-              <a className="service-tile" href="/expertise">
-                <div className="tile-top">
-                  <span>01</span>
-                  <span>↗</span>
-                </div>
-                <div className="service-art" aria-hidden="true">
-                  <div className="mini-browser">
-                    <i />
-                    <strong>
-                      GO
-                      <br />
-                      LIVE
-                    </strong>
-                    <b>WEB</b>
-                  </div>
-                </div>
-                <small>WEBSITES / E-COMMERCE</small>
-                <h3>Web experiences</h3>
-                <p>
-                  Distinctive websites. Clear journeys. A presence that feels
-                  like you.
-                </p>
-              </a>
-              <a className="service-tile" href="/expertise">
-                <div className="tile-top">
-                  <span>02</span>
-                  <span>↗</span>
-                </div>
-                <div className="service-art" aria-hidden="true">
-                  <div className="mini-dashboard">
-                    <i />
-                    <div>
-                      <b />
-                      <b />
-                      <b />
-                      <b />
-                    </div>
-                  </div>
-                </div>
-                <small>PLATFORMS / DASHBOARDS</small>
-                <h3>Custom software</h3>
-                <p>
-                  Bring your people, data and daily decisions into one connected
-                  system.
-                </p>
-              </a>
-              <a className="service-tile" href="/expertise">
-                <div className="tile-top">
-                  <span>03</span>
-                  <span>↗</span>
-                </div>
-                <div className="service-art" aria-hidden="true">
-                  <div className="mini-phone">
-                    <i />
-                    <strong>03</strong>
-                    <span>APP</span>
-                  </div>
-                  <div className="phone-orbit" />
-                </div>
-                <small>IOS / ANDROID</small>
-                <h3>Mobile products</h3>
-                <p>
-                  Useful, intuitive experiences made for life beyond the desktop.
-                </p>
-              </a>
-              <a className="service-tile" href="/expertise">
-                <div className="tile-top">
-                  <span>04</span>
-                  <span>↗</span>
-                </div>
-                <div className="service-art" aria-hidden="true">
-                  <div className="mini-network">
-                    <i />
-                    <i />
-                    <b>AI</b>
-                    <i />
-                    <i />
-                  </div>
-                </div>
-                <small>INTEGRATIONS / WORKFLOWS</small>
-                <h3>AI &amp; automation</h3>
-                <p>
-                  Connect the repetitive steps. Give your team room for better
-                  work.
-                </p>
-              </a></div>
-            <div className="design-baseline">
-              <span>STRATEGY → DESIGN → DEVELOPMENT</span>
-              <span>BUILT TO WORK TOGETHER ↗</span>
-            </div>
-          </section>
+          <BehindTheBuild />
           <section
             className="editorial-content designed-section chapter-options"
             id="next-chapter"
