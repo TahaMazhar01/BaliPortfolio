@@ -1,1 +1,20 @@
-export default function WorkingTogether(){return <section className="collaboration-redesign" id="working-together" aria-labelledby="together-title"><div className="collab-copy"><span className="eyebrow">WORKING TOGETHER / A SHARED WORKSPACE</span><h2 id="together-title">YOUR PROJECT.<br/><em>ALWAYS IN VIEW.</em></h2><p>Know what we’re working on, review the latest designs and share feedback in one place. Every milestone ends with a clear next step.</p><div className="collab-promises"><div><b>01</b><span><strong>See the progress</strong>Follow agreed tasks and milestones.</span></div><div><b>02</b><span><strong>Review together</strong>Discuss screens before we build.</span></div><div><b>03</b><span><strong>Stay in control</strong>Approve the direction at each stage.</span></div></div><button type="button" data-contact>START A CONVERSATION ↗</button></div><div className="collab-workspace" aria-label="Illustrative project workspace"><header><span><i/> CONNECTIVO / PROJECT ROOM</span><small>ILLUSTRATIVE PREVIEW</small></header><div className="workspace-title"><div><small>YOUR NEXT PRODUCT</small><h3>From brief to build.</h3></div><span className="workspace-status">In progress</span></div><div className="workspace-phases"><span>✓ Discover</span><strong>02 Design</strong><span>03 Build</span><span>04 Launch</span></div><div className="workspace-board"><div><small>READY FOR REVIEW</small><article><span className="mock-screen"><i/><i/><i/><i/></span><h4>Dashboard experience</h4><p>Layout, navigation & key actions</p><b>DESIGN REVIEW ↗</b></article></div><div><small>NEXT UP</small><article><span className="task-tick">✓</span><h4>Feedback & refinements</h4><p>Bring your notes. We’ll agree the next iteration together.</p></article><article className="workspace-note"><b>One clear decision.</b><p>Approve the flow before development begins.</p></article></div></div><footer><span>● SHARED FEEDBACK. CLEAR NEXT STEPS.</span><a href="#process">VIEW OUR PROCESS ↗</a></footer></div></section>}
+import { useVisibleCycle } from './useVisibleCycle';
+
+const steps = [
+  { title: 'Map the work.', label: '01 / PLAN', text: 'Turn your brief into clear tasks, priorities and milestones.', detail: 'A shared plan. A clear starting point.' },
+  { title: 'See it take shape.', label: '02 / PREVIEW', text: 'Review the interface and its interactions before development.', detail: 'Explore the screens. Refine the experience.' },
+  { title: 'Move forward together.', label: '03 / DELIVER', text: 'Review each milestone, agree the next step and prepare for launch.', detail: 'Shared feedback. Confident decisions.' },
+];
+function StageIcon({ stage }: { stage: number }) {
+  if (stage === 0) return <div className="motion-plan"><span/><span/><span/><i/><i/><i/></div>;
+  if (stage === 1) return <div className="motion-preview"><header><i/><i/><i/></header><div><span/><span/><span/><span/></div><b/></div>;
+  return <svg className="motion-deliver" viewBox="0 0 120 120"><circle className="ring-track" cx="60" cy="60" r="44"/><circle className="ring-progress" cx="60" cy="60" r="44"/><path d="m40 60 14 14 27-29"/></svg>;
+}
+export default function WorkingTogether() {
+  const { ref, index, playing } = useVisibleCycle(3, 3600);
+  return <section ref={ref} className={`together-motion${playing ? ' is-playing' : ''}`} id="working-together" aria-labelledby="together-title">
+    <div className="together-heading"><div><span className="eyebrow">WORKING TOGETHER / FROM PLAN TO PRODUCT</span><h2 id="together-title">CLEAR STEPS.<br/><em>SHARED PROGRESS.</em></h2></div><p>Know what comes next. From the first plan to the final handover, we make the work visible and the decisions together.</p></div>
+    <div className="together-stages">{steps.map((step, i) => <article key={step.label} className={`together-stage${index === i ? ' is-current' : ''}`}><div className="stage-top"><span>{step.label}</span><span className="stage-dot"/></div><div className="stage-illustration" aria-hidden="true"><StageIcon stage={i}/></div><h3>{step.title}</h3><p>{step.text}</p><footer>{step.detail}</footer></article>)}</div>
+    <div className="together-bottom"><span>ONE TEAM. EVERY STEP CONNECTED.</span><button type="button" data-contact>START A CONVERSATION <span aria-hidden="true">↗</span></button></div>
+  </section>;
+}
