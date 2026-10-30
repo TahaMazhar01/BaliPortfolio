@@ -311,7 +311,7 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -326,7 +326,7 @@ export default function Page() {
                               alt="Medical care website design reference"
                               width={736}
                               height={1328}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -341,7 +341,7 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -356,7 +356,7 @@ export default function Page() {
                               alt="Olivia portfolio website design reference"
                               width={1200}
                               height={2133}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -371,7 +371,7 @@ export default function Page() {
                               alt="Hydraoo website design reference"
                               width={736}
                               height={460}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -386,7 +386,7 @@ export default function Page() {
                               alt="MK portfolio website design reference"
                               width={736}
                               height={1307}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -401,7 +401,7 @@ export default function Page() {
                               alt="Padel Social Club website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -416,7 +416,7 @@ export default function Page() {
                               alt="Brutal agency website design reference"
                               width={736}
                               height={1106}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -431,7 +431,7 @@ export default function Page() {
                               alt="LawnBuster website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -446,7 +446,7 @@ export default function Page() {
                               alt="Glowora skincare website design reference"
                               width={1055}
                               height={1491}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -461,7 +461,7 @@ export default function Page() {
                               alt="BrandLyft website design reference"
                               width={1080}
                               height={810}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -476,7 +476,7 @@ export default function Page() {
                               alt="Foods website design reference"
                               width={735}
                               height={551}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -498,7 +498,7 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -514,7 +514,7 @@ export default function Page() {
                               alt="Medical care website design reference"
                               width={736}
                               height={1328}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -530,7 +530,7 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -546,7 +546,7 @@ export default function Page() {
                               alt="Olivia portfolio website design reference"
                               width={1200}
                               height={2133}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -562,7 +562,7 @@ export default function Page() {
                               alt="Hydraoo website design reference"
                               width={736}
                               height={460}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -578,7 +578,7 @@ export default function Page() {
                               alt="MK portfolio website design reference"
                               width={736}
                               height={1307}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -594,7 +594,7 @@ export default function Page() {
                               alt="Padel Social Club website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -610,7 +610,7 @@ export default function Page() {
                               alt="Brutal agency website design reference"
                               width={736}
                               height={1106}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -626,7 +626,7 @@ export default function Page() {
                               alt="LawnBuster website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -642,7 +642,7 @@ export default function Page() {
                               alt="Glowora skincare website design reference"
                               width={1055}
                               height={1491}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -658,7 +658,7 @@ export default function Page() {
                               alt="BrandLyft website design reference"
                               width={1080}
                               height={810}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -674,7 +674,7 @@ export default function Page() {
                               alt="Foods website design reference"
                               width={735}
                               height={551}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -695,7 +695,7 @@ export default function Page() {
                               alt="Padel Social Club website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -710,7 +710,7 @@ export default function Page() {
                               alt="Brutal agency website design reference"
                               width={736}
                               height={1106}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -725,7 +725,7 @@ export default function Page() {
                               alt="LawnBuster website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -740,7 +740,7 @@ export default function Page() {
                               alt="Glowora skincare website design reference"
                               width={1055}
                               height={1491}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -755,7 +755,7 @@ export default function Page() {
                               alt="BrandLyft website design reference"
                               width={1080}
                               height={810}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -770,7 +770,7 @@ export default function Page() {
                               alt="Foods website design reference"
                               width={735}
                               height={551}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -785,7 +785,7 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -800,7 +800,7 @@ export default function Page() {
                               alt="Medical care website design reference"
                               width={736}
                               height={1328}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -815,7 +815,7 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -830,7 +830,7 @@ export default function Page() {
                               alt="Olivia portfolio website design reference"
                               width={1200}
                               height={2133}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -845,7 +845,7 @@ export default function Page() {
                               alt="Hydraoo website design reference"
                               width={736}
                               height={460}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -860,7 +860,7 @@ export default function Page() {
                               alt="MK portfolio website design reference"
                               width={736}
                               height={1307}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -882,7 +882,7 @@ export default function Page() {
                               alt="Padel Social Club website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -898,7 +898,7 @@ export default function Page() {
                               alt="Brutal agency website design reference"
                               width={736}
                               height={1106}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -914,7 +914,7 @@ export default function Page() {
                               alt="LawnBuster website design reference"
                               width={1200}
                               height={2400}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -930,7 +930,7 @@ export default function Page() {
                               alt="Glowora skincare website design reference"
                               width={1055}
                               height={1491}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -946,7 +946,7 @@ export default function Page() {
                               alt="BrandLyft website design reference"
                               width={1080}
                               height={810}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -962,7 +962,7 @@ export default function Page() {
                               alt="Foods website design reference"
                               width={735}
                               height={551}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -978,7 +978,7 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -994,7 +994,7 @@ export default function Page() {
                               alt="Medical care website design reference"
                               width={736}
                               height={1328}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -1010,7 +1010,7 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -1026,7 +1026,7 @@ export default function Page() {
                               alt="Olivia portfolio website design reference"
                               width={1200}
                               height={2133}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -1042,7 +1042,7 @@ export default function Page() {
                               alt="Hydraoo website design reference"
                               width={736}
                               height={460}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -1058,7 +1058,7 @@ export default function Page() {
                               alt="MK portfolio website design reference"
                               width={736}
                               height={1307}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                             />
                           </button>
@@ -2450,4 +2450,5 @@ export default function Page() {
     </>
   );
 }
+
 

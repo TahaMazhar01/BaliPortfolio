@@ -1,9 +1,9 @@
 import { useState } from 'react';
 const items = [
- {title:'Discover',category:'Research',src:'https://cdn.21st.dev/assets/mirror/47/4710b9d82fb5e24949919a6ec1a00738147367e369316b18c90092e2dc8fbd6f.jpg',alt:'Team discovering insights'},
- {title:'Design',category:'Experience',src:'https://cdn.21st.dev/assets/mirror/a9/a90f49901bb0f47f7427f8c0d40734c44fa87e3ea50fe6578fb218ecf6d9e926.jpg',alt:'Design collaboration'},
- {title:'Develop',category:'Engineering',src:'https://cdn.21st.dev/assets/mirror/f9/f9693912c046c9f085047375fc80177955f2ec175a2da779ad4a718718fedf63.jpg',alt:'Developers coding'},
- {title:'Deploy',category:'Launch',src:'https://cdn.21st.dev/assets/mirror/68/68043ddcb0b723a84f9c2fa6c581b74c3af46af745c21be5bf8d83c802c2780e.jpg',alt:'Product launch'},
+ {title:'Discover',category:'Research',src:'/assets/reference-previews/process-1.webp',alt:'Team discovering insights'},
+ {title:'Design',category:'Experience',src:'/assets/reference-previews/process-2.webp',alt:'Design collaboration'},
+ {title:'Develop',category:'Engineering',src:'/assets/reference-previews/process-3.webp',alt:'Developers coding'},
+ {title:'Deploy',category:'Launch',src:'/assets/reference-previews/process-4.webp',alt:'Product launch'},
 ];
 export function RollingTextList(){
  const [active,setActive]=useState<number|null>(null);

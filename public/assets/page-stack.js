@@ -61,15 +61,17 @@
    const nextTop = tops[index + 1];
    const progress = (enabled && nextTop !== undefined) ? Math.max(0, Math.min(1, 1 - nextTop / viewHeight)) : 0;
    const isCovered = progress >= 0.999;
+   const offscreen = isCovered || tops[index] >= viewHeight || tops[index] + item.height <= 0;
+   item.layer.classList.toggle('stack-offscreen', offscreen);
 
    if (Math.abs(progress - item.lastProgress) > 0.002 || (isCovered !== item.covered)) {
     item.lastProgress = progress;
-    if (progress > 0 && !isCovered) {
+    if (progress > 0 && !isCovered && item.height < viewHeight * 1.5) {
      item.surface.style.transform = 'scale(' + (1 - progress * (mobile ? 0.04 : 0.09)).toFixed(4) + ')';
      item.shade.style.opacity = (progress * (mobile ? 0.3 : 0.55)).toFixed(3);
      item.surface.style.willChange = 'transform';
     } else if (isCovered) {
-     item.surface.style.transform = 'scale(' + (1 - (mobile ? 0.04 : 0.09)).toFixed(4) + ')';
+     item.surface.style.transform = ''; // Release the composited layer once fully covered.
      item.shade.style.opacity = (mobile ? 0.3 : 0.55).toFixed(3);
      item.surface.style.willChange = '';
     } else {

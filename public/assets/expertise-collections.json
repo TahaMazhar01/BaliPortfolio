@@ -2,7 +2,7 @@
   "ai": [
     {
       "label": "RAG & knowledge",
-      "image": "assets/ai-previews/rag.png",
+      "image": "assets/ai-previews/rag.webp",
       "title": "Answers grounded in your information.",
       "description": "Connect document collections, retrieve relevant passages and return answers with sources. Useful for internal knowledge assistants, help centres and product documentation.",
       "tags": [
@@ -18,7 +18,7 @@
     },
     {
       "label": "AI agents",
-      "image": "assets/ai-previews/agents.png",
+      "image": "assets/ai-previews/agents.webp",
       "title": "Turn a conversation into a useful workflow.",
       "description": "Plan multi-step tasks, call tools and keep state across a process. Add review points wherever an action needs a person’s decision.",
       "tags": [
@@ -34,7 +34,7 @@
     },
     {
       "label": "Workflow automation",
-      "image": "assets/ai-previews/automation.png",
+      "image": "assets/ai-previews/automation.webp",
       "title": "Less copying. More connected work.",
       "description": "Connect forms, CRM records, notifications and back-office systems. Route information through clear triggers, conditions and actions.",
       "tags": [
@@ -66,7 +66,7 @@
     },
     {
       "label": "Conversational AI",
-      "image": "assets/ai-previews/chatbots.png",
+      "image": "assets/ai-previews/chatbots.webp",
       "title": "Help users find their next step.",
       "description": "Design chat interfaces that answer questions, gather context and connect to business tools, with conversation history and relevant knowledge.",
       "tags": [
@@ -82,7 +82,7 @@
     },
     {
       "label": "Document intelligence",
-      "image": "assets/ai-previews/documents.png",
+      "image": "assets/ai-previews/documents.webp",
       "title": "Make unstructured information useful.",
       "description": "Extract, classify and summarize text from documents. Combine model outputs with validation before sending structured results to your systems.",
       "tags": [
@@ -98,7 +98,7 @@
     },
     {
       "label": "Semantic search",
-      "image": "assets/ai-previews/search.png",
+      "image": "assets/ai-previews/search.webp",
       "title": "Find meaning beyond an exact keyword.",
       "description": "Use embeddings and vector search to surface related content, product matches or relevant documents from a larger collection.",
       "tags": [
@@ -114,7 +114,7 @@
     },
     {
       "label": "Local AI models",
-      "image": "assets/ai-previews/local.png",
+      "image": "assets/ai-previews/local.webp",
       "title": "Choose where your model runs.",
       "description": "Explore local inference and open model options when deployment control matters. Model choice depends on the task, hardware and quality requirements.",
       "tags": [
@@ -130,7 +130,7 @@
     },
     {
       "label": "AI evaluation",
-      "image": "assets/ai-previews/evaluation.png",
+      "image": "assets/ai-previews/evaluation.webp",
       "title": "Measure before you scale.",
       "description": "Create representative test questions, review retrieval quality and compare model outputs against clear expectations. Track failures as the application evolves.",
       "tags": [
@@ -146,7 +146,7 @@
     },
     {
       "label": "Data & analytics",
-      "image": "assets/ai-previews/analytics.png",
+      "image": "assets/ai-previews/analytics.webp",
       "title": "Bring the important numbers into view.",
       "description": "Connect data sources and build useful dashboards for operations, sales and product decisions. Start with the questions your team needs answered.",
       "tags": [

@@ -154,7 +154,7 @@ export default function Page() {
                 </div>
                 <div className="wheel-photo">
                   <img
-                    src="/assets/ai-previews/rag.png"
+                    src="/assets/ai-previews/rag.webp"
                     alt="LangChain retrieval and generation diagram"
                     draggable="false"
                   />

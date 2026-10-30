@@ -1,21 +1,21 @@
 [
   {
     "slug": "rag",
-    "image": "assets/ai-previews/rag.png",
+    "image": "assets/ai-previews/rag.webp",
     "caption": "LangChain / retrieval & generation",
     "source": "https://github.com/langchain-ai/docs/blob/main/src/images/rag_retrieval_generation.png",
     "download": "https://raw.githubusercontent.com/langchain-ai/docs/main/src/images/rag_retrieval_generation.png"
   },
   {
     "slug": "agents",
-    "image": "assets/ai-previews/agents.png",
+    "image": "assets/ai-previews/agents.webp",
     "caption": "LangGraph / agent studio",
     "source": "https://github.com/langchain-ai/docs/blob/main/src/langsmith/images/lg-studio.png",
     "download": "https://raw.githubusercontent.com/langchain-ai/docs/main/src/langsmith/images/lg-studio.png"
   },
   {
     "slug": "automation",
-    "image": "assets/ai-previews/automation.png",
+    "image": "assets/ai-previews/automation.webp",
     "caption": "n8n / workflow canvas",
     "source": "https://github.com/n8n-io/n8n",
     "download": "https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png"
@@ -29,42 +29,42 @@
   },
   {
     "slug": "chatbots",
-    "image": "assets/ai-previews/chatbots.png",
+    "image": "assets/ai-previews/chatbots.webp",
     "caption": "Open WebUI / conversation interface",
     "source": "https://github.com/open-webui/docs",
     "download": "https://raw.githubusercontent.com/open-webui/docs/main/static/images/features/chat/chat-rich-answer.png"
   },
   {
     "slug": "documents",
-    "image": "assets/ai-previews/documents.png",
+    "image": "assets/ai-previews/documents.webp",
     "caption": "Docling / document processing",
     "source": "https://github.com/docling-project/docling",
     "download": "https://raw.githubusercontent.com/docling-project/docling/main/docs/assets/docling_processing.png"
   },
   {
     "slug": "search",
-    "image": "assets/ai-previews/search.png",
+    "image": "assets/ai-previews/search.webp",
     "caption": "Qdrant / vector database console",
     "source": "https://qdrant.tech/documentation/web-ui/",
     "download": "https://qdrant.tech/docs/gettingstarted/web-ui.png"
   },
   {
     "slug": "local",
-    "image": "assets/ai-previews/local.png",
+    "image": "assets/ai-previews/local.webp",
     "caption": "Ollama / local model chat",
     "source": "https://ollama.com/blog/new-app",
     "download": "https://files.ollama.com/ollama-app-screenshot.png"
   },
   {
     "slug": "evaluation",
-    "image": "assets/ai-previews/evaluation.png",
+    "image": "assets/ai-previews/evaluation.webp",
     "caption": "Langfuse / execution trace",
     "source": "https://github.com/langfuse/langfuse",
     "download": "https://github.com/user-attachments/assets/8f6995b7-285f-441a-b52f-1331d13ceb45"
   },
   {
     "slug": "analytics",
-    "image": "assets/ai-previews/analytics.png",
+    "image": "assets/ai-previews/analytics.webp",
     "caption": "Metabase / analytics dashboard",
     "source": "https://github.com/metabase/metabase",
     "download": "https://raw.githubusercontent.com/metabase/metabase/master/docs/images/metabase-product-screenshot-updated.png"

@@ -1,10 +1,10 @@
 import { useState } from 'react';
 
 const projects = [
- { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: 'https://cdn.21st.dev/assets/mirror/13/136a9ebd61301d447caa0b36be502f9ee34efbf02d3fc5b486d4e1b58665e325.jpg' },
- { title: 'BaliTech HRMS', category: 'People operations / Software', href: '/project-hrms', image: 'https://cdn.21st.dev/assets/mirror/29/2960d6713f067e764e9d6dc6efda70bf3bd5f4565622a172b66e322db6dd2e92.jpg' },
- { title: 'Frontier Bot', category: 'Conversations / Voice AI', href: '/project-frontier', image: 'https://cdn.21st.dev/assets/mirror/49/49bbd3006839a54893ff0c73dfe07e05210806d2805413d9440b3d8cc9bcfd95.jpg' },
- { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: 'https://cdn.21st.dev/assets/mirror/3e/3ec3530692fd0fdaf48ea23992a81be8e1a179245feb0f34962e69967765f861.jpg' },
+ { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: '/assets/reference-previews/cinematic-1.webp' },
+ { title: 'BaliTech HRMS', category: 'People operations / Software', href: '/project-hrms', image: '/assets/reference-previews/cinematic-2.webp' },
+ { title: 'Frontier Bot', category: 'Conversations / Voice AI', href: '/project-frontier', image: '/assets/reference-previews/cinematic-3.webp' },
+ { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: '/assets/reference-previews/cinematic-4.webp' },
 ];
 
 export default function BehindTheBuild() {

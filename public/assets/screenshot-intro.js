@@ -3,6 +3,7 @@
  const pages=[['bali-mascot.webp','BALI'],['intro-schedio.jpg','Schedio'],['safequote-site.jpg','The Safe Quote'],['intro-hrms.jpg','HRMS'],['intro-frontier.jpg','Connected voice'],['intro-school.jpg','School CRM'],['intro-schedio.jpg','Mobile products'],['bali-mascot.webp','Go Connectivo']];
  function start(){
   const replay=new URLSearchParams(location.search).has('intro');
+  if(!replay)return; // Keep the cinematic intro available explicitly; never block a normal visit.
   let seen=false;try{seen=sessionStorage.getItem('connectivo-grid-v3')==='1'}catch(_){}
   if(reduced.matches||(!replay&&seen)||document.body.classList.contains('inner-page'))return;
   try{sessionStorage.setItem('connectivo-grid-v3','1')}catch(_){}

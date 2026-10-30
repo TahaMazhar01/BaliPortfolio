@@ -4,7 +4,7 @@ import React from 'react';
  * glass badge, centered serif title, pill actions and technology signature. */
 export default function ResponsiveHeroBanner() {
   return <section className="expertise-cosmic-hero" aria-labelledby="expertise-hero-title">
-    <img className="cosmic-background" src="/assets/expertise-cosmos.jpg" alt="" fetchPriority="high" />
+    <img className="cosmic-background" src="/assets/expertise-cosmos.webp" alt="" fetchPriority="high" />
     <div className="cosmic-content">
       <div className="cosmic-badge"><span>02</span> GO CONNECTIVO / EXPERTISE</div>
       <h1 id="expertise-hero-title">Every part.<br /><em>Connected.</em></h1>

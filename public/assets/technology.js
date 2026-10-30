@@ -37,6 +37,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
 
   function display(card) {
     const text = card.dataset.techName.toUpperCase();
+    if (text === current) return;
     all.forEach(c => {
       const active = c.dataset.techName === card.dataset.techName;
       c.classList.toggle('is-active', active);

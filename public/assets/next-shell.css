@@ -1,1 +1,6 @@
 #__next{display:contents}.inner-page .site-header{position:relative;padding:25px 3%;background:#fff;border-bottom:1px solid #e6e6e6}.has-page-stack.inner-page .site-header{left:0;right:auto;width:100%;box-sizing:border-box}
+/* Retain native scrolling and suspend decorative motion outside the viewport. */
+.page-stack-layer.stack-offscreen *{animation-play-state:paused!important;will-change:auto!important}
+.page-stack-layer.stack-offscreen .page-stack-surface{will-change:auto!important}
+@media(max-width:700px){.page-stack-surface{transform:none!important}.page-stack-shade{display:none}}
+.page-stack-layer.stack-offscreen *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
