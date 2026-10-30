@@ -42,7 +42,6 @@ const assert = require("node:assert/strict");
       before,
     );
     await p.locator("#cap-ai").click();
-    await p.waitForTimeout(500);
     for (const mode of ["automation", "rag", "voice"]) {
       await p.locator(`[data-ai-mode=${mode}]`).click();
       await p.locator("[data-ai-play]").click();

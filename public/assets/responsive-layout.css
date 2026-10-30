@@ -265,3 +265,7 @@ html{scroll-behavior:smooth}
 @media(max-width:600px){.technology-section.has-sphere-cradle .tech-sphere-cradle .tool-sphere{width:min(260px,70vw);height:min(260px,70vw)}.technology-section.has-sphere-cradle .tech-sphere-cradle{padding:10px}.pricing-mode-switch{gap:4px;padding:4px}.pricing-mode-switch button{padding:10px 12px;font-size:12px}.pricing-mode-switch em{font-size:9px}}
 
 @media(min-width:1000px) and (max-width:1199px){.has-page-stack .hero h1{font-size:clamp(40px,4.5vw,54px)}}
+
+/* Animate the copy without transforming the interactive demo's scroll container. */
+.product-panel.is-entering{animation:none}.product-panel.is-entering .product-copy{animation:product-enter .45s ease both}
+@media(prefers-reduced-motion:reduce){.product-panel.is-entering .product-copy{animation:none}}
