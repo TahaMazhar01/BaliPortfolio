@@ -15,7 +15,7 @@ export default function ProcessShowcase(){
  <Head><link rel="stylesheet" href="/assets/carousel-squeeze.css" /></Head>
  <div className={styles.label}><span>04 / OUR EXPERTISE</span><span>FROM IDEA TO EXPERIENCE</span></div>
  <header className={styles.header}><h2 id="process-showcase-title">ONE TEAM.<br/><span>MANY POSSIBILITIES.</span></h2><p>Websites, software and mobile products.<br/>Explore what we can build together.</p></header>
- <SqueezeCarousel slides={slides} accent="#ff7900" accentForeground="#111315" radius={12} gap={24} slatGap={10} label="Web, software and mobile experiences" />
+ <SqueezeCarousel autoplay interval={2800} duration={850} slides={slides} accent="#ff7900" accentForeground="#111315" radius={12} gap={24} slatGap={10} label="Web, software and mobile experiences" />
  </section>;
 }
 

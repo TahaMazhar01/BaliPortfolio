@@ -302,12 +302,24 @@ export function SqueezeCarousel({
     /* --- autoplay --------------------------------------------------------- */
 
     const [paused, setPaused] = useState(false);
+    const [onScreen, setVisible] = useState(false);
+    const [foreground, setForeground] = useState(true);
+    useEffect(() => {
+        const element = strip.current;
+        if (!element) return;
+        const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0.2 });
+        observer.observe(element);
+        const read = () => setForeground(!document.hidden);
+        document.addEventListener('visibilitychange', read);
+        read();
+        return () => { observer.disconnect(); document.removeEventListener('visibilitychange', read); };
+    }, []);
 
     useEffect(() => {
-        if (!autoplay || paused || reduced || count < 2) return;
+        if (!autoplay || !onScreen || !foreground || paused || reduced || count < 2) return;
         const timer = window.setTimeout(() => step(1), interval);
         return () => clearTimeout(timer);
-    }, [autoplay, paused, reduced, count, open, interval, step]);
+    }, [autoplay, onScreen, foreground, paused, reduced, count, open, interval, step]);
 
     /* --- keyboard --------------------------------------------------------- */
 
@@ -460,6 +472,10 @@ export function SqueezeCarousel({
                 </div>
             </div>
 
+            <div className="squeeze-dots" role="group" aria-label="Choose a preview">
+                {slides.map((slide, index) => <button key={slide.id ?? index} type="button" aria-label={'Show preview ' + (index + 1) + ': ' + slide.title} aria-pressed={open === index} onClick={() => go(index)}><span /></button>)}
+                <span className="squeeze-count" aria-live="off">{String(open + 1).padStart(2, '0')} / {String(count).padStart(2, '0')}</span>
+            </div>
             <div id={`${ids}-panel`} role="tabpanel" aria-live="polite" className="mt-6 grid @xl:mt-7">
                 {slides.map((slide, i) => {
                     const shown = i === open;

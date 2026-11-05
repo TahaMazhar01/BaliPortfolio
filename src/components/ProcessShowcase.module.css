@@ -18,3 +18,11 @@
 .section :global(.squeeze-carousel [role=tab]:focus-visible)::after{border-color:#ff7900}
 .section :global(.squeeze-carousel [role=tabpanel]){border-top:1px solid #d3d5d8;padding-top:18px}
 @media(max-width:600px){.section :global(.squeeze-carousel){--sq-gap:12px!important;--sq-slat-gap:6px!important}}
+.section :global(.squeeze-carousel [role=tab])::after{border-width:3px;border-color:#626b74}
+.section :global(.squeeze-carousel [role=tab][aria-selected=true])::after{border:4px solid #ff7900;box-shadow:inset 0 0 0 2px #fff}
+.section :global(.squeeze-dots){display:flex;align-items:center;justify-content:center;gap:4px;margin:12px 0 0}
+.section :global(.squeeze-dots button){width:30px;height:30px;display:grid;place-items:center;background:transparent;padding:0;border-radius:50%;cursor:pointer}
+.section :global(.squeeze-dots button span){display:block;width:8px;height:8px;background:#8b9299;border-radius:99px;transition:width .25s,background .25s}
+.section :global(.squeeze-dots button[aria-pressed=true] span){width:24px;background:#ff7900}
+.section :global(.squeeze-dots button:focus-visible){outline:2px solid #ff7900;outline-offset:2px}
+.section :global(.squeeze-count){font-size:12px;font-weight:600;color:#42464d;margin-left:12px}

@@ -1,3 +1,4 @@
+import ConnectedSystem from "@/components/ConnectedSystem";
 import { RollingTextList } from "@/components/ui/rolling-list";
 import ProcessShowcase from "@/components/ProcessShowcase";
 import PricingSection from "@/components/PricingSection";
@@ -81,6 +82,7 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
+          <ConnectedSystem />
           <RollingTextList />
           <ProcessShowcase />
           <PricingSection />
