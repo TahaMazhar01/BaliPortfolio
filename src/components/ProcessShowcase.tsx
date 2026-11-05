@@ -57,9 +57,9 @@ const slides: SqueezeSlide[] = [
     "id": "next",
     "title": "A next-step plan.",
     "description": "We discuss ongoing responsibilities, support needs and future priorities so the next stage has a clear direction.",
-    "image": "/assets/deliverables/next-campaign-v2.webp",
+    "image": "/assets/deliverables/next-step-plan.jpg",
     "imageFit": "contain",
-    "imageAlt": "Bali follows an orange roadmap towards the next stage.",
+    "imageAlt": "A hand draws steps and asks what your next step is.",
     "action": "Discuss your project",
     "href": "/contact"
   }
