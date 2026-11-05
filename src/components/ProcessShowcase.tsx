@@ -7,8 +7,9 @@ const slides: SqueezeSlide[] = [
     "id": "brief",
     "title": "A shared brief.",
     "description": "A written starting point that captures your audience, the problem to solve and the priorities we agree together.",
-    "image": "/assets/deliverables/brief.svg",
-    "imageAlt": "A shared brief. Illustrated project deliverable.",
+    "image": "/assets/deliverables/brief-bali.png",
+    "imageFit": "contain",
+    "imageAlt": "Bali and a client agree a shared brief across a meeting table.",
     "action": "Discuss your project",
     "href": "/contact"
   },

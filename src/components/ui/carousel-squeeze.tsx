@@ -30,6 +30,8 @@ export type SqueezeSlide = {
     image?: string;
     /** Alt text for that picture. Leave it out and the picture reads as decoration. */
     imageAlt?: string;
+    /** Preserve the complete branded composition instead of cropping. */
+    imageFit?: "cover" | "contain";
     /** Any CSS background — a gradient, a colour, layers. Used when there is no picture. */
     background?: string;
     /** Sits in the corner of the open panel: a wordmark, a logo, a caption. */
@@ -536,7 +538,7 @@ function Picture({ slide }: { slide: SqueezeSlide }) {
                 draggable={false}
                 loading="lazy" decoding="async"
                 className="absolute inset-y-0 left-1/2 h-full max-w-none -translate-x-1/2 object-cover"
-                style={box}
+                style={slide.imageFit === "contain" ? { width: "100%", objectFit: "contain", background: "#efefed" } : box}
             />
         );
     }
