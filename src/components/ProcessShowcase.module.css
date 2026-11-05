@@ -10,3 +10,11 @@
 @media(min-width:761px) and (max-height:800px){.section{padding:24px 4vw}.header{margin:16px 0 0}.header h2{font-size:42px}.section :global(.squeeze-carousel){--sq-h:min(27cqi,34svh)!important}.section :global([role=tabpanel]){margin-top:16px}}
 .header h2{font-family:Oswald,sans-serif;font-weight:600;letter-spacing:-.03em}
 .section :global(.squeeze-carousel a){width:max-content;max-width:100%}
+/* Crisp frames separate the previews without affecting squeeze geometry. */
+.section :global(.squeeze-carousel [role=tab]){background:#f2f3f4}
+.section :global(.squeeze-carousel [role=tab])::after{content:"";position:absolute;inset:0;z-index:3;border:2px solid #8b9299;border-radius:inherit;pointer-events:none;transition:border-color .25s ease}
+.section :global(.squeeze-carousel [role=tab][aria-selected=true])::after,
+.section :global(.squeeze-carousel [role=tab]:hover)::after,
+.section :global(.squeeze-carousel [role=tab]:focus-visible)::after{border-color:#ff7900}
+.section :global(.squeeze-carousel [role=tabpanel]){border-top:1px solid #d3d5d8;padding-top:18px}
+@media(max-width:600px){.section :global(.squeeze-carousel){--sq-gap:12px!important;--sq-slat-gap:6px!important}}
