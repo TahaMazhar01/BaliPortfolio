@@ -3,19 +3,67 @@ import { SqueezeCarousel, type SqueezeSlide } from './ui/carousel-squeeze';
 import styles from './ProcessShowcase.module.css';
 
 const slides: SqueezeSlide[] = [
- { id:'web', title:'Websites with a clear next step.', description:'From the first impression to the final interaction, we shape a website around your audience and your goals.', image:'/assets/web-gallery/user-haven.jpg', imageAlt:'Landscape-led website interface', action:'Explore our work', href:'/work' },
- { id:'software', title:'Software built around your workflow.', description:'Bring tasks, people and reporting into a focused workspace that makes everyday operations easier.', image:'/assets/intro-hrms.jpg', imageAlt:'BaliTech HRMS software preview', action:'View the project', href:'/project-hrms' },
- { id:'mobile', title:'Your product, within reach.', description:'Thoughtful mobile journeys connect the screens, actions and information your users need on the move.', image:'/assets/app-finance.jpg', imageAlt:'Mobile finance app screens', action:'Explore mobile products', href:'/expertise' },
- { id:'commerce', title:'Shopping experiences that flow.', description:'Make products easy to discover, compare and choose with a clear path through the experience.', image:'/assets/app-fashion-reference.jpg', imageAlt:'Mobile fashion shopping interface', action:'Explore our expertise', href:'/expertise' },
- { id:'platform', title:'Connected tools. A simpler day.', description:'We bring useful features together in a product your team can understand and use.', image:'/assets/intro-schedio.jpg', imageAlt:'Schedio productivity product preview', action:'View the project', href:'/project-schedio' },
- { id:'brand', title:'A digital presence that feels like you.', description:'We combine your story, content and visual direction into a consistent experience across screens.', image:'/assets/web-gallery/user-brandlyft.jpg', imageAlt:'Brand and creator website preview', action:'Explore our work', href:'/work' },
+  {
+    "id": "brief",
+    "title": "A shared brief.",
+    "description": "A written starting point that captures your audience, the problem to solve and the priorities we agree together.",
+    "image": "/assets/deliverables/brief.svg",
+    "imageAlt": "A shared brief. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  },
+  {
+    "id": "scope",
+    "title": "An agreed scope.",
+    "description": "A clear view of what belongs in the first release, what depends on other work and what can follow later.",
+    "image": "/assets/deliverables/scope.svg",
+    "imageAlt": "An agreed scope. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  },
+  {
+    "id": "feedback",
+    "title": "A decision trail.",
+    "description": "Review notes and agreed changes keep feedback useful, so everyone knows what changed and why.",
+    "image": "/assets/deliverables/feedback.svg",
+    "imageAlt": "A decision trail. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  },
+  {
+    "id": "quality",
+    "title": "A launch checklist.",
+    "description": "We review key journeys and screen sizes, track issues and agree what needs to be ready before launch.",
+    "image": "/assets/deliverables/quality.svg",
+    "imageAlt": "A launch checklist. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  },
+  {
+    "id": "handover",
+    "title": "A proper handover.",
+    "description": "Project access, practical guidance and a walkthrough help your team take ownership of the finished work.",
+    "image": "/assets/deliverables/handover.svg",
+    "imageAlt": "A proper handover. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  },
+  {
+    "id": "next",
+    "title": "A next-step plan.",
+    "description": "We discuss ongoing responsibilities, support needs and future priorities so the next stage has a clear direction.",
+    "image": "/assets/deliverables/next.svg",
+    "imageAlt": "A next-step plan. Illustrated project deliverable.",
+    "action": "Discuss your project",
+    "href": "/contact"
+  }
 ];
 export default function ProcessShowcase(){
  return <section id="services" className={`squeeze-showcase ${styles.section}`} aria-labelledby="process-showcase-title">
  <Head><link rel="stylesheet" href="/assets/carousel-squeeze.css" /></Head>
- <div className={styles.label}><span>04 / OUR EXPERTISE</span><span>FROM IDEA TO EXPERIENCE</span></div>
- <header className={styles.header}><h2 id="process-showcase-title">ONE TEAM.<br/><span>MANY POSSIBILITIES.</span></h2><p>Websites, software and mobile products.<br/>Explore what we can build together.</p></header>
- <SqueezeCarousel autoplay interval={2800} duration={850} slides={slides} accent="#ff7900" accentForeground="#111315" radius={12} gap={24} slatGap={10} label="Web, software and mobile experiences" />
+ <div className={styles.label}><span>04 / WHAT YOU TAKE AWAY</span><span>CLARITY AT EVERY HANDOVER</span></div>
+ <header className={styles.header}><h2 id="process-showcase-title">MORE THAN A BUILD.<br/><span>CLARITY YOU KEEP.</span></h2><p>Clear decisions, useful documentation and a confident handover. Here’s what supports the work.</p></header>
+ <SqueezeCarousel autoplay interval={2800} duration={850} slides={slides} accent="#ff7900" accentForeground="#111315" radius={12} gap={24} slatGap={10} label="Project deliverables and handover" />
  </section>;
 }
 
