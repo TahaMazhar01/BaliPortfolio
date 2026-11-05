@@ -1,4 +1,5 @@
 import BehindTheBuild from "@/components/BehindTheBuild";
+import BaliProcess from "@/components/BaliProcess";
 import PricingSection from "@/components/PricingSection";
 import AIDashboard from "@/components/AIDashboard";
 import Head from "next/head";
@@ -1276,6 +1277,7 @@ export default function Page() {
               </div>
             </section>
           </div>
+          <BaliProcess />
           <section
             id="home-visuals"
             className="image-stream"
