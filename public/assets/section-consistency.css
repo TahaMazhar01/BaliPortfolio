@@ -339,3 +339,6 @@
 /* Original image restored in a dedicated slot; text never overlays its content. */
 #home-studio .card-design .studio-card-photo{top:155px;height:calc(100% - 245px);object-fit:contain;object-position:center;padding:0 14px;box-sizing:border-box}
 @media(max-width:700px){#home-studio .card-design .studio-card-photo{top:170px;height:calc(100% - 270px)}}
+
+/* Contain horizontal card entrances within the section. */
+#home-studio.studio-glass-section{overflow-x:clip}
