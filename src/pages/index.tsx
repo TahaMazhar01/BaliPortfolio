@@ -2430,7 +2430,7 @@ export default function Page() {
               ].map(card=><article className={"studio-service-card glass-studio-card card-"+card.shape} key={card.number}>
                 <img className="studio-card-photo" src={"/assets/studio-glass/"+card.image+".jpg"} alt={card.alt} loading="lazy" />
                 <div className="glass-card-heading"><span className="glass-card-count" aria-label={"Step " + card.number}>{card.number}<i aria-hidden="true">/ 03</i></span><h3>{card.title}</h3></div>
-                <div className="glass-card-panel"><div className="glass-card-caption"><strong>Go Connectivo</strong><span>{card.shape === "plan" ? "Strategy & discovery" : card.shape === "design" ? "Design & prototyping" : "Development & launch"}</span></div><a href="/studio#process" aria-label={"Explore " + card.title}>Explore</a></div>
+                <div className="glass-card-panel"><div className="glass-card-caption"><strong>Go Connectivo</strong><span>{card.shape === "plan" ? "Strategy & discovery" : card.shape === "design" ? "Design & prototyping" : "Development & launch"}</span></div><a href="/process#process" aria-label={"Explore " + card.title}>Explore</a></div>
               </article>)}
             </div>
           </section>

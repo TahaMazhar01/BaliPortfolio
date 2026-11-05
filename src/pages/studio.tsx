@@ -1,8 +1,5 @@
-import { RollingTextList } from "@/components/ui/rolling-list";
-import ServicesAccordion from "@/components/ServicesAccordion";
-import PricingSection from "@/components/PricingSection";
+import StudioIdentity from "@/components/StudioIdentity";
 import Head from "next/head";
-import WorkingTogether from "@/components/WorkingTogether";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
 import NavigationDialog from "@/components/NavigationDialog";
@@ -92,106 +89,7 @@ export default function Page() {
               <img src="/assets/studio-bali-brand-1200.webp" srcSet="/assets/studio-bali-brand-640.webp 640w, /assets/studio-bali-brand-1200.webp 1200w" sizes="(max-width: 700px) 85vw, 46vw" width={1254} height={1254} alt="Bali, the Go Connectivo robot mascot, with our orange triple-C emblem" fetchPriority="high" decoding="async" />
             </div>
           </section>
-          <section
-            className="studio-section"
-            id="studio"
-            aria-labelledby="studio-title"
-          >
-            <canvas
-              className="contour-canvas"
-              data-contour="light"
-              aria-hidden="true"
-            />
-            <div className="section-label">
-              <span>03 / INSIDE THE STUDIO</span>
-              <span>THINK CLEARLY. BUILD CAREFULLY.</span>
-            </div>
-            <div className="studio-layout">
-              <div className="studio-heading">
-                <h2 className="display reveal" id="studio-title">
-                  GOOD PEOPLE.
-                  <br />
-                  GOOD QUESTIONS.
-                  <br />
-                  <span>GREAT BUILDS.</span>
-                </h2>
-                <p className="studio-copy reveal">
-                  We’re Go Connectivo. A digital studio bringing design,
-                  development and connected technology into the same
-                  conversation.
-                </p>
-                <p className="studio-copy reveal">
-                  We start with the way your business works, then make the
-                  experience around it feel effortless.
-                </p>
-                <button className="cut-button reveal" data-contact>
-                  Meet your next team{" "}
-                  <svg>
-                    <use href="#i-arrow" />
-                  </svg>
-                </button>
-              </div>
-              <div
-                className="studio-composition"
-                aria-label="Our approach connects thought, design, and working code"
-              >
-                <div className="studio-code">
-                  <div className="studio-code-top">
-                    <span>CONNECTIVO / STUDIO</span>
-                    <span>● ● ●</span>
-                  </div>
-                  <pre aria-label="A creative coding illustration">
-                    <span className="code-muted">
-                      // ideas deserve to move.
-                    </span>
-                    {"\n"}
-                    <span className="code-keyword">const</span> next ={" "}
-                    <span className="code-accent">create</span>({"{"}
-                    {"\n"}
-                    {"  "}thinking: <span className="code-value">'clear'</span>,
-                    {"\n"}
-                    {"  "}design:{" "}
-                    <span className="code-value">'considered'</span>,{"\n"}
-                    {"  "}technology:{" "}
-                    <span className="code-value">'connected'</span>,{"\n"}
-                    {"  "}builtFor:{" "}
-                    <span className="code-value">'your people'</span>
-                    {"\n"}
-                    {"}"});{"\n"}
-                    {"\n"}next.<span className="code-accent">makeItReal</span>
-                    ();
-                  </pre>
-                  <div className="studio-code-bottom">
-                    <span>
-                      <i /> FROM IDEA TO EXPERIENCE
-                    </span>
-                    <span>↗</span>
-                  </div>
-                </div>
-                <div className="studio-orange-tag">
-                  BUILT
-                  <br />
-                  WITH
-                  <br />
-                  <em>INTENT.</em>
-                  <span>GO CONNECTIVO / IDEAS INTO MOTION</span>
-                </div>
-                <span className="studio-annotation">
-                  DESIGN × ENGINEERING × A LITTLE CURIOSITY
-                </span>
-              </div>
-            </div>
-            <div className="studio-values">
-              <span>[ 01 ] THOUGHTFUL BY DESIGN</span>
-              <span>[ 02 ] PRACTICAL BY NATURE</span>
-              <span>[ 03 ] BUILT TOGETHER</span>
-            </div>
-          </section>
-          <RollingTextList />
-
-          <WorkingTogether />
-          <PricingSection />
-          <ServicesAccordion />
+          <StudioIdentity />
        <SiteFooter />
         </main>
         <NavigationDialog />

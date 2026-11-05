@@ -13,7 +13,7 @@ export default function SiteHeader() {
         <a href="/work">Work</a>
         <a href="/expertise">Expertise</a>
         <a href="/studio">Studio</a>
-        <a href="/studio#process">Process</a>
+        <a href="/process#process">Process</a>
       </nav>
       <div className="header-actions">
         <button className="bracket-link header-contact" data-contact>

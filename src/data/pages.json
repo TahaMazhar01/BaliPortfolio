@@ -318,5 +318,34 @@
       "/assets/work-pin.js",
       "/assets/tilted-work.js"
     ]
+  },
+  "process": {
+    "title": "Our process — Go Connectivo",
+    "description": "From discovery and prototypes to development, launch and handover. See how Go Connectivo delivers your project.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
   }
 }

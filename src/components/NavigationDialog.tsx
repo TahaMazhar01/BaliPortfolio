@@ -34,7 +34,7 @@ export default function NavigationDialog() {
         <a href="/studio">
           <span>03</span> Studio ↗
         </a>
-        <a href="/studio#process">
+        <a href="/process#process">
           <span>04</span> Process ↗
         </a>
         <button data-contact>

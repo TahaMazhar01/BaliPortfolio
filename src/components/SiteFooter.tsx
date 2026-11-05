@@ -36,7 +36,7 @@ export default function SiteFooter() {
             <a href="/studio">
               STUDIO <span>03 ↗</span>
             </a>
-            <a href="/studio#process">
+            <a href="/process#process">
               PROCESS <span>04 ↗</span>
             </a>
           </nav>
