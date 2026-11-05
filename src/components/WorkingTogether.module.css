@@ -19,3 +19,8 @@
 @media(prefers-reduced-motion:reduce){.card.card,.footer a{transition:none}}
 
 
+
+.section{overflow-x:clip}
+.slot{min-width:0;display:flex}
+.slot>.card{width:100%}
+
