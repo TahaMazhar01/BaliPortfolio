@@ -15,13 +15,13 @@ export default function WorkingTogether() {
   const { ref, index, playing } = useVisibleCycle(3, 3600);
   return <section ref={ref} className={`together-motion${playing ? ' is-playing' : ''}`} id="working-together" aria-labelledby="together-title">
     <div className="together-heading"><div><span className="eyebrow">WORKING TOGETHER / FROM PLAN TO PRODUCT</span><h2 id="together-title">CLEAR STEPS.<br/><em>SHARED PROGRESS.</em></h2></div><p>Know what comes next. From the first plan to the final handover, we make the work visible and the decisions together.</p></div>
-    <div className="together-stages wave-stages">{steps.map((step, i) => i === 0 ? <article key={step.label} className={`together-stage ${styles.card} ${index === i ? 'is-current' : ''}`}>
-      <img className={styles.image} src="/assets/studio-bali-map.webp" width={1086} height={1448} alt="Bali with an illustrated map connecting your idea, research, user journeys, priorities and the plan." loading="lazy" decoding="async" />
-      <span className={styles.number}>01 / PLAN</span>
+    <div className="together-stages wave-stages">{steps.map((step, i) => i < 2 ? <article key={step.label} className={`together-stage ${styles.card} ${index === i ? 'is-current' : ''}`}>
+      <img className={styles.image} src={i === 0 ? "/assets/studio-bali-map-v2.webp" : "/assets/studio-bali-preview.webp"} width={1086} height={1448} alt={i === 0 ? "Full-body Bali with an illustrated project map." : "Bali with a laptop suspended from a robotic hand, illustrating shaping the experience."} loading="lazy" decoding="async" />
+      <span className={styles.number}>{step.label}</span>
       <div className={styles.content}>
-        <h3>Map the work. <span className={styles.verified} aria-hidden="true">✓</span></h3>
-        <p>Turn your brief into clear tasks, priorities and milestones.</p>
-        <div className={styles.footer}><span className={styles.meta}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/></svg> Shared plan</span><a href="/process#process">Explore <span aria-hidden="true">↗</span></a></div>
+        <h3>{step.title} <span className={styles.verified} aria-hidden="true">✓</span></h3>
+        <p>{step.text}</p>
+        <div className={styles.footer}><span className={styles.meta}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/></svg> {i === 0 ? "Shared plan" : "Design preview"}</span><a href="/process#process">Explore <span aria-hidden="true">↗</span></a></div>
       </div>
     </article> : <article key={step.label} className={`together-stage wave-stage${index === i ? ' is-current' : ''}`}>
       <div className="wave-header"><span className="wave-number">0{i + 1}</span><h3>{step.title}</h3><span className="wave-caption">{['PLAN THE DIRECTION', 'PREVIEW THE EXPERIENCE', 'DELIVER THE PRODUCT'][i]}</span>
@@ -32,4 +32,5 @@ export default function WorkingTogether() {
     <div className="together-bottom"><span>ONE TEAM. EVERY STEP CONNECTED.</span><button type="button" data-contact>START A CONVERSATION <span aria-hidden="true">↗</span></button></div>
   </section>;
 }
+
 
