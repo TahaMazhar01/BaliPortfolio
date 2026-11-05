@@ -347,8 +347,14 @@ export function SqueezeCarousel({
     };
 
     /** A column's width, worked out in CSS so nothing needs measuring. */
+    const fittedCards = slides.every((slide) => slide.imageFit === "contain");
     const widthOf = (col: number) => {
         if (col < 0 || col > 3) return slat;
+        // Campaign artwork keeps its complete composition and a matching frame.
+        if (fittedCards) {
+            if (col === 0) return "var(--sq-hero)";
+            return `min(var(--sq-hero), calc(var(--sq-room) * ${[0, 0.6, 0.27, 0.13][col]}))`;
+        }
         if (col === 0) return `calc(var(--sq-hero) + var(--sq-room) * ${shareOf(0)})`;
         return `calc(var(--sq-room) * ${shareOf(col)})`;
     };
@@ -440,6 +446,8 @@ export function SqueezeCarousel({
                                 )}
                                 style={{
                                     width: widthOf(col),
+                                    height: fittedCards ? `calc(${widthOf(col)} * 9 / 16)` : undefined,
+                                    alignSelf: fittedCards ? "center" : undefined,
                                     marginLeft:
                                         place === 0
                                             ? 0
@@ -447,7 +455,7 @@ export function SqueezeCarousel({
                                               ? "var(--sq-gap)"
                                               : "var(--sq-slat-gap)",
                                     borderRadius: `min(var(--sq-radius), calc(${widthOf(col)} / 2))`,
-                                    transitionProperty: "width, margin-left",
+                                    transitionProperty: "width, height, margin-left",
                                     transitionDuration: still ? "0s" : "var(--sq-ms)",
                                     transitionTimingFunction: "var(--sq-ease)",
                                 }}

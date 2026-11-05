@@ -57,7 +57,7 @@ const slides: SqueezeSlide[] = [
     "id": "next",
     "title": "A next-step plan.",
     "description": "We discuss ongoing responsibilities, support needs and future priorities so the next stage has a clear direction.",
-    "image": "/assets/deliverables/next-campaign.webp",
+    "image": "/assets/deliverables/next-campaign-v2.webp",
     "imageFit": "contain",
     "imageAlt": "Bali follows an orange roadmap towards the next stage.",
     "action": "Discuss your project",
@@ -72,4 +72,5 @@ export default function ProcessShowcase(){
  <SqueezeCarousel autoplay interval={2800} duration={850} slides={slides} accent="#ff7900" accentForeground="#111315" radius={12} gap={24} slatGap={10} label="Project deliverables and handover" />
  </section>;
 }
+
 
