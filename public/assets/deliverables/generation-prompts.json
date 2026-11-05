@@ -1,0 +1,36 @@
+{
+  "generator": "Built-in image_gen",
+  "cards": [
+    {
+      "name": "brief",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-ea8b1b51-0ac2-47ee-bc17-48bb03cb8fc3.png",
+      "prompt": "Edit the first supplied campaign card. Correct ONLY Bali's head anatomy and angle: the round turbine-like disc belongs at the SIDE OF THE HEAD near the ear, never in the middle of the face. Match second reference mascot: glossy black smooth FRONT VISOR with slim orange angular edge lines, angular chin, silver mechanical side parts. Turn Bali's face slightly towards viewer and human client so the smooth front visor is unmistakable, ear circular mechanism visible on the side only. Keep black business suit, orange tie, BALI badge. Preserve the white tile overhead handshake scene, orange chairs, laptop, Go Connectivo logo, exact title 'A shared brief.', exact subtitle 'Your goals. Your audience. One clear direction.' and the single orange right arrow bottom right. Premium realistic landscape 16:9, no social or contact information."
+    },
+    {
+      "name": "scope",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-654e884c-1e95-43de-b29b-8c04b7627d98.png",
+      "prompt": "Create one premium landscape 16:9 Go Connectivo campaign card. Use reference 1 chess composition, recolored WHITE BLACK and solid ORANGE #ff7900; reference 2 establishes exact campaign typography, branding and white tactile background. Large title upper left 'An agreed scope.' Subtitle 'Clear priorities. A focused first release.' On right and lower half a realistic black robotic hand with subtle orange details places an orange chess king among white chess pieces on white board, orange circle behind. Clean editorial spacing, dramatic but bright studio lighting. Go Connectivo orange triple-C logo black lettering top right as reference2. Single orange right arrow bottom right. No other branding, no contact info, no social icons. Sharp professional photography."
+    },
+    {
+      "name": "feedback",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-3691c630-a908-436f-95f4-b3458a6d02c2.png",
+      "prompt": "Create landscape16:9 Go Connectivo campaign card. Adapt first reference THINKER AT LAPTOP concept into second reference exact white/black/orange brand style. Replace statue with Bali robot seated thoughtfully at laptop on right: glossy BLACK SMOOTH FRONT VISOR, thin orange angular trim, circular turbine only at SIDE EAR, black suit orange tie BALI badge. Head facing laptop in three-quarter view. White tactile background, subtle pale grid. Large black left title 'A decision trail.' Orange selection highlight behind word 'decision' inspired by ref1. Subtitle 'Shared feedback. Clear decisions.' Go Connectivo logo top right as ref2. Small grey quotation mark upper left. Single orange right arrow bottom right. Bright premium realistic campaign photo, excellent whitespace, no social handles or contacts, no other text."
+    },
+    {
+      "name": "quality",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-ea03264b-a280-4d95-baf3-010ad7eb7c81.png",
+      "prompt": "Create landscape16:9 premium Go Connectivo campaign card. Reference1 handshake at desk composition, reference2 exact campaign branding and Bali identity. White tactile background, pale tile lines, orange semicircle shapes behind subjects. Large left/top title 'A launch checklist.' Subtitle 'Reviewed together. Ready for the real world.' In lower half realistic human client and Bali shake hands across white desk with laptop and a simple checklist on clipboard showing three orange ticks. Bali at right wears black suit orange tie BALI badge, glossy black SMOOTH FRONT VISOR with angular orange trim, round turbine at SIDE EAR only. Natural front three-quarter head not turbine face. Logo Go Connectivo orange triple-C black type top right. Grey quote mark upper left, single orange arrow bottom right. Bright photographic art direction, no purple, no social/contact details. Ensure clear text without covering faces."
+    },
+    {
+      "name": "handover",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-82b9c60f-9886-45c6-bd40-b9a2311eda94.png",
+      "prompt": "Create landscape16:9 premium Go Connectivo campaign card. Adapt first reference hanging ring and tags composition into second reference exact white/black/orange campaign styling. White tactile background subtle tile lines. Large title left 'A proper handover.' Subtitle 'Your access. Your guide. Your next chapter.' On right/lower half a black robotic hand with slim orange detailing holds an orange metal ring supporting four white rectangular tags, clean orange icons above clear black words 'ACCESS', 'GUIDE', 'OWNERSHIP', 'SUPPORT'. Orange thin rope connecting composition. Retain lots of space, readable large tags. Match Go Connectivo orange triple-C and black logo top right of ref2. Grey quotation mark upper left, single orange right arrow bottom right. No blue, no contact info, no social icons or other brands. High quality realistic 3D materials with natural soft shadows."
+    },
+    {
+      "name": "next",
+      "source": "C:/Users/User/.codex/generated_images/01a182bf-d570-7343-b809-b8e9687b2aff/exec-f512a70e-8c13-43e7-9b59-b7493d636016.png",
+      "prompt": "Create landscape16:9 Go Connectivo premium campaign card. Adapt first reference road-through-GOAL visual into second reference consistent white black orange campaign. White tactile background subtle pale tile geometry. Large heading top left 'A next-step plan.' Subtitle left 'A clear direction beyond launch.' Right/lower scene: sculptural solid orange winding road with white lane markings leads toward large black dimensional word 'NEXT', road enters through opening in letter. Small suited Bali robot viewed from behind walking along road toward destination, black suit with restrained orange details. Orange target motif upper right beneath brand. Keep Go Connectivo orange triple-C black wordmark at top right, grey quotation mark upper left, single orange right-arrow bottom right. Sophisticated realistic conceptual 3D composition, no pink/burgundy, no contact/social details, readable uncluttered typography, no other copy."
+    }
+  ],
+  "correction": "Correct the large sculptural word on this campaign image to clearly spell NEXT, using ordinary clean uppercase sans-serif block letters N E X T. The E must clearly have three horizontal bars and vertical stem, not a G shape. Let road end just in front of the word instead of entering a letter. Everything else keep unchanged including Bali, white background, exact headline and subtitle, logo and footer arrow. Landscape16:9."
+}
