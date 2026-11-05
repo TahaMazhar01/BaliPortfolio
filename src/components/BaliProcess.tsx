@@ -2,9 +2,9 @@ import { useEffect, useRef } from 'react';
 import styles from './BaliProcess.module.css';
 
 const steps = [
-  { title: 'A clear plan.', text: 'We turn your idea into a focused brief: who it serves, what it needs to do, and what we build first.', tags: 'Discovery / Scope / Priorities' },
-  { title: 'See it. Try it.', text: 'Explore the screens, test the interactions and review working features. Your feedback shapes each iteration.', tags: 'Design / Development / Testing' },
-  { title: 'Ready for real life.', text: 'We check the details, prepare your team and launch with a clear handover. You know how your product works and what comes next.', tags: 'Launch / Handover / Support' },
+  { heading: 'YOUR IDEA.', accent: 'IN MOTION.', title: 'A clear plan.', text: 'We turn your idea into a focused brief: who it serves, what it needs to do, and what we build first.', tags: 'Discovery / Scope / Priorities' },
+  { heading: 'YOUR PRODUCT.', accent: 'TAKING SHAPE.', title: 'See it. Try it.', text: 'Explore the screens, test the interactions and review working features. Your feedback shapes each iteration.', tags: 'Design / Development / Testing' },
+  { heading: 'BUILT TO WORK.', accent: 'READY TO LAUNCH.', title: 'Ready for real life.', text: 'We check the details, prepare your team and launch with a clear handover. You know how your product works and what comes next.', tags: 'Launch / Handover / Support' },
 ];
 
 export default function BaliProcess() {
@@ -56,13 +56,14 @@ export default function BaliProcess() {
       document.removeEventListener('visibilitychange', schedule); reduced.removeEventListener('change', schedule);
     };
   }, []);
-  return <section ref={root} id="bali-process" className={styles.root} aria-labelledby="bali-process-title">
+  return <section ref={root} id="bali-process" className={styles.root} aria-label="From your idea to launch">
     <div className={styles.stage}>
       <header className={styles.header}><span>THE PROCESS / BUILT WITH YOU</span><a href="/process">Explore our process ↗</a></header>
       <div className={styles.layout}>
         <div className={styles.copy}>
-          <h2 id="bali-process-title">YOUR IDEA.<br/><em>IN MOTION.</em></h2>
+
           <div className={styles.steps}>{steps.map((step, i) => <article key={step.title} data-process-step className={styles.step}>
+            <h2>{step.heading}<br/><em>{step.accent}</em></h2>
             <span className={styles.number}>0{i + 1}<small> / 03</small></span>
             <h3>{step.title}</h3><p>{step.text}</p><span className={styles.tags}>{step.tags}</span>
           </article>)}</div>
