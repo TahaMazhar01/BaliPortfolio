@@ -19,9 +19,10 @@
 
 /* Keep both complete figures above the readable card footer. */
 .card.card{min-height:560px;display:flex;flex-direction:column}
-.image{position:relative;inset:auto;width:100%;height:380px;object-fit:contain;object-position:center;background:#292d2d;flex:none}
+.image{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:3/4;display:block;object-fit:contain;object-position:center;background:#292d2d;flex:none}
 .content{position:relative;margin-top:auto;padding:18px 20px 20px;background:#293233;flex:1}
 .card:hover .image{transform:none}
-@media(min-width:901px) and (max-height:720px){.card.card{min-height:480px}.image{height:300px}.content{padding:16px}}
-@media(max-width:800px){.card.card{aspect-ratio:auto;min-height:540px}.image{height:360px}.content{padding:18px 20px 22px}}
+@media(min-width:901px) and (max-height:720px){.card.card{min-height:480px}.image{height:auto}.content{padding:16px}}
+@media(max-width:800px){.card.card{aspect-ratio:auto;min-height:540px}.image{height:auto}.content{padding:18px 20px 22px}}
+
 
