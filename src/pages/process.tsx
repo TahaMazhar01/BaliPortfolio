@@ -1,5 +1,5 @@
 import { RollingTextList } from "@/components/ui/rolling-list";
-import ServicesAccordion from "@/components/ServicesAccordion";
+import ProcessShowcase from "@/components/ProcessShowcase";
 import PricingSection from "@/components/PricingSection";
 import Head from "next/head";
 import data from "@/data/pages.json";
@@ -82,7 +82,7 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <RollingTextList />
-          <ServicesAccordion />
+          <ProcessShowcase />
           <PricingSection />
        <SiteFooter />
         </main>

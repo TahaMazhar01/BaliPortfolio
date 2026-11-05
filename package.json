@@ -4,13 +4,14 @@
   "description": "Go Connectivo portfolio — Next.js, React and TypeScript",
   "scripts": {
     "dev": "next dev --port 3000",
-    "build": "npm run build:dashboard && next build",
+    "build": "npm run build:dashboard && npm run build:carousel && next build",
     "start": "next start --port 3000",
     "typecheck": "tsc --noEmit",
     "test:browser": "node scripts/check-migration.cjs && node scripts/check-interactions.cjs",
     "test:responsive": "node scripts/check-responsive.cjs",
     "build:dashboard": "node scripts/build-dashboard-css.cjs",
-    "test:dashboard": "node scripts/check-dashboard.cjs"
+    "test:dashboard": "node scripts/check-dashboard.cjs",
+    "build:carousel": "node scripts/build-carousel-css.cjs"
   },
   "repository": {
     "type": "git",

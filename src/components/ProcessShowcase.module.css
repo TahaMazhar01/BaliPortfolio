@@ -1,0 +1,12 @@
+.section{background:#fff;color:#111315;padding:clamp(24px,4vw,64px);min-width:0;overflow:hidden}
+.label{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #d3d5d8;padding-bottom:16px;font-size:13px;font-weight:600}
+.header{display:flex;align-items:end;justify-content:space-between;gap:32px;margin:24px 0 8px}
+.header h2{font-family:var(--font-display,'Anton',sans-serif);font-size:clamp(32px,4vw,64px);line-height:1.06;margin:0}
+.header h2 span{color:#e86d00}
+.header p{font-size:clamp(15px,1.2vw,18px);line-height:1.6;margin:0;max-width:400px}
+.section :global(.squeeze-carousel button){border:0}
+.section :global(.squeeze-carousel p){margin:0}
+@media(max-width:600px){.header{display:block;margin:20px 0}.header p{margin-top:16px}.label span:last-child{display:none}.section{padding:24px 18px}.section :global(.squeeze-carousel){--sq-gap:8px!important;--sq-slat-gap:4px!important}}
+@media(min-width:761px) and (max-height:800px){.section{padding:24px 4vw}.header{margin:16px 0 0}.header h2{font-size:42px}.section :global(.squeeze-carousel){--sq-h:min(27cqi,34svh)!important}.section :global([role=tabpanel]){margin-top:16px}}
+.header h2{font-family:Oswald,sans-serif;font-weight:600;letter-spacing:-.03em}
+.section :global(.squeeze-carousel a){width:max-content;max-width:100%}

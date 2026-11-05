@@ -1,0 +1,9 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css" source(none);
+@source "../components/ui/carousel-squeeze.tsx";
+@theme {
+ --color-foreground: #111315;
+ --color-muted: #f1f2f4;
+ --color-muted-foreground: #42464d;
+ --color-background: #fff;
+}
