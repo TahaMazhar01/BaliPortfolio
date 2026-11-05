@@ -35,9 +35,10 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   cards.filter(card => visible.has(card) && !revealed.has(card)).forEach((card, index) => {
    revealed.add(card);
    if (reduce.matches || document.body.classList.contains('motion-paused')) return;
+   const distance = Math.max(0, section.getBoundingClientRect().right - card.getBoundingClientRect().left) + 24;
    const animation = card.animate([
-    { opacity: 0, translate: '110px 0' }, { opacity: 1, translate: '0 0' }
-   ], { duration: 900, delay: index * 180, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' });
+    { opacity: 1, translate: distance + 'px 0' }, { opacity: 1, translate: '0 0' }
+   ], { duration: 800, delay: index * 850, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' });
    animations.set(card, animation);
    animation.onfinish = () => animations.delete(card);
   });
@@ -45,11 +46,14 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
  const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
    if (entry.isIntersecting) visible.add(entry.target);
-   else { visible.delete(entry.target); revealed.delete(entry.target); animations.get(entry.target)?.cancel(); animations.delete(entry.target); }
+   else { visible.delete(entry.target); }
   });
   reveal();
  }, { threshold: .2 });
  cards.forEach(card => observer.observe(card));
+ new IntersectionObserver(([entry]) => {
+  if (!entry.isIntersecting) { settle(); revealed.clear(); }
+ }, { threshold: 0 }).observe(section);
  section.addEventListener('connectivo:coverage', event => {
   if (event.detail.covered) { settle(); revealed.clear(); } else reveal();
  });

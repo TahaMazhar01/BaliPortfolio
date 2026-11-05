@@ -18,7 +18,7 @@ export default function WorkingTogether() {
       <div className="wave-header"><span className="wave-number">0{i + 1}</span><h3>{step.title}</h3><span className="wave-caption">{['PLAN THE DIRECTION', 'PREVIEW THE EXPERIENCE', 'DELIVER THE PRODUCT'][i]}</span>
         <svg className="wave-divider" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true"><path className="wave-echo" d="M0 10C130 120 240 -35 400 30V80H0Z"/><path className="wave-line" d="M0 20C130 105 250 -15 400 35"/><path fill="white" d="M0 65C95 -35 285 125 400 48V80H0Z"/></svg>
       </div>
-      <div className="wave-body"><div className="stage-illustration" aria-hidden="true"><StageIcon stage={i}/></div><p>{step.text}</p><footer><span aria-hidden="true">✓</span>{step.detail}</footer><a href="#process">Explore the process <span aria-hidden="true">↗</span></a></div>
+      <div className="wave-body"><div className="stage-illustration" aria-hidden="true"><StageIcon stage={i}/></div><p>{step.text}</p><footer><span aria-hidden="true">✓</span>{step.detail}</footer><a href="/process#process">Explore the process <span aria-hidden="true">↗</span></a></div>
     </article>)}</div>
     <div className="together-bottom"><span>ONE TEAM. EVERY STEP CONNECTED.</span><button type="button" data-contact>START A CONVERSATION <span aria-hidden="true">↗</span></button></div>
   </section>;

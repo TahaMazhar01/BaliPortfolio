@@ -1,8 +1,7 @@
-import ProcessJourney from "@/components/ProcessJourney";
+import { RollingTextList } from "@/components/ui/rolling-list";
 import ServicesAccordion from "@/components/ServicesAccordion";
 import PricingSection from "@/components/PricingSection";
 import Head from "next/head";
-import WorkingTogether from "@/components/WorkingTogether";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
 import NavigationDialog from "@/components/NavigationDialog";
@@ -82,7 +81,9 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-<section className="distinct-section process-intro"><span className="eyebrow">04 / OUR PROCESS</span><h1>A clear direction.<br/><em>A confident launch.</em></h1><p>See how your idea becomes a working product—with shared reviews, clear milestones and a practical handover.</p><a className="distinct-button" href="#process">Follow the process <span>↓</span></a><div className="process-route" aria-hidden="true"><span>BRIEF</span><i/><span>BUILD</span><i/><span>LAUNCH ↗</span></div></section><ProcessJourney /><WorkingTogether /><ServicesAccordion /><PricingSection />
+          <RollingTextList />
+          <ServicesAccordion />
+          <PricingSection />
        <SiteFooter />
         </main>
         <NavigationDialog />
