@@ -17,34 +17,51 @@ export default function BaliProcess() {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const cards = Array.from(section.querySelectorAll<HTMLElement>('[data-process-step]'));
     let frame = 0, target = 0, near = false;
+    let displayed = 0, previousTime = 0, initialized = false;
     const seek = () => {
-      if (!media.seeking && Number.isFinite(media.duration) && Math.abs(media.currentTime - target) > 0.045) media.currentTime = target;
+      if (!near || document.hidden || reduced.matches || media.readyState < 2) return;
+      if (!media.seeking && Number.isFinite(media.duration) && Math.abs(media.currentTime - target) > 1 / 48) media.currentTime = target;
     };
-    const update = () => {
+    const update = (time: number) => {
       frame = 0;
-      if (!near || document.hidden) return;
+      if (!near || document.hidden || reduced.matches) { previousTime = 0; return; }
       const bounds = section.getBoundingClientRect();
       const progress = Math.max(0, Math.min(1, -bounds.top / Math.max(1, section.offsetHeight - innerHeight)));
-      section.style.setProperty('--progress', String(progress));
-      if (reduced.matches) return;
+      // Ease wheel/touch increments on one shared timeline for both text and film.
+      const elapsed = previousTime ? Math.min(64, time - previousTime) : 16;
+      previousTime = time;
+      if (!initialized) { displayed = progress; initialized = true; }
+      displayed += (progress - displayed) * (1 - Math.exp(-elapsed / 85));
+      if (Math.abs(progress - displayed) < 0.0001) displayed = progress;
+      section.style.setProperty('--progress', String(displayed));
       cards.forEach((card, i) => {
-        const distance = progress * 2 - i;
-        card.style.transform = `translateY(${-distance * 115}%)`;
-        card.style.opacity = String(Math.max(0, 1 - Math.abs(distance) * 1.6));
+        const distance = displayed * 2 - i;
+        card.style.transform = 'translate3d(0,' + (-distance * 105) + '%,0)';
+        card.style.opacity = String(Math.max(0, 1 - Math.abs(distance) * 1.35));
         card.style.visibility = Math.abs(distance) < 0.95 ? 'visible' : 'hidden';
       });
-      target = progress * Math.max(0, (media.duration || 0) - 0.05);
+      target = displayed * Math.max(0, (media.duration || 0) - 0.05);
       seek();
+      // Stop rendering once settled; no permanent animation loop offscreen.
+      if (displayed !== progress) frame = requestAnimationFrame(update);
+      else previousTime = 0;
     };
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
     const observer = new IntersectionObserver(([entry]) => {
       near = entry.isIntersecting;
-      if (near && !media.getAttribute('src')) { media.src = '/assets/bali-process.mp4'; media.load(); }
+      if (!near) { cancelAnimationFrame(frame); frame = 0; previousTime = 0; return; }
+      if (!media.getAttribute('src') && !reduced.matches) {
+        media.preload = 'auto';
+        media.src = '/assets/bali-process-scrub.mp4';
+        media.load();
+      }
       schedule();
-    }, { rootMargin: '400px' });
+    }, { rootMargin: '800px' });
     observer.observe(section);
     media.addEventListener('loadedmetadata', schedule);
     media.addEventListener('seeked', seek);
+    media.addEventListener('loadeddata', schedule);
+    media.addEventListener('canplay', schedule);
     window.addEventListener('scroll', schedule, { passive: true });
     window.addEventListener('resize', schedule);
     document.addEventListener('visibilitychange', schedule);
@@ -52,6 +69,7 @@ export default function BaliProcess() {
     return () => {
       observer.disconnect(); cancelAnimationFrame(frame);
       media.removeEventListener('loadedmetadata', schedule); media.removeEventListener('seeked', seek);
+      media.removeEventListener('loadeddata', schedule); media.removeEventListener('canplay', schedule);
       window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule);
       document.removeEventListener('visibilitychange', schedule); reduced.removeEventListener('change', schedule);
     };
