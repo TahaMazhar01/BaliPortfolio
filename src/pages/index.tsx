@@ -2811,125 +2811,80 @@ export default function Page() {
             </div>
           </section>
           <section className="home-studio designed-section" id="home-studio">
-            <div className="design-kicker">
-              <span>05 / THE PEOPLE BEHIND THE BUILD</span>
-              <span>GO CONNECTIVO</span>
+            <div className="studio-video-backdrop" aria-hidden="true">
+              <video
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="auto"
+                className="studio-bg-video"
+              >
+                <source src="/assets/section05-bg.mp4" type="video/mp4" />
+              </video>
+              <div className="studio-video-overlay" />
+              <div className="studio-video-grid" />
             </div>
-            <div className="studio-card-intro">
-              <div>
-                <span className="studio-small">
-                  ONE TEAM. FROM IDEA TO LAUNCH.
+
+            <div className="studio-content-layer studio-cinematic-layer">
+              <div className="design-kicker studio-cyber-kicker">
+                <span className="studio-kicker-left">
+                  <strong className="kicker-num">05</strong>
+                  <span className="kicker-sep">/</span>
+                  <span>THE PEOPLE BEHIND THE BUILD</span>
                 </span>
-                <h2>
-                  YOUR IDEA.
+                <span className="studio-status-pill">
+                  <i className="status-dot" />
+                  <span>STUDIO ONLINE · GLOBAL SQUAD</span>
+                </span>
+              </div>
+
+              <div className="studio-hero-centerpiece">
+                <span className="studio-cyber-tag">
+                  ARCHITECTURE · INTERACTION · SCALE
+                </span>
+                <h2 className="studio-grand-title">
+                  YOUR VISION.
                   <br />
                   <em>OUR NEXT BUILD.</em>
                 </h2>
-              </div>
-              <div>
-                <p>
-                  From the first conversation to a product people can use.
-                  Here’s how we bring your website, app or connected system to
-                  life.
+                <p className="studio-grand-lead">
+                  From initial architecture to a living, high-performance product.
+                  We operate at the intersection of cinematic design, custom software
+                  and autonomous intelligence—taking your vision from first wireframe
+                  to production-grade deployment.
                 </p>
-                <a className="design-link" href="/studio">
-                  MEET YOUR DIGITAL TEAM <span>↗</span>
-                </a>
+                <div className="studio-grand-actions">
+                  <a className="studio-primary-cta" href="/studio">
+                    <span>MEET YOUR DIGITAL TEAM</span>
+                    <i>↗</i>
+                  </a>
+                  <div className="studio-metric-pill">
+                    <strong>30+</strong>
+                    <span>SHIPPED SYSTEMS</span>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div className="studio-service-cards">
-              {[
-                {
-                  number: "01",
-                  title: "A clear plan.",
-                  text: "Define the problem, understand your users and agree on the first milestone.",
-                  tag: "SCOPE / USER JOURNEYS",
-                  shape: "plan",
-                },
-                {
-                  number: "02",
-                  title: "Design you can explore.",
-                  text: "See the screens and try the interactions before development begins.",
-                  tag: "UI / UX / PROTOTYPE",
-                  shape: "design",
-                },
-                {
-                  number: "03",
-                  title: "Ready for the real world.",
-                  text: "Build, connect and test your product. Launch with a clear handover.",
-                  tag: "BUILD / TEST / LAUNCH",
-                  shape: "build",
-                },
-              ].map((card) => (
-                <article
-                  className={"studio-service-card card-" + card.shape}
-                  key={card.number}
-                >
-                  <div className="service-card-top">
-                    <span>{card.number}</span>
-                    <span aria-hidden="true">↗</span>
-                  </div>
-                  <h3>{card.title}</h3>
-                  <p>{card.text}</p>
-                  <small>{card.tag}</small>
-                  <div
-                    className={"service-card-art art-" + card.shape}
-                    aria-hidden="true"
-                  >
-                    <svg
-                      viewBox="0 0 240 112"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      {card.shape === "plan" ? (
-                        <>
-                          <rect x="42" y="10" width="156" height="94" rx="8" />
-                          <rect
-                            x="88"
-                            y="4"
-                            width="64"
-                            height="16"
-                            rx="5"
-                            fill="var(--visual-bg)"
-                          />
-                          <path d="m58 39 5 5 10-12m-15 31 5 5 10-12m-15 31 5 5 10-12M87 40h90M87 64h69M87 88h82" />
-                        </>
-                      ) : card.shape === "design" ? (
-                        <>
-                          <rect x="20" y="10" width="178" height="92" rx="7" />
-                          <path d="M20 29h178M29 20h4m7 0h4m7 0h4" />
-                          <rect x="32" y="41" width="49" height="49" rx="4" />
-                          <path d="M93 46h83M93 57h60M93 70h43" />
-                          <rect
-                            x="151"
-                            y="51"
-                            width="65"
-                            height="57"
-                            rx="5"
-                            fill="var(--visual-bg)"
-                          />
-                          <path d="m169 68 25 12-13 4-6 12z" />
-                        </>
-                      ) : (
-                        <>
-                          <rect x="20" y="13" width="136" height="86" rx="7" />
-                          <path d="M20 32h136m-103 17-12 13 12 13m47-26 12 13-12 13M83 45 70 79" />
-                          <circle
-                            cx="183"
-                            cy="63"
-                            r="36"
-                            fill="var(--visual-bg)"
-                          />
-                          <path d="m164 62 13 13 26-27M168 109h30" />
-                        </>
-                      )}
-                    </svg>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </section>
+
+              <div className="studio-telemetry-bar">
+                <div className="telemetry-item">
+                  <span className="telemetry-dot" />
+                  <span>DEDICATED IN-HOUSE SQUAD</span>
+                </div>
+                <div className="telemetry-item">
+                  <span className="telemetry-dot" />
+                  <span>DIRECT SLACK COLLABORATION</span>
+                </div>
+                <div className="telemetry-item">
+                  <span className="telemetry-dot" />
+                  <span>WEEKLY SPRINT DEMOS</span>
+                </div>
+                <div className="telemetry-item">
+                  <span className="telemetry-dot" />
+                  <span>FULL CODE OWNERSHIP</span>
+                </div>
+              </div>
+            </div></section>
           <section
             className="pricing-section"
             id="pricing"
