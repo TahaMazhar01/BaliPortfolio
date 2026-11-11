@@ -144,7 +144,7 @@
 /* Match the reference: seamless edge blur, never an inset content box. */
 #home-studio .glass-studio-card{padding:28px 22px 22px;border:0}
 #home-studio .glass-studio-card::before{background:linear-gradient(180deg,#06120c80 0,transparent 46%,#07110c10 65%,#08140bb3 100%)}
-#home-studio .glass-studio-card::after{content:'';position:absolute;inset:auto 0 0;height:38%;z-index:0;pointer-events:none;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:linear-gradient(transparent,#0b160f66);mask-image:linear-gradient(transparent,#000 55%);-webkit-mask-image:linear-gradient(transparent,#000 55%)}
+#home-studio .glass-studio-card::after{content:'';position:absolute;inset:auto 0 0;height:38%;z-index:0;pointer-events:none;background:linear-gradient(transparent,#08140bd9)}
 #home-studio .glass-card-heading{position:relative;z-index:1}
 #home-studio .glass-step{margin:12px 0 0;padding:4px 10px;border:0;font-size:10px;letter-spacing:.025em;background:#ffffff24}
 #home-studio .glass-card-panel{position:relative;z-index:1;display:flex;align-items:center;gap:10px;padding:0;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
@@ -163,7 +163,7 @@
 .pricing-skyline-bg::after{background:linear-gradient(110deg,#101218c9,#1c212e80 65%,#ff790040)}
 /* Keep the reference's seamless glass treatment, strengthen the typography. */
 #home-studio .glass-studio-card::before{background:linear-gradient(180deg,#06100de6 0%,#06100d70 24%,transparent 48%,#06100d30 65%,#06100de6 100%)}
-#home-studio .glass-studio-card::after{height:35%;background:linear-gradient(transparent,#08130cc9)}
+#home-studio .glass-studio-card::after{height:35%;background:linear-gradient(transparent,#08130ce6)}
 #home-studio .glass-card-heading h3{font-size:clamp(25px,2.25vw,35px);font-weight:700;line-height:1.16;max-width:19ch;margin-inline:auto;text-wrap:balance;text-shadow:0 2px 12px #0009}
 #home-studio .glass-step{background:#0a1818a6;color:#fff;border:1px solid #ffffff45;font-size:11px;padding:6px 11px;font-weight:600}
 #home-studio .glass-card-caption strong{font-size:16px;font-weight:600;line-height:1.3;color:#fff}

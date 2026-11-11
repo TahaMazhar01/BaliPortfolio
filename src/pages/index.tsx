@@ -305,6 +305,142 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={0}
+                            aria-label="Enlarge The Safe Quote Hero design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-hero.jpg"
+                              alt="The Safe Quote public homepage hero"
+                              width={1024}
+                              height={550}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={2}
+                            aria-label="Enlarge The Safe Quote Form Builder admin design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-admin.jpg"
+                              alt="The Safe Quote Form Builder and Leads admin workspace"
+                              width={1024}
+                              height={489}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={3}
+                            aria-label="Enlarge BaliTech HRMS Employee Self-Service dashboard"
+                          >
+                            <img
+                              src="/assets/hrms-dashboard.jpg"
+                              alt="BaliTech HRMS Employee Self-Service dashboard"
+                              width={1024}
+                              height={571}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={5}
+                            aria-label="Enlarge Schedio Business Development Pipeline design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-schedio-pipeline.jpg"
+                              alt="Schedio Business Development Pipeline Kanban board"
+                              width={1024}
+                              height={485}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={8}
+                            aria-label="Enlarge VoIP Portal Operations Overview design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-voip-dashboard.jpg"
+                              alt="VoIP Portal Operations Overview financial dashboard"
+                              width={1024}
+                              height={485}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={10}
+                            aria-label="Enlarge BaliTech QA Manager Dashboard design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-qa-dashboard.jpg"
+                              alt="BaliTech QA Management System Manager Dashboard"
+                              width={1024}
+                              height={479}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={7}
+                            aria-label="Enlarge BLA Checker Compliance Dashboard design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-bla-checker.jpg"
+                              alt="BLA Checker Enterprise DNC Compliance Dashboard"
+                              width={1024}
+                              height={476}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={12}
+                            aria-label="Enlarge LeadFlow CRM Manager Dashboard design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-leadflow-dashboard.jpg"
+                              alt="LeadFlow CRM Manager Dashboard showing dialer sales and campaign tracking"
+                              width={1024}
+                              height={479}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={14}
                             aria-label="Enlarge Haven design"
                           >
                             <img
@@ -312,171 +448,6 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={7}
-                            aria-label="Enlarge Medical care design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-medical.jpg"
-                              alt="Medical care website design reference"
-                              width={736}
-                              height={1328}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={1}
-                            aria-label="Enlarge Railroad design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-railroad.jpg"
-                              alt="Railroad website design reference"
-                              width={1200}
-                              height={776}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={8}
-                            aria-label="Enlarge Olivia portfolio design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-olivia.jpg"
-                              alt="Olivia portfolio website design reference"
-                              width={1200}
-                              height={2133}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={2}
-                            aria-label="Enlarge Hydraoo design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-hydraoo.jpg"
-                              alt="Hydraoo website design reference"
-                              width={736}
-                              height={460}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={9}
-                            aria-label="Enlarge MK portfolio design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-mk.jpg"
-                              alt="MK portfolio website design reference"
-                              width={736}
-                              height={1307}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={3}
-                            aria-label="Enlarge Padel Social Club design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-padel.jpg"
-                              alt="Padel Social Club website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={10}
-                            aria-label="Enlarge Brutal agency design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brutal.jpg"
-                              alt="Brutal agency website design reference"
-                              width={736}
-                              height={1106}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={4}
-                            aria-label="Enlarge LawnBuster design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-lawn.jpg"
-                              alt="LawnBuster website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={11}
-                            aria-label="Enlarge Glowora skincare design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-glowora.jpg"
-                              alt="Glowora skincare website design reference"
-                              width={1055}
-                              height={1491}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={5}
-                            aria-label="Enlarge BrandLyft design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brandlyft.jpg"
-                              alt="BrandLyft website design reference"
-                              width={1080}
-                              height={810}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={6}
-                            aria-label="Enlarge Foods design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-foods.jpg"
-                              alt="Foods website design reference"
-                              width={735}
-                              height={551}
                               loading="lazy"
                               decoding="async"
                             />
@@ -491,6 +462,150 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={0}
+                            aria-label="Enlarge The Safe Quote Hero design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-hero.jpg"
+                              alt="The Safe Quote public homepage hero"
+                              width={1024}
+                              height={550}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={2}
+                            aria-label="Enlarge The Safe Quote Form Builder admin design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-admin.jpg"
+                              alt="The Safe Quote Form Builder and Leads admin workspace"
+                              width={1024}
+                              height={489}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={3}
+                            aria-label="Enlarge BaliTech HRMS Employee Self-Service dashboard"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/hrms-dashboard.jpg"
+                              alt="BaliTech HRMS Employee Self-Service dashboard"
+                              width={1024}
+                              height={571}
+                              loading="eager"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={5}
+                            aria-label="Enlarge Schedio Business Development Pipeline design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-schedio-pipeline.jpg"
+                              alt="Schedio Business Development Pipeline Kanban board"
+                              width={1024}
+                              height={485}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={8}
+                            aria-label="Enlarge VoIP Portal Operations Overview design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-voip-dashboard.jpg"
+                              alt="VoIP Portal Operations Overview financial dashboard"
+                              width={1024}
+                              height={485}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={10}
+                            aria-label="Enlarge BaliTech QA Manager Dashboard design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-qa-dashboard.jpg"
+                              alt="BaliTech QA Management System Manager Dashboard"
+                              width={1024}
+                              height={479}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={7}
+                            aria-label="Enlarge BLA Checker Compliance Dashboard design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-bla-checker.jpg"
+                              alt="BLA Checker Enterprise DNC Compliance Dashboard"
+                              width={1024}
+                              height={476}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={12}
+                            aria-label="Enlarge LeadFlow CRM Manager Dashboard design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-leadflow-dashboard.jpg"
+                              alt="LeadFlow CRM Manager Dashboard showing dialer sales and campaign tracking"
+                              width={1024}
+                              height={479}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={14}
                             aria-label="Enlarge Haven design"
                             tabIndex={-1}
                           >
@@ -499,182 +614,6 @@ export default function Page() {
                               alt="Haven website design reference"
                               width={735}
                               height={544}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={7}
-                            aria-label="Enlarge Medical care design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-medical.jpg"
-                              alt="Medical care website design reference"
-                              width={736}
-                              height={1328}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={1}
-                            aria-label="Enlarge Railroad design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-railroad.jpg"
-                              alt="Railroad website design reference"
-                              width={1200}
-                              height={776}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={8}
-                            aria-label="Enlarge Olivia portfolio design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-olivia.jpg"
-                              alt="Olivia portfolio website design reference"
-                              width={1200}
-                              height={2133}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={2}
-                            aria-label="Enlarge Hydraoo design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-hydraoo.jpg"
-                              alt="Hydraoo website design reference"
-                              width={736}
-                              height={460}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={9}
-                            aria-label="Enlarge MK portfolio design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-mk.jpg"
-                              alt="MK portfolio website design reference"
-                              width={736}
-                              height={1307}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={3}
-                            aria-label="Enlarge Padel Social Club design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-padel.jpg"
-                              alt="Padel Social Club website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={10}
-                            aria-label="Enlarge Brutal agency design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brutal.jpg"
-                              alt="Brutal agency website design reference"
-                              width={736}
-                              height={1106}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={4}
-                            aria-label="Enlarge LawnBuster design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-lawn.jpg"
-                              alt="LawnBuster website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={11}
-                            aria-label="Enlarge Glowora skincare design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-glowora.jpg"
-                              alt="Glowora skincare website design reference"
-                              width={1055}
-                              height={1491}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={5}
-                            aria-label="Enlarge BrandLyft design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brandlyft.jpg"
-                              alt="BrandLyft website design reference"
-                              width={1080}
-                              height={810}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={6}
-                            aria-label="Enlarge Foods design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-foods.jpg"
-                              alt="Foods website design reference"
-                              width={735}
-                              height={551}
                               loading="lazy"
                               decoding="async"
                             />
@@ -688,127 +627,143 @@ export default function Page() {
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={3}
-                            aria-label="Enlarge Padel Social Club design"
+                            data-gallery-source={1}
+                            aria-label="Enlarge The Safe Quote Why Choose Us design"
                           >
                             <img
-                              src="/assets/web-gallery/user-padel.jpg"
-                              alt="Padel Social Club website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
+                              src="/assets/web-gallery/user-safequote-why.jpg"
+                              alt="The Safe Quote Why Choose Us brand section"
+                              width={1024}
+                              height={526}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={10}
-                            aria-label="Enlarge Brutal agency design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brutal.jpg"
-                              alt="Brutal agency website design reference"
-                              width={736}
-                              height={1106}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={4}
-                            aria-label="Enlarge LawnBuster design"
+                            aria-label="Enlarge BaliTech HRMS Command Center dashboard"
                           >
                             <img
-                              src="/assets/web-gallery/user-lawn.jpg"
-                              alt="LawnBuster website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
+                              src="/assets/hrms-command.jpg"
+                              alt="BaliTech HRMS Executive Command Center dashboard"
+                              width={1024}
+                              height={571}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={11}
-                            aria-label="Enlarge Glowora skincare design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-glowora.jpg"
-                              alt="Glowora skincare website design reference"
-                              width={1055}
-                              height={1491}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={5}
-                            aria-label="Enlarge BrandLyft design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brandlyft.jpg"
-                              alt="BrandLyft website design reference"
-                              width={1080}
-                              height={810}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={6}
-                            aria-label="Enlarge Foods design"
+                            aria-label="Enlarge Schedio Executive Calendar Workspace design"
                           >
                             <img
-                              src="/assets/web-gallery/user-foods.jpg"
-                              alt="Foods website design reference"
-                              width={735}
-                              height={551}
-                              loading="lazy"
+                              src="/assets/web-gallery/user-schedio-overview.jpg"
+                              alt="Schedio Executive Calendar Workspace booking page"
+                              width={1024}
+                              height={489}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={0}
-                            aria-label="Enlarge Haven design"
+                            data-gallery-source={11}
+                            aria-label="Enlarge Enterprise QA Desk Portal design"
                           >
                             <img
-                              src="/assets/web-gallery/user-haven.jpg"
-                              alt="Haven website design reference"
-                              width={735}
-                              height={544}
+                              src="/assets/web-gallery/user-qa-login.jpg"
+                              alt="Enterprise QA Desk Portal BPO login workspace"
+                              width={1024}
+                              height={480}
                               loading="lazy"
                               decoding="async"
                             />
                           </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={9}
+                            aria-label="Enlarge VoIP Portal Sign-In gateway design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-voip-login.jpg"
+                              alt="VoIP Portal Connected Operations sign-in gateway"
+                              width={1024}
+                              height={480}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={13}
+                            aria-label="Enlarge LeadFlow CRM Sign-In portal design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-leadflow-login.jpg"
+                              alt="LeadFlow Balitech CRM secure reCAPTCHA sign-in gateway"
+                              width={1024}
+                              height={491}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={7}
-                            aria-label="Enlarge Medical care design"
+                            aria-label="Enlarge BLA Checker Compliance Dashboard design"
                           >
                             <img
-                              src="/assets/web-gallery/user-medical.jpg"
-                              alt="Medical care website design reference"
-                              width={736}
-                              height={1328}
+                              src="/assets/web-gallery/user-bla-checker.jpg"
+                              alt="BLA Checker Enterprise DNC Compliance Dashboard"
+                              width={1024}
+                              height={476}
                               loading="lazy"
                               decoding="async"
                             />
                           </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={1}
+                            data-gallery-source={2}
+                            aria-label="Enlarge The Safe Quote Form Builder admin design"
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-admin.jpg"
+                              alt="The Safe Quote Form Builder and Leads admin workspace"
+                              width={1024}
+                              height={489}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={15}
                             aria-label="Enlarge Railroad design"
                           >
                             <img
@@ -816,51 +771,6 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={8}
-                            aria-label="Enlarge Olivia portfolio design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-olivia.jpg"
-                              alt="Olivia portfolio website design reference"
-                              width={1200}
-                              height={2133}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={2}
-                            aria-label="Enlarge Hydraoo design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-hydraoo.jpg"
-                              alt="Hydraoo website design reference"
-                              width={736}
-                              height={460}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={9}
-                            aria-label="Enlarge MK portfolio design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-mk.jpg"
-                              alt="MK portfolio website design reference"
-                              width={736}
-                              height={1307}
                               loading="lazy"
                               decoding="async"
                             />
@@ -874,135 +784,151 @@ export default function Page() {
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={3}
-                            aria-label="Enlarge Padel Social Club design"
+                            data-gallery-source={1}
+                            aria-label="Enlarge The Safe Quote Why Choose Us design"
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-padel.jpg"
-                              alt="Padel Social Club website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
+                              src="/assets/web-gallery/user-safequote-why.jpg"
+                              alt="The Safe Quote Why Choose Us brand section"
+                              width={1024}
+                              height={526}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={10}
-                            aria-label="Enlarge Brutal agency design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brutal.jpg"
-                              alt="Brutal agency website design reference"
-                              width={736}
-                              height={1106}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={4}
-                            aria-label="Enlarge LawnBuster design"
+                            aria-label="Enlarge BaliTech HRMS Command Center dashboard"
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-lawn.jpg"
-                              alt="LawnBuster website design reference"
-                              width={1200}
-                              height={2400}
-                              loading="lazy"
+                              src="/assets/hrms-command.jpg"
+                              alt="BaliTech HRMS Executive Command Center dashboard"
+                              width={1024}
+                              height={571}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={11}
-                            aria-label="Enlarge Glowora skincare design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-glowora.jpg"
-                              alt="Glowora skincare website design reference"
-                              width={1055}
-                              height={1491}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={5}
-                            aria-label="Enlarge BrandLyft design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-brandlyft.jpg"
-                              alt="BrandLyft website design reference"
-                              width={1080}
-                              height={810}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={6}
-                            aria-label="Enlarge Foods design"
+                            aria-label="Enlarge Schedio Executive Calendar Workspace design"
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-foods.jpg"
-                              alt="Foods website design reference"
-                              width={735}
-                              height={551}
-                              loading="lazy"
+                              src="/assets/web-gallery/user-schedio-overview.jpg"
+                              alt="Schedio Executive Calendar Workspace booking page"
+                              width={1024}
+                              height={489}
+                              loading="eager"
                               decoding="async"
                             />
                           </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={0}
-                            aria-label="Enlarge Haven design"
+                            data-gallery-source={11}
+                            aria-label="Enlarge Enterprise QA Desk Portal design"
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-haven.jpg"
-                              alt="Haven website design reference"
-                              width={735}
-                              height={544}
+                              src="/assets/web-gallery/user-qa-login.jpg"
+                              alt="Enterprise QA Desk Portal BPO login workspace"
+                              width={1024}
+                              height={480}
                               loading="lazy"
                               decoding="async"
                             />
                           </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={9}
+                            aria-label="Enlarge VoIP Portal Sign-In gateway design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-voip-login.jpg"
+                              alt="VoIP Portal Connected Operations sign-in gateway"
+                              width={1024}
+                              height={480}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={13}
+                            aria-label="Enlarge LeadFlow CRM Sign-In portal design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-leadflow-login.jpg"
+                              alt="LeadFlow Balitech CRM secure reCAPTCHA sign-in gateway"
+                              width={1024}
+                              height={491}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={7}
-                            aria-label="Enlarge Medical care design"
+                            aria-label="Enlarge BLA Checker Compliance Dashboard design"
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-medical.jpg"
-                              alt="Medical care website design reference"
-                              width={736}
-                              height={1328}
+                              src="/assets/web-gallery/user-bla-checker.jpg"
+                              alt="BLA Checker Enterprise DNC Compliance Dashboard"
+                              width={1024}
+                              height={476}
                               loading="lazy"
                               decoding="async"
                             />
                           </button>
+
+
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={1}
+                            data-gallery-source={2}
+                            aria-label="Enlarge The Safe Quote Form Builder admin design"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/web-gallery/user-safequote-admin.jpg"
+                              alt="The Safe Quote Form Builder and Leads admin workspace"
+                              width={1024}
+                              height={489}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+
+
+                          <button
+                            type="button"
+                            className="web-gallery-card"
+                            data-gallery-source={15}
                             aria-label="Enlarge Railroad design"
                             tabIndex={-1}
                           >
@@ -1011,54 +937,6 @@ export default function Page() {
                               alt="Railroad website design reference"
                               width={1200}
                               height={776}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={8}
-                            aria-label="Enlarge Olivia portfolio design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-olivia.jpg"
-                              alt="Olivia portfolio website design reference"
-                              width={1200}
-                              height={2133}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={2}
-                            aria-label="Enlarge Hydraoo design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-hydraoo.jpg"
-                              alt="Hydraoo website design reference"
-                              width={736}
-                              height={460}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={9}
-                            aria-label="Enlarge MK portfolio design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-mk.jpg"
-                              alt="MK portfolio website design reference"
-                              width={736}
-                              height={1307}
                               loading="lazy"
                               decoding="async"
                             />
@@ -1107,6 +985,53 @@ export default function Page() {
                   <div className="app-gallery-window">
                     <div className="app-gallery-track">
                       <div className="app-gallery-group">
+                        <div className="app-gallery-dual-row">
+                          <button
+                            type="button"
+                            className="app-gallery-card is-petty-screen"
+                            data-app-art="Petty Cash — Financial Overview (Dark UI)"
+                            aria-label="Enlarge Petty Cash Financial Overview screen"
+                          >
+                            <img
+                              src="/assets/petty-cash-overview.jpg"
+                              alt="Petty Cash dark mode overview screen showing allocated funds, expenditure, and recent activity"
+                              width={500}
+                              height={800}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+                          <button
+                            type="button"
+                            className="app-gallery-card is-petty-screen"
+                            data-app-art="Petty Cash — Users & Offices (Light UI)"
+                            aria-label="Enlarge Petty Cash Team and Offices screen"
+                          >
+                            <img
+                              src="/assets/petty-cash-users.jpg"
+                              alt="Petty Cash light mode multi-office users and role-based access management screen"
+                              width={450}
+                              height={800}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+                        </div>
+                        <button
+                          type="button"
+                          className="app-gallery-card is-schedio-mobile"
+                          data-app-art="Schedio Mobile — Deal Pipeline & Client Sync"
+                          aria-label="Enlarge Schedio Mobile Deal Pipeline screen"
+                        >
+                          <img
+                            src="/assets/schedio-mobile.jpg"
+                            alt="Schedio mobile app showing real-time Deal Pipeline and client stage shifting"
+                            width={448}
+                            height={1024}
+                            loading="lazy"
+                              decoding="async"
+                          />
+                        </button>
                         <button
                           type="button"
                           className="app-gallery-card"
@@ -1118,7 +1043,8 @@ export default function Page() {
                             alt="Fashion shopping app design reference"
                             width={736}
                             height={552}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1132,7 +1058,8 @@ export default function Page() {
                             alt="Delivery & tracking app design reference"
                             width={735}
                             height={549}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1146,7 +1073,8 @@ export default function Page() {
                             alt="Personal finance app design reference"
                             width={1199}
                             height={901}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1160,7 +1088,8 @@ export default function Page() {
                             alt="Flight booking app design reference"
                             width={1200}
                             height={900}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1174,7 +1103,8 @@ export default function Page() {
                             alt="Sneaker shopping app design reference"
                             width={1200}
                             height={900}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                       </div>
@@ -1183,6 +1113,56 @@ export default function Page() {
                         aria-hidden="true"
                         inert
                       >
+                        <div className="app-gallery-dual-row">
+                          <button
+                            type="button"
+                            className="app-gallery-card is-petty-screen"
+                            data-app-art="Petty Cash — Financial Overview (Dark UI)"
+                            aria-label="Enlarge Petty Cash Financial Overview screen"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/petty-cash-overview.jpg"
+                              alt="Petty Cash dark mode overview screen showing allocated funds, expenditure, and recent activity"
+                              width={500}
+                              height={800}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+                          <button
+                            type="button"
+                            className="app-gallery-card is-petty-screen"
+                            data-app-art="Petty Cash — Users & Offices (Light UI)"
+                            aria-label="Enlarge Petty Cash Team and Offices screen"
+                            tabIndex={-1}
+                          >
+                            <img
+                              src="/assets/petty-cash-users.jpg"
+                              alt="Petty Cash light mode multi-office users and role-based access management screen"
+                              width={450}
+                              height={800}
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </button>
+                        </div>
+                        <button
+                          type="button"
+                          className="app-gallery-card is-schedio-mobile"
+                          data-app-art="Schedio Mobile — Deal Pipeline & Client Sync"
+                          aria-label="Enlarge Schedio Mobile Deal Pipeline screen"
+                          tabIndex={-1}
+                        >
+                          <img
+                            src="/assets/schedio-mobile.jpg"
+                            alt="Schedio mobile app showing real-time Deal Pipeline and client stage shifting"
+                            width={448}
+                            height={1024}
+                            loading="lazy"
+                              decoding="async"
+                          />
+                        </button>
                         <button
                           type="button"
                           className="app-gallery-card"
@@ -1195,7 +1175,8 @@ export default function Page() {
                             alt="Fashion shopping app design reference"
                             width={736}
                             height={552}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1210,7 +1191,8 @@ export default function Page() {
                             alt="Delivery & tracking app design reference"
                             width={735}
                             height={549}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1225,7 +1207,8 @@ export default function Page() {
                             alt="Personal finance app design reference"
                             width={1199}
                             height={901}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1240,7 +1223,8 @@ export default function Page() {
                             alt="Flight booking app design reference"
                             width={1200}
                             height={900}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                         <button
@@ -1255,14 +1239,15 @@ export default function Page() {
                             alt="Sneaker shopping app design reference"
                             width={1200}
                             height={900}
-                            decoding="async"
+                            loading="lazy"
+                              decoding="async"
                           />
                         </button>
                       </div>
                     </div>
                   </div>
                   <div className="preview-disclaimer">
-                    5 APP DESIGN REFERENCES · TAP TO VIEW FULL SIZE
+                    ACTUAL PETTY CASH &amp; SCHEDIO MOBILE APPS + DESIGN REFERENCES · TAP TO VIEW FULL SIZE
                   </div>
                 </div>
               </div>
@@ -1499,6 +1484,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1513,6 +1500,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1527,6 +1516,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1541,6 +1532,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1555,6 +1548,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1569,6 +1564,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1583,6 +1580,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1597,6 +1596,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1611,6 +1612,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1625,6 +1628,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1639,6 +1644,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1653,6 +1660,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1667,6 +1676,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1681,6 +1692,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1695,6 +1708,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1709,6 +1724,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1723,6 +1740,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1737,6 +1756,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1751,6 +1772,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1765,6 +1788,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1779,6 +1804,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1793,6 +1820,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1807,6 +1836,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1821,6 +1852,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1835,6 +1868,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1849,6 +1884,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1863,6 +1900,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1877,6 +1916,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1891,6 +1932,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1905,6 +1948,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1919,6 +1964,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1933,6 +1980,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1947,6 +1996,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1961,6 +2012,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1975,6 +2028,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -1989,6 +2044,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2003,6 +2060,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2017,6 +2076,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2031,6 +2092,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2045,6 +2108,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2059,6 +2124,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2073,6 +2140,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2087,6 +2156,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2101,6 +2172,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2115,6 +2188,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2129,6 +2204,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2143,6 +2220,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2157,6 +2236,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2171,6 +2252,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2185,6 +2268,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2199,6 +2284,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2213,6 +2300,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2227,6 +2316,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2241,6 +2332,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2255,6 +2348,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2269,6 +2364,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2283,6 +2380,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2297,6 +2396,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2311,6 +2412,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2325,6 +2428,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2339,6 +2444,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2353,6 +2460,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2367,6 +2476,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
                 <button
@@ -2381,6 +2492,8 @@ export default function Page() {
                     alt=""
                     width={40}
                     height={40}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </button>
               </div>

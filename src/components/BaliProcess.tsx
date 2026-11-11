@@ -20,7 +20,7 @@ export default function BaliProcess() {
     let displayed = 0, previousTime = 0, initialized = false;
     const seek = () => {
       if (!near || document.hidden || reduced.matches || media.readyState < 2) return;
-      if (!media.seeking && Number.isFinite(media.duration) && Math.abs(media.currentTime - target) > 1 / 48) media.currentTime = target;
+      if (!media.seeking && Number.isFinite(media.duration) && Math.abs(media.currentTime - target) > 1 / 24) media.currentTime = target;
     };
     const update = (time: number) => {
       frame = 0;
@@ -56,7 +56,7 @@ export default function BaliProcess() {
         media.load();
       }
       schedule();
-    }, { rootMargin: '800px' });
+    }, { rootMargin: '300px' });
     observer.observe(section);
     media.addEventListener('loadedmetadata', schedule);
     media.addEventListener('seeked', seek);

@@ -109,9 +109,9 @@
       "/assets/tool-sphere.js"
     ]
   },
-  "project-frontier": {
-    "title": "Frontier Bot — Go Connectivo",
-    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+  "project-hrms": {
+    "title": "BaliTech HRMS — Go Connectivo",
+    "description": "HRMS is a comprehensive workforce management platform centralizing recruitment, biometric attendance, payroll, petty cash, QA/dialer reporting, and internal communications across branches.",
     "bodyClass": "inner-page",
     "styles": [
       "/assets/fonts/kimi-fonts.css",
@@ -138,9 +138,67 @@
       "/assets/multipage.js"
     ]
   },
-  "project-hrms": {
-    "title": "BaliTech HRMS — Go Connectivo",
-    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+  "project-blachecker": {
+    "title": "BLA Checker — Go Connectivo",
+    "description": "BLA Checker — Enterprise DNC Compliance & Lead Verification Platform with automated bulk verification, high-speed DNC matching, duplicate detection, and BLA API integration.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-voip": {
+    "title": "VoIP Portal — Go Connectivo",
+    "description": "VoIP Portal — Advanced Telecom Expense & Reporting Management System with shift-based spend tracking, half-hourly intervals, campaign analytics, RBAC, and PostgreSQL storage.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-qa": {
+    "title": "BaliTech QA — Go Connectivo",
+    "description": "BaliTech QA Management System — Centralized Quality Assurance Management System for structured evaluations, scorecards, feedback workflows, and performance analytics.",
     "bodyClass": "inner-page",
     "styles": [
       "/assets/fonts/kimi-fonts.css",
@@ -169,7 +227,36 @@
   },
   "project-safequote": {
     "title": "The Safe Quote — Go Connectivo",
-    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "description": "The Safe Quote — a warm final expense insurance website paired with a custom versioned Form Builder and lead workspace by Go Connectivo.",
+    "bodyClass": "inner-page",
+    "styles": [
+      "/assets/fonts/kimi-fonts.css",
+      "/assets/styles.css",
+      "/assets/showcase.css",
+      "/assets/bali.css",
+      "/assets/readability.css",
+      "/assets/section-entrance.css",
+      "/assets/multipage.css",
+      "/assets/page-stack.css",
+      "/assets/site-type.css",
+      "/assets/responsive-layout.css",
+      "/assets/section-consistency.css"
+    ],
+    "scripts": [
+      "/assets/vendor/gsap.min.js",
+      "/assets/vendor/ScrollTrigger.min.js",
+      "/assets/showcase.js",
+      "/assets/page-stack.js",
+      "/assets/section-entrance.js",
+      "/assets/app.js",
+      "/assets/kimi-motion.js",
+      "/assets/bali-motion.js",
+      "/assets/multipage.js"
+    ]
+  },
+  "project-pettycash": {
+    "title": "Petty Cash — Go Connectivo",
+    "description": "Petty Cash is a centralized expense management solution for daily spending, staff advances, digital receipts, and multi-office reimbursements across web, mobile, and desktop.",
     "bodyClass": "inner-page",
     "styles": [
       "/assets/fonts/kimi-fonts.css",
@@ -198,7 +285,7 @@
   },
   "project-schedio": {
     "title": "Schedio — Go Connectivo",
-    "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
+    "description": "Schedio is an intelligent scheduling and business management platform bringing meetings, appointments, client pipelines, and team collaboration into one seamless web and mobile workspace.",
     "bodyClass": "inner-page",
     "styles": [
       "/assets/fonts/kimi-fonts.css",
@@ -225,8 +312,8 @@
       "/assets/multipage.js"
     ]
   },
-  "project-school": {
-    "title": "School CRM — Go Connectivo",
+  "project-leadflow": {
+    "title": "LeadFlow CRM — Go Connectivo",
     "description": "Go Connectivo designs and builds websites, software, mobile apps and AI tools. Explore our selected projects and start something worth building.",
     "bodyClass": "inner-page",
     "styles": [

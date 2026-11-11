@@ -82,39 +82,120 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <section className="page-intro">
-            <p className="eyebrow">WORK / 01 / GO CONNECTIVO</p>
+            <p className="eyebrow">WORK / 02 / GO CONNECTIVO</p>
             <h1>SCHEDIO</h1>
             <p className="intro-copy">
-              A scheduling and productivity platform that brings meetings,
-              tasks, notes and availability into a connected workspace, with a
-              Flutter mobile application alongside the web experience.
+              Schedio is an intelligent scheduling and business management
+              platform that brings meetings, appointments, client pipelines, and
+              team collaboration into one seamless workspace. With smart
+              scheduling, automated reminders, and real time synchronization
+              across web and mobile, Schedio simplifies daily operations,
+              enhances productivity, and strengthens client relationships. Spend
+              less time managing tasks and more time growing your business.
             </p>
           </section>
           <section className="case-body">
             <div className="case-meta">
-              <span>WEB + MOBILE APPLICATION</span>
-              <span>Laravel / Flutter / API integration</span>
+              <span>INTELLIGENT SCHEDULING &amp; CRM</span>
+              <span>Smart Scheduling / Client Pipelines / Web &amp; Mobile Sync</span>
             </div>
             <div className="case-art">
               <div className="showcase" data-showcase="schedio" />
             </div>
             <p className="case-disclosure">
-              The visuals on this page are redesigned interface studies with
-              sample content. Visit the live product to see its current
-              interface.
+              These views feature live captures across the Schedio Web CRM
+              pipeline, executive calendar workspace, and mobile app.
             </p>
+            <div className="petty-case-screens safe-case-screens">
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/schedio-pipeline.jpg"
+                    alt="Schedio Business Development Pipeline Kanban board across Discovery, Scheduled, Paperwork/Onboarding, and Onboarded stages with Schedio AI Copilot"
+                    width={1024}
+                    height={485}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">01 / WEB WORKSPACE · CLIENT PIPELINES</span>
+                  <h3>Kanban &amp; 1-Click Deal Synchronization</h3>
+                  <p>
+                    Interactive BD CRM pipeline with Kanban Board and
+                    Spreadsheet views, 1-click stage shifting, and live sync
+                    across web and mobile.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/schedio-overview.jpg"
+                    alt="Schedio Executive Calendar Workspace showing Today's Overview, live public booking link schedio.live/book/5, and morning/afternoon slots"
+                    width={1024}
+                    height={489}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">02 / WEB WORKSPACE · SMART SCHEDULING</span>
+                  <h3>Executive Calendar &amp; Public Booking Links</h3>
+                  <p>
+                    Unified schedule overview with shareable public booking
+                    pages, morning and afternoon time slots, meeting suites, and
+                    automated reminders.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-portrait-compact">
+                  <img
+                    src="/assets/schedio-mobile.jpg"
+                    alt="Schedio mobile app showing Business Development Deal Pipeline board, client cards, and shift stage actions"
+                    width={448}
+                    height={1024}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">03 / MOBILE APP · REAL-TIME SYNC</span>
+                  <h3>On-The-Go Meetings &amp; Deal Pipeline</h3>
+                  <p>
+                    Native mobile companion keeping Home, Calendar, Meetings,
+                    and client Deal Pipelines synchronized instantaneously with
+                    the desktop workspace.
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
             <div className="case-story">
               <div>
-                <p className="eyebrow">01 / THE SCOPE</p>
+                <p className="eyebrow">01 / PLATFORM CAPABILITIES</p>
                 <h2>
                   WHAT WE
                   <br />
                   CONNECTED.
                 </h2>
                 <ul>
-                  <li>Meetings and booking flows</li>
-                  <li>Tasks, notes and availability</li>
-                  <li>Workspace and mobile experiences</li>
+                  <li>
+                    Unified meetings, client appointments, and team
+                    collaboration workspace
+                  </li>
+                  <li>
+                    Business Development CRM pipelines with Kanban and
+                    Spreadsheet views
+                  </li>
+                  <li>
+                    Smart scheduling, public booking links, and automated
+                    reminders
+                  </li>
+                  <li>
+                    Real-time bidirectional synchronization across web and
+                    mobile apps
+                  </li>
                 </ul>
               </div>
               <div>
@@ -125,9 +206,10 @@ export default function Page() {
                   INTENT.
                 </h2>
                 <p>
-                  Bring the everyday tools of a working day into a clear,
-                  connected product. Make the journeys between web and mobile
-                  feel considered and consistent.
+                  Simplify daily operations inside one connected product so
+                  teams spend less time coordinating logistics and more time
+                  building lasting client relationships and growing their
+                  business.
                 </p>
                 <a
                   className="cut-button"

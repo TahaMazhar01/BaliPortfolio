@@ -1,6 +1,6 @@
 (() => {
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- const pages=[['bali-mascot.webp','BALI'],['intro-schedio.jpg','Schedio'],['safequote-site.jpg','The Safe Quote'],['intro-hrms.jpg','HRMS'],['intro-frontier.jpg','Connected voice'],['intro-school.jpg','School CRM'],['intro-schedio.jpg','Mobile products'],['bali-mascot.webp','Go Connectivo']];
+ const pages=[['petty-cash-overview.jpg','Petty Cash'],['schedio-pipeline.jpg','Schedio'],['safequote-site.jpg','The Safe Quote'],['hrms-command.jpg','HRMS'],['bla-checker-dashboard.jpg','BLA Checker'],['voip-dashboard.jpg','VoIP Portal'],['qa-dashboard.jpg','BaliTech QA'],['leadflow-dashboard.jpg','LeadFlow CRM']];
  function start(){
   const replay=new URLSearchParams(location.search).has('intro');
   if(!replay)return; // Keep the cinematic intro available explicitly; never block a normal visit.

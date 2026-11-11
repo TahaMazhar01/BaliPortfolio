@@ -1,10 +1,10 @@
 import { useState } from 'react';
 
 const projects = [
- { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: '/assets/reference-previews/cinematic-1.webp' },
- { title: 'BaliTech HRMS', category: 'People operations / Software', href: '/project-hrms', image: '/assets/reference-previews/cinematic-2.webp' },
- { title: 'Frontier Bot', category: 'Conversations / Voice AI', href: '/project-frontier', image: '/assets/reference-previews/cinematic-3.webp' },
- { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: '/assets/reference-previews/cinematic-4.webp' },
+ { title: 'Petty Cash', category: 'Expense Control / Web + Mobile', href: '/project-pettycash', image: '/assets/petty-cash-overview.jpg' },
+ { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: '/assets/schedio-pipeline.jpg' },
+ { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: '/assets/safequote-site.jpg' },
+ { title: 'BaliTech HRMS', category: 'People operations / Software', href: '/project-hrms', image: '/assets/hrms-command.jpg' },
 ];
 
 export default function BehindTheBuild() {

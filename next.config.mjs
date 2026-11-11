@@ -5,12 +5,16 @@ const nextConfig = {
       "work",
       "expertise",
       "studio",
+      "process",
       "contact",
-      "project-frontier",
+      "project-pettycash",
+      "project-blachecker",
+      "project-voip",
+      "project-qa",
       "project-hrms",
       "project-safequote",
       "project-schedio",
-      "project-school",
+      "project-leadflow",
     ];
     return [
       { source: "/index.html", destination: "/", permanent: true },

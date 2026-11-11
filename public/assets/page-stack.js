@@ -66,9 +66,9 @@
 
    if (Math.abs(progress - item.lastProgress) > 0.002 || (isCovered !== item.covered)) {
     item.lastProgress = progress;
-    if (progress > 0 && !isCovered && item.height < viewHeight * 1.5) {
-     item.surface.style.transform = 'scale(' + (1 - progress * (mobile ? 0.04 : 0.09)).toFixed(4) + ')';
-     item.shade.style.opacity = (progress * (mobile ? 0.3 : 0.55)).toFixed(3);
+    if (!mobile && progress > 0 && !isCovered && item.height < viewHeight * 1.5) {
+     item.surface.style.transform = 'scale(' + (1 - progress * 0.09).toFixed(4) + ')';
+     item.shade.style.opacity = (progress * 0.55).toFixed(3);
      item.surface.style.willChange = 'transform';
     } else if (isCovered) {
      item.surface.style.transform = ''; // Release the composited layer once fully covered.
@@ -85,6 +85,13 @@
      item.surface.inert = isCovered;
      item.layer.dataset.covered = String(isCovered);
      item.layer.dataset.stackCovered = String(isCovered);
+     if (isCovered) {
+      item.surface.style.containIntrinsicBlockSize = item.height + 'px';
+      item.surface.style.contentVisibility = 'hidden';
+     } else {
+      item.surface.style.contentVisibility = '';
+      item.surface.style.containIntrinsicBlockSize = '';
+     }
      item.surface.style.visibility = isCovered ? 'hidden' : '';
      item.section.dispatchEvent(new CustomEvent('connectivo:coverage', {detail:{covered:isCovered}}));
     }
@@ -107,7 +114,11 @@
  document.addEventListener('visibilitychange', schedule);
 
  if (window.ResizeObserver) {
-  const ro = new ResizeObserver(() => { measureHeights(); schedule(); });
+  let roRaf = 0;
+  const ro = new ResizeObserver(() => {
+   if (roRaf) return;
+   roRaf = requestAnimationFrame(() => { roRaf = 0; measureHeights(); schedule(); });
+  });
   items.forEach(i => ro.observe(i.layer));
  }
  if (document.fonts) document.fonts.ready.then(() => { measureHeights(); schedule(); });

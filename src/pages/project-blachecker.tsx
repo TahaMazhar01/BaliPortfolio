@@ -6,14 +6,15 @@ import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
 import WorkflowDialog from "@/components/WorkflowDialog";
 import SiteHeader from "@/components/SiteHeader";
+
 export default function Page() {
   return (
     <>
       <Head>
-        <title>{data["project-frontier"].title}</title>
+        <title>{data["project-blachecker"].title}</title>
         <meta
           name="description"
-          content={data["project-frontier"].description}
+          content={data["project-blachecker"].description}
         />
       </Head>
       <div style={{ display: "contents" } as React.CSSProperties}>
@@ -82,58 +83,102 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <section className="page-intro">
-            <p className="eyebrow">WORK / 04 / GO CONNECTIVO</p>
-            <h1>FRONTIER BOT</h1>
+            <p className="eyebrow">WORK / 05 / GO CONNECTIVO</p>
+            <h1>BLA CHECKER</h1>
             <p className="intro-copy">
-              An AI calling integration that supports conversations,
-              qualification questions and transfers to a human closer group
-              within a connected dialer workflow.
+              Enterprise DNC Compliance &amp; Lead Verification Platform featuring
+              automated bulk lead verification, high-speed DNC database
+              matching, duplicate detection, and BLA API integration.
             </p>
           </section>
           <section className="case-body">
             <div className="case-meta">
-              <span>AI CALLING &amp; VOICE INTEGRATION</span>
-              <span>AI integration / Voice workflows / Dialer integration</span>
+              <span>ENTERPRISE DNC COMPLIANCE &amp; LEAD VERIFICATION</span>
+              <span>BLA API Integration / DNC Scrubbing / Bulk CSV &amp; Excel</span>
             </div>
             <div className="case-art">
-              <div className="showcase" data-showcase="frontier" />
+              <div className="showcase" data-showcase="blachecker" />
             </div>
             <p className="case-disclosure">
-              The conversation and waveform shown here are a visual simulation.
-              This portfolio does not place calls or connect to a live AI
-              service.
+              This view features the live BLA Checker Compliance Dashboard
+              displaying verification volume, clean-rate analytics, and DNC
+              database interception.
             </p>
+            <div className="petty-case-screens bla-single-screen">
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/bla-checker-dashboard.jpg"
+                    alt="BLA Checker Compliance Dashboard displaying 12,892,312 BLA API Checks, 14,345,000 Leads Checked, 12,696,514 Clean Numbers, 939,857 DNC Intercepted, and 10,028,653 Total DNC records"
+                    width={1024}
+                    height={476}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">
+                    01 / ENTERPRISE DASHBOARD · MULTI-STAGE SCRUBBING ENGINE
+                  </span>
+                  <h3>Automated Bulk Verification &amp; Real-Time DNC Suppression</h3>
+                  <p>
+                    Implemented a multi-stage scrubbing engine with automatic DNC
+                    synchronization, real-time processing insights, and clean
+                    lead exports in CSV/Excel formats—intercepting local DNC
+                    matches before calling the external BLA API to reduce
+                    verification costs at scale.
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
             <div className="case-story">
               <div>
-                <p className="eyebrow">01 / THE SCOPE</p>
+                <p className="eyebrow">01 / PLATFORM CAPABILITIES</p>
                 <h2>
                   WHAT WE
                   <br />
                   CONNECTED.
                 </h2>
                 <ul>
-                  <li>Conversational call handling</li>
-                  <li>Qualification workflow</li>
-                  <li>Transfer to a human team</li>
+                  <li>
+                    Automated bulk lead verification &amp; high-speed DNC
+                    database matching
+                  </li>
+                  <li>
+                    Deterministic duplicate detection &amp; direct BLA API
+                    integration
+                  </li>
+                  <li>
+                    Multi-stage scrubbing engine with automatic DNC
+                    synchronization
+                  </li>
+                  <li>
+                    Real-time processing insights &amp; clean lead exports in
+                    CSV and Excel formats
+                  </li>
                 </ul>
               </div>
               <div>
-                <p className="eyebrow">02 / THE APPROACH</p>
+                <p className="eyebrow">02 / GOVERNANCE &amp; ARCHITECTURE</p>
                 <h2>
                   BUILT WITH
                   <br />
                   INTENT.
                 </h2>
                 <p>
-                  Connect the automated part of a conversation to a useful next
-                  step. Keep the human handoff visible within the wider voice
-                  workflow.
+                  Designed to efficiently handle large-scale lead datasets while
+                  reducing verification costs and improving data accuracy—backed
+                  by role-based access control, centralized DNC management,
+                  detailed audit logs, and configurable API processing.
                 </p>
+                <a className="cut-button" href="/contact">
+                  Build a compliance platform ↗
+                </a>
               </div>
             </div>
-            <a className="next-project" href="/project-school">
+            <a className="next-project" href="/project-voip">
               <small>NEXT PROJECT</small>
-              <span>School CRM ↗</span>
+              <span>VoIP Portal ↗</span>
             </a>
           </section>
           <SiteFooter />
@@ -151,3 +196,4 @@ export default function Page() {
     </>
   );
 }
+

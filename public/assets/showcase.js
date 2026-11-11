@@ -5,6 +5,19 @@
   const scriptURL = document.currentScript && document.currentScript.src;
   const assetURL = new URL('.', scriptURL || new URL('assets/showcase.js', document.baseURI));
   const safeQuoteImage = new URL('safequote-site.jpg', assetURL).href;
+  const safeQuoteWhyImage = new URL('safequote-why.jpg', assetURL).href;
+  const safeQuoteAdminImage = new URL('safequote-admin.jpg', assetURL).href;
+  const hrmsDashboardImage = new URL('hrms-dashboard.jpg', assetURL).href;
+  const hrmsCommandImage = new URL('hrms-command.jpg', assetURL).href;
+  const schedioPipelineImage = new URL('schedio-pipeline.jpg', assetURL).href;
+  const schedioOverviewImage = new URL('schedio-overview.jpg', assetURL).href;
+  const schedioMobileImage = new URL('schedio-mobile.jpg', assetURL).href;
+  const blaCheckerImage = new URL('bla-checker-dashboard.jpg', assetURL).href;
+  const pettyOverviewImage = new URL('petty-cash-overview.jpg', assetURL).href;
+  const pettyUsersImage = new URL('petty-cash-users.jpg', assetURL).href;
+  const voipDashboardImage = new URL('voip-dashboard.jpg', assetURL).href;
+  const qaDashboardImage = new URL('qa-dashboard.jpg', assetURL).href;
+  const leadflowDashboardImage = new URL('leadflow-dashboard.jpg', assetURL).href;
   const glyphs = {
     grid: '<rect x="3" y="3" width="6" height="6" rx="1.4"/><rect x="13" y="3" width="6" height="6" rx="1.4"/><rect x="3" y="13" width="6" height="6" rx="1.4"/><rect x="13" y="13" width="6" height="6" rx="1.4"/>',
     calendar: '<rect x="3" y="5" width="16" height="15" rx="3"/><path d="M7 2v6m8-6v6M3 11h16m-11 4h2m3 0h2"/>',
@@ -19,8 +32,10 @@
     mail: '<rect x="2" y="4" width="18" height="14" rx="3"/><path d="m3 6 8 6 8-6"/>',
     spark: '<path d="m11 2 2.5 6.5L20 11l-6.5 2.5L11 20l-2.5-6.5L2 11l6.5-2.5L11 2Z"/>',
     mic: '<rect x="8" y="2" width="6" height="12" rx="3"/><path d="M5 9v2a6 6 0 0 0 12 0V9m-6 8v4m-4 0h8"/>',
+    phone: '<path d="M7 3 4 4C0 6 6 19 15 20l3-3-4-4-2 2c-3-1-5-3-6-6l2-2-1-4Z"/>',
     document: '<path d="M13 2H5a2 2 0 0 0-2 2v16h16V8l-6-6Zm0 0v6h6M7 12h8m-8 4h5"/>',
-    shield: '<path d="m11 2 8 3v6c0 5-8 9-8 9S3 16 3 11V5l8-3Z"/><path d="m7 11 3 3 5-6"/>'
+    shield: '<path d="m11 2 8 3v6c0 5-8 9-8 9S3 16 3 11V5l8-3Z"/><path d="m7 11 3 3 5-6"/>',
+    wallet: '<rect x="2" y="5" width="18" height="12" rx="2.5"/><path d="M14 9.5h6v3h-6a1.5 1.5 0 0 1 0-3Z"/>'
   };
 
   function icon(name, extraClass) {
@@ -39,61 +54,99 @@
   }
 
   function schedio() {
-    return '<div class="sc-art sc-schedio" role="img" aria-label="Schedio desktop and mobile interface study, using sample scheduling data">' + topLine('schedio', 'WEB + MOBILE', 'calendar') +
-      '<div class="sc-schedio-device sc-device">' + appBar('SCHEDIO', 'YOUR CONNECTED WORKSPACE', true) +
-        '<div class="sc-app-body">' + rail(['grid', 'calendar', 'document', 'people'], 1) +
-          '<div class="sc-schedio-main"><div class="sc-workspace-title"><span class="sc-overline">A LITTLE MORE FOCUS</span><strong>Your week, organized.</strong></div>' +
-            '<div class="sc-calendar-toolbar"><span>June <b>12–14</b></span><span class="sc-view-pill">Week view</span></div>' +
-            '<div class="sc-days"><span>MONDAY <b>12</b></span><span class="sc-day-current">TUESDAY <b>13</b></span><span>WEDNESDAY <b>14</b></span></div>' +
-            '<div class="sc-calendar-grid"><div class="sc-calendar-column"></div><div class="sc-calendar-column"></div><div class="sc-calendar-column"></div>' +
-              '<div class="sc-event sc-event-strong"><span>09:00</span><strong>Design<br>review</strong><small>Studio workspace</small></div>' +
-              '<div class="sc-event sc-event-black"><span>10:30</span><strong>Product<br>planning</strong><small>Bring the big ideas.</small></div>' +
-              '<div class="sc-event sc-event-outline"><span>11:30</span><strong>Team<br>check-in</strong><small>Wednesday</small></div>' +
-              '<div class="sc-calendar-now"><i></i></div></div>' +
-          '</div></div></div>' +
-      '<div class="sc-phone"><div class="sc-phone-island"></div><div class="sc-phone-status"><span>9:41</span><span>•••</span></div><div class="sc-phone-content"><span class="sc-phone-logo">s<span>↗</span></span><strong class="sc-phone-title">Today.</strong><span class="sc-phone-date">WED, JUN 14</span><div class="sc-phone-meeting"><span>11:30 — 12:00</span><strong>Product<br>sync</strong><i>' + icon('arrow') + '</i></div><span class="sc-phone-label">YOUR FOCUS</span><div class="sc-phone-task"><i>' + icon('check') + '</i><span>Plan the day</span></div><div class="sc-phone-task"><i></i><span>Review ideas</span></div><div class="sc-phone-nav">' + icon('grid') + icon('calendar') + icon('people') + '</div></div><div class="sc-phone-home"></div></div>' + study + '</div>';
+    return '<div class="sc-art sc-schedio" role="img" aria-label="Schedio intelligent scheduling web workspace and mobile app">' + topLine('schedio', 'WEB + MOBILE WORKSPACE', 'calendar') +
+      '<div class="sc-schedio-stage">' +
+        '<div class="sc-schedio-browser">' +
+          '<div class="sc-schedio-chrome"><span class="sc-browser-dots"><i></i><i></i><i></i></span><span class="sc-schedio-url">schedio.live</span><span class="sc-browser-menu">•••</span></div>' +
+          '<div class="sc-schedio-shot"><img src="' + schedioPipelineImage + '" alt="Schedio Business Development Pipeline Kanban board across Discovery, Scheduled, Onboarding, and Won stages" width="1024" height="485" loading="eager" decoding="async"></div>' +
+        '</div>' +
+        '<div class="sc-phone sc-phone-live">' +
+          '<div class="sc-phone-screen"><img src="' + schedioMobileImage + '" alt="Schedio mobile app showing real-time Deal Pipeline and client stage shifting" width="448" height="1024" loading="eager" decoding="async"></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE WEB &amp; MOBILE PLATFORM · SCHEDIO</span><span>GO CONNECTIVO ↗</span></div></div>';
   }
 
   function safequote() {
-    return '<div class="sc-art sc-safequote" role="img" aria-label="The Safe Quote live public homepage displayed in a front-facing browser">' + topLine('THE SAFE QUOTE', 'WEBSITE / BRAND EXPERIENCE', 'shield') +
-      '<div class="sc-safe-browser"><div class="sc-browser-chrome"><span class="sc-browser-dots"><i></i><i></i><i></i></span><span class="sc-address">' + icon('shield') + ' thesafequote.com</span><span class="sc-browser-menu">•••</span></div><div class="sc-safe-image"><img src="' + safeQuoteImage + '" alt="The Safe Quote public homepage" width="1363" height="936" loading="lazy" decoding="async"></div></div>' +
-      '<div class="sc-caption"><span>LIVE WEBSITE CAPTURE</span><span>GO CONNECTIVO ↗</span></div></div>';
+    return '<div class="sc-art sc-safequote" role="img" aria-label="The Safe Quote live website homepage, Why Choose Us experience, and Form Builder admin workspace">' + topLine('THE SAFE QUOTE', 'WEBSITE &amp; LEAD WORKSPACE', 'shield') +
+      '<div class="sc-safe-stage">' +
+        '<div class="sc-safe-browser"><div class="sc-browser-chrome"><span class="sc-browser-dots"><i></i><i></i><i></i></span><span class="sc-address">' + icon('shield') + ' thesafequote.com</span><span class="sc-browser-menu">•••</span></div><div class="sc-safe-image"><img src="' + safeQuoteImage + '" alt="The Safe Quote public homepage hero" width="1024" height="550" loading="eager" decoding="async"></div></div>' +
+        '<div class="sc-safe-stack">' +
+          '<figure class="sc-safe-subcard"><img src="' + safeQuoteWhyImage + '" alt="The Safe Quote Why Choose Us brand section with vision, mission, and promise" width="1024" height="526" loading="eager" decoding="async"><figcaption>WHY CHOOSE US · BRAND</figcaption></figure>' +
+          '<figure class="sc-safe-subcard"><img src="' + safeQuoteAdminImage + '" alt="The Safe Quote workspace form builder and lead management admin portal" width="1024" height="489" loading="eager" decoding="async"><figcaption>ADMIN · FORM BUILDER</figcaption></figure>' +
+        '</div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE WEBSITE &amp; ADMIN CAPTURES · THE SAFE QUOTE</span><span>GO CONNECTIVO ↗</span></div></div>';
   }
 
   function hrms() {
-    const teams = [['D', 'Design team', 'People & projects'], ['E', 'Engineering', 'Product & systems'], ['O', 'Operations', 'Day-to-day work']];
-    return '<div class="sc-art sc-hrms" role="img" aria-label="BaliTech HRMS interface study with illustrative team groups and activity">' + topLine('BaliTech <span>HRMS</span>', 'PEOPLE. PROCESSES. CONNECTED.', 'people') +
-      '<div class="sc-hr-device sc-device">' + appBar('BALI / PEOPLE', 'DEMO WORKSPACE', true) +
-        '<div class="sc-app-body">' + rail(['grid', 'people', 'clock', 'document'], 1) +
-          '<div class="sc-hr-main"><div class="sc-workspace-title"><span class="sc-overline">THE PEOPLE WORKSPACE</span><strong>Everything, in one place.</strong></div>' +
-            '<div class="sc-product-tabs"><span class="sc-tab-active">People</span><span>Attendance</span><span>Leave</span><span>Payroll</span></div>' +
-            '<div class="sc-hr-grid"><div class="sc-team-panel"><div class="sc-panel-title"><strong>Your teams</strong><span>DEMO</span></div>' + teams.map((team, i) => '<div class="sc-team-row"><span class="sc-team-avatar sc-team-avatar-' + i + '">' + team[0] + '</span><div><strong>' + team[1] + '</strong><small>' + team[2] + '</small></div><span class="sc-row-arrow">↗</span></div>').join('') + '</div>' +
-              '<div class="sc-activity-panel"><span class="sc-overline">TEAM ACTIVITY</span><strong>A clear<br>view ahead.</strong><div class="sc-activity-bars"><i style="--sc-h:38%"></i><i style="--sc-h:62%"></i><i style="--sc-h:48%"></i><i style="--sc-h:84%"></i><i style="--sc-h:100%"></i><i style="--sc-h:66%"></i></div><span class="sc-sample-week">ILLUSTRATIVE WEEK</span></div></div>' +
-            '<div class="sc-review-strip"><span>' + icon('document') + '<strong>Review queue</strong></span><span>Leave request <i>↗</i></span><span>Schedule update <i>↗</i></span></div>' +
-          '</div></div></div>' + study + '</div>';
+    return '<div class="sc-art sc-hrms" role="img" aria-label="BaliTech HRMS Executive Command Center dashboard">' + topLine('BaliTech <span>HRMS</span>', 'WORKFORCE &amp; OPERATIONS SUITE', 'people') +
+      '<div class="sc-hr-stage">' +
+        '<div class="sc-hr-frame"><img src="' + hrmsCommandImage + '" alt="HRMS Command Center dashboard showing 1,482 users, 12 active portals, attendance metrics, and system health" width="1024" height="571" loading="eager" decoding="async"></div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE PLATFORM CAPTURE · COMMAND CENTER</span><span>GO CONNECTIVO ↗</span></div></div>';
   }
 
-  function frontier() {
-    const bars = [10, 18, 28, 44, 29, 61, 82, 53, 92, 64, 41, 75, 100, 73, 48, 88, 58, 96, 66, 39, 78, 57, 33, 63, 43, 29, 45, 25, 17, 9];
-    return '<div class="sc-art sc-frontier" role="img" aria-label="Frontier Bot AI voice console study with simulated transcript and human handoff; no live calls">' + topLine('FRONTIER', 'AI VOICE / HUMAN CONNECTION', 'mic') +
-      '<div class="sc-voice-device sc-device"><div class="sc-voice-bar"><span>' + icon('spark') + '<strong>Voice workspace</strong></span><span class="sc-simulated"><i></i> SIMULATION</span></div>' +
-        '<div class="sc-voice-wave"><span class="sc-wave-label">A MORE HELPFUL FIRST HELLO</span><div class="sc-waveform" aria-hidden="true">' + bars.map(h => '<i style="--sc-h:' + h + '%"></i>').join('') + '</div><span class="sc-wave-baseline"></span></div>' +
-        '<div class="sc-voice-lower"><div class="sc-transcript"><span class="sc-overline">ASSISTANT</span><strong>“How can I<br>help you today?”</strong><div class="sc-visitor-line"><span>VISITOR</span><p>I’d like to speak<br>with your team.</p></div></div>' +
-          '<div class="sc-handoff"><span class="sc-overline">THE NEXT STEP</span><div class="sc-flow-step"><i>' + icon('check') + '</i><span>Understand</span></div><div class="sc-flow-step"><i>' + icon('check') + '</i><span>Qualify</span></div><div class="sc-flow-step sc-flow-current"><i>' + icon('arrow') + '</i><strong>Human handoff</strong></div><span class="sc-handoff-note">AI + YOUR PEOPLE</span></div></div></div>' + study + '</div>';
+  function leadflow() {
+    return '<div class="sc-art sc-leadflow" role="img" aria-label="LeadFlow CRM Manager Dashboard and Balitech CRM platform">' +
+      topLine('LEADFLOW <span>CRM</span>', 'DIALER &amp; LEAD WORKSPACE', 'people') +
+      '<div class="sc-leadflow-stage">' +
+        '<div class="sc-leadflow-frame"><img src="' + leadflowDashboardImage + '" alt="LeadFlow CRM Manager Dashboard showing dialer search, dialer sales, campaign assignment, transfer call metrics, and lead pipeline status" width="1024" height="479" loading="eager" decoding="async"></div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE CRM CAPTURE · LEADFLOW MANAGER DASHBOARD</span><span>GO CONNECTIVO ↗</span></div></div>';
   }
 
-  function school() {
-    const lessons = [['09:00', 'Mathematics', 'Grade 7 · Room A'], ['10:00', 'Creative studies', 'Grade 8 · Studio'], ['11:00', 'Science lab', 'Grade 7 · Lab A']];
-    return '<div class="sc-art sc-school" role="img" aria-label="School CRM interface study with sample timetable and administrator, teacher, parent and student roles">' + topLine('CAMPUS / SCHOOL CRM', 'ONE SCHOOL. EVERY CONNECTION.', 'book') +
-      '<div class="sc-school-device sc-device">' + appBar('CAMPUS', 'SCHOOL WORKSPACE', false) +
-        '<div class="sc-school-main"><div class="sc-school-title"><div class="sc-workspace-title"><span class="sc-overline">A SHARED VIEW</span><strong>A clearer school day.</strong></div><span class="sc-school-badge">' + icon('shield') + ' ADMIN</span></div>' +
-          '<div class="sc-role-tabs"><span class="sc-role-selected">Administrator</span><span>Teacher</span><span>Parent</span><span>Student</span></div>' +
-          '<div class="sc-school-grid"><div class="sc-timetable"><div class="sc-panel-title"><strong>Today’s timetable</strong><span>DEMO</span></div>' + lessons.map((lesson, i) => '<div class="sc-lesson"><span class="sc-lesson-time">' + lesson[0] + '</span><span class="sc-lesson-icon sc-lesson-icon-' + i + '">' + icon(i === 0 ? 'chart' : i === 1 ? 'spark' : 'book') + '</span><div><strong>' + lesson[1] + '</strong><small>' + lesson[2] + '</small></div></div>').join('') + '</div>' +
-            '<div class="sc-roles-panel"><span class="sc-overline">CONNECTED BY DESIGN</span><strong>One school.<br>Every role.</strong><div class="sc-role-avatars"><i>A</i><i>T</i><i>P</i><i>S</i></div><span class="sc-role-note">Updates that reach<br>the right people.</span></div></div>' +
-        '</div></div>' + study + '</div>';
+  function pettycash() {
+    return '<div class="sc-art sc-pettycash" role="img" aria-label="Petty Cash multi-office expense management platform screenshots across overview and team access views">' +
+      topLine('PETTY CASH', 'WEB · MOBILE · DESKTOP', 'wallet') +
+      '<div class="sc-pc-stage">' +
+        '<div class="sc-pc-phones">' +
+          '<figure class="sc-pc-phone sc-pc-phone-main"><img src="' + pettyOverviewImage + '" alt="Petty Cash dark mode financial overview dashboard showing PKR 120,000 allocated funds, spending chart, and recent activity" width="500" height="800" loading="eager" decoding="async"><figcaption>OVERVIEW · DARK UI</figcaption></figure>' +
+          '<figure class="sc-pc-phone sc-pc-phone-side"><img src="' + pettyUsersImage + '" alt="Petty Cash light mode multi-office user and role management screen showing 24 users across 5 offices" width="450" height="800" loading="eager" decoding="async"><figcaption>USERS &amp; ROLES · LIGHT UI</figcaption></figure>' +
+        '</div>' +
+        '<div class="sc-pc-meta">' +
+          '<span class="sc-pc-badge">LIVE PLATFORM</span>' +
+          '<strong>Multi-Office Financial Control</strong>' +
+          '<ul class="sc-pc-points">' +
+            '<li><i></i><span>Daily spending, advances &amp; reimbursements</span></li>' +
+            '<li><i></i><span>Digital receipt uploads &amp; cash/card records</span></li>' +
+            '<li><i></i><span>Real-time allocated, spent &amp; balance tracking</span></li>' +
+            '<li><i></i><span>Role-based dashboards, alerts &amp; reporting</span></li>' +
+          '</ul>' +
+          '<div class="sc-pc-platforms"><span>WEB</span><span>MOBILE</span><span>DESKTOP</span></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>ACTUAL LIVE APPLICATION · EXPENSE MANAGEMENT</span><span>GO CONNECTIVO ↗</span></div></div>';
   }
 
-  const renderers = { schedio: schedio, safequote: safequote, hrms: hrms, frontier: frontier, school: school };
+  function blachecker() {
+    return '<div class="sc-art sc-blachecker" role="img" aria-label="BLA Checker Enterprise DNC Compliance and Lead Verification Dashboard">' +
+      topLine('BLA <span>CHECKER</span>', 'ENTERPRISE DNC COMPLIANCE', 'shield') +
+      '<div class="sc-bla-stage">' +
+        '<div class="sc-bla-frame"><img src="' + blaCheckerImage + '" alt="BLA Checker Compliance Dashboard displaying 12,892,312 BLA API Checks, 14,345,000 Leads Checked, 939,857 DNC Intercepted, and 10,028,653 DNC database records" width="1024" height="476" loading="eager" decoding="async"></div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE PLATFORM CAPTURE · DNC COMPLIANCE DASHBOARD</span><span>GO CONNECTIVO ↗</span></div></div>';
+  }
+
+  function voip() {
+    return '<div class="sc-art sc-voip" role="img" aria-label="VoIP Portal Advanced Telecom Expense and Operations Overview Dashboard">' +
+      topLine('VoIP <span>Portal</span>', 'TELECOM EXPENSE &amp; REPORTING', 'phone') +
+      '<div class="sc-voip-stage">' +
+        '<div class="sc-voip-frame"><img src="' + voipDashboardImage + '" alt="VoIP Portal Operations Overview showing overall VoIP spend, reporting dialers, campaign spend across ACA, MED MAIN, MED 2.0, and vendor reports" width="1024" height="485" loading="eager" decoding="async"></div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE PLATFORM CAPTURE · OPERATIONS OVERVIEW</span><span>GO CONNECTIVO ↗</span></div></div>';
+  }
+
+  function qadesk() {
+    return '<div class="sc-art sc-qadesk" role="img" aria-label="BaliTech QA Management System Enterprise QA Desk Manager Dashboard">' +
+      topLine('BaliTech <span>QA</span>', 'ENTERPRISE QA DESK', 'check') +
+      '<div class="sc-qa-stage">' +
+        '<div class="sc-qa-frame"><img src="' + qaDashboardImage + '" alt="Enterprise QA Desk Manager Dashboard showing LA transfer call metrics, 289 total evaluations, 215 passed calls, and today dialer sales" width="1024" height="479" loading="eager" decoding="async"></div>' +
+      '</div>' +
+      '<div class="sc-caption"><span>LIVE PLATFORM CAPTURE · MANAGER DASHBOARD</span><span>GO CONNECTIVO ↗</span></div></div>';
+  }
+
+  const renderers = { pettycash: pettycash, schedio: schedio, safequote: safequote, hrms: hrms, blachecker: blachecker, voip: voip, qadesk: qadesk, leadflow: leadflow };
   function render(type) { return renderers[type] ? renderers[type]() : ''; }
   function mount(root) {
     root = root || document;

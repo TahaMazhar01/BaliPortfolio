@@ -99,35 +99,85 @@ export default function Page() {
           </section>
           <div className="work-cinema">
             <section
-              className="work-chapter "
-              id="work-schedio"
-              aria-labelledby="work-title-schedio"
+              className="work-chapter work-chapter-dark"
+              id="work-pettycash"
+              aria-labelledby="work-title-pettycash"
               style={
                 {
-                  "--chapter-bg": "#f0ece3",
+                  "--chapter-bg": "#101219",
                   "--chapter-order": 0,
                 } as React.CSSProperties
               }
             >
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
-                  <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>01 — 05</span>
+                  <span>GO CONNECTIVO / LIVE PRODUCT</span>
+                  <span>01 — 08</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
-                    <p className="eyebrow">WEB + MOBILE APPLICATION</p>
-                    <h2 id="work-title-schedio">Schedio</h2>
+                    <p className="eyebrow">WEB + MOBILE + DESKTOP PLATFORM</p>
+                    <h2 id="work-title-pettycash">Petty Cash</h2>
                     <p className="chapter-description">
-                      A scheduling and productivity platform that brings
-                      meetings, tasks, notes and availability into a connected
-                      workspace, with a Flutter mobile application alongside the
-                      web experience.
+                      A centralized expense management solution giving
+                      businesses greater control over daily spending, staff
+                      advances, digital receipt uploads, approvals, and
+                      multi-office reimbursements.
                     </p>
                     <div className="chapter-tags">
-                      <span>Laravel</span>
-                      <span>Flutter</span>
-                      <span>API integration</span>
+                      <span>Expense management</span>
+                      <span>Web, Mobile &amp; Desktop</span>
+                      <span>Role-based access</span>
+                    </div>
+                    <a className="chapter-case" href="/project-pettycash">
+                      EXPLORE THE CASE STUDY <span>↗</span>
+                    </a>
+                  </div>
+                  <div className="work-chapter-art">
+                    <div className="showcase" data-showcase="pettycash" />
+                  </div>
+                </div>
+                <div className="work-chapter-bottom">
+                  <p>
+                    Captures shown are from our actual live Petty Cash
+                    application across dark financial overview and light team
+                    access modes.
+                  </p>
+                  <a href="#work-schedio">NEXT / Schedio ↓</a>
+                </div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
+            <section
+              className="work-chapter "
+              id="work-schedio"
+              aria-labelledby="work-title-schedio"
+              style={
+                {
+                  "--chapter-bg": "#f0ece3",
+                  "--chapter-order": 1,
+                } as React.CSSProperties
+              }
+            >
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top">
+                  <span>GO CONNECTIVO / LIVE PRODUCT</span>
+                  <span>02 — 08</span>
+                </div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">INTELLIGENT SCHEDULING &amp; CRM</p>
+                    <h2 id="work-title-schedio">Schedio</h2>
+                    <p className="chapter-description">
+                      Schedio is an intelligent scheduling and business
+                      management platform that brings meetings, appointments,
+                      client pipelines, and team collaboration into one seamless
+                      workspace with real-time web and mobile synchronization.
+                    </p>
+                    <div className="chapter-tags">
+                      <span>Smart Scheduling</span>
+                      <span>Client Pipelines</span>
+                      <span>Web &amp; Mobile Sync</span>
                     </div>
                     <a className="chapter-case" href="/project-schedio">
                       EXPLORE THE CASE STUDY <span>↗</span>
@@ -139,9 +189,9 @@ export default function Page() {
                 </div>
                 <div className="work-chapter-bottom">
                   <p>
-                    The visuals on this page are redesigned interface studies
-                    with sample content. Visit the live product to see its
-                    current interface.
+                    Live captures from the Schedio Web CRM pipeline, calendar
+                    workspace, and mobile app. Visit schedio.live to explore the
+                    product.
                   </p>
                   <a href="#work-safequote">NEXT / The Safe Quote ↓</a>
                 </div>
@@ -155,28 +205,28 @@ export default function Page() {
               style={
                 {
                   "--chapter-bg": "#e7edf6",
-                  "--chapter-order": 1,
+                  "--chapter-order": 2,
                 } as React.CSSProperties
               }
             >
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>02 — 05</span>
+                  <span>03 — 08</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
-                    <p className="eyebrow">WEBSITE DESIGN &amp; DEVELOPMENT</p>
+                    <p className="eyebrow">WEBSITE &amp; LEAD WORKSPACE</p>
                     <h2 id="work-title-safequote">The Safe Quote</h2>
                     <p className="chapter-description">
-                      A clean insurance website with a calm visual language,
-                      clear coverage information and approachable paths to a
-                      quote or conversation.
+                      A warm final expense insurance website with clear coverage
+                      storytelling, values-led Why Choose Us pages, and a custom
+                      versioned Form Builder &amp; leads workspace.
                     </p>
                     <div className="chapter-tags">
                       <span>Website</span>
-                      <span>Responsive UI</span>
-                      <span>UX design</span>
+                      <span>Form Builder CMS</span>
+                      <span>Leads &amp; Blog Admin</span>
                     </div>
                     <a className="chapter-case" href="/project-safequote">
                       EXPLORE THE CASE STUDY <span>↗</span>
@@ -187,7 +237,10 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="work-chapter-bottom">
-                  <p>This preview is a capture of the live public website.</p>
+                  <p>
+                    These previews feature captures from the live public
+                    website and internal Form Builder workspace.
+                  </p>
                   <a href="#work-hrms">NEXT / BaliTech HRMS ↓</a>
                 </div>
               </div>
@@ -200,29 +253,30 @@ export default function Page() {
               style={
                 {
                   "--chapter-bg": "#e4e7e3",
-                  "--chapter-order": 2,
+                  "--chapter-order": 3,
                 } as React.CSSProperties
               }
             >
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>03 — 05</span>
+                  <span>04 — 08</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
-                    <p className="eyebrow">CUSTOM BUSINESS SOFTWARE</p>
+                    <p className="eyebrow">WORKFORCE MANAGEMENT PLATFORM</p>
                     <h2 id="work-title-hrms">BaliTech HRMS</h2>
                     <p className="chapter-description">
-                      An internal HR platform connecting the employee experience
-                      with the day-to-day work of HR and management. Its scope
-                      spans attendance, recruitment, payroll-related workflows
-                      and team communication.
+                      HRMS is a comprehensive workforce management platform that
+                      centralizes recruitment, reception, interviews, training
+                      and employee administration across multiple branches,
+                      connecting biometric attendance, payroll, petty cash, QA
+                      and dialer reporting, and built-in communications.
                     </p>
                     <div className="chapter-tags">
-                      <span>PHP</span>
-                      <span>MariaDB</span>
-                      <span>WebSocket services</span>
+                      <span>Biometric &amp; Payroll</span>
+                      <span>QA &amp; Dialer</span>
+                      <span>Multi-Branch Suite</span>
                     </div>
                     <a className="chapter-case" href="/project-hrms">
                       EXPLORE THE CASE STUDY <span>↗</span>
@@ -234,110 +288,205 @@ export default function Page() {
                 </div>
                 <div className="work-chapter-bottom">
                   <p>
-                    This is an illustrative dashboard using fictional sample
-                    content. The internal application and its records are not
-                    exposed here.
+                    Live application captures showcasing the Executive Command
+                    Center and Employee Self-Service portal.
                   </p>
-                  <a href="#work-frontier">NEXT / Frontier Bot ↓</a>
-                </div>
-              </div>
-              <div className="chapter-cover" aria-hidden="true" />
-            </section>
-            <section
-              className="work-chapter work-chapter-dark"
-              id="work-frontier"
-              aria-labelledby="work-title-frontier"
-              style={
-                {
-                  "--chapter-bg": "#101216",
-                  "--chapter-order": 3,
-                } as React.CSSProperties
-              }
-            >
-              <div className="work-chapter-inner">
-                <div className="work-chapter-top">
-                  <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>04 — 05</span>
-                </div>
-                <div className="work-chapter-layout">
-                  <div className="work-chapter-copy">
-                    <p className="eyebrow">
-                      AI CALLING &amp; VOICE INTEGRATION
-                    </p>
-                    <h2 id="work-title-frontier">Frontier Bot</h2>
-                    <p className="chapter-description">
-                      An AI calling integration that supports conversations,
-                      qualification questions and transfers to a human closer
-                      group within a connected dialer workflow.
-                    </p>
-                    <div className="chapter-tags">
-                      <span>AI integration</span>
-                      <span>Voice workflows</span>
-                      <span>Dialer integration</span>
-                    </div>
-                    <a className="chapter-case" href="/project-frontier">
-                      EXPLORE THE CASE STUDY <span>↗</span>
-                    </a>
-                  </div>
-                  <div className="work-chapter-art">
-                    <div className="showcase" data-showcase="frontier" />
-                  </div>
-                </div>
-                <div className="work-chapter-bottom">
-                  <p>
-                    The conversation and waveform shown here are a visual
-                    simulation. This portfolio does not place calls or connect
-                    to a live AI service.
-                  </p>
-                  <a href="#work-school">NEXT / School CRM ↓</a>
+                  <a href="#work-blachecker">NEXT / BLA Checker ↓</a>
                 </div>
               </div>
               <div className="chapter-cover" aria-hidden="true" />
             </section>
             <section
               className="work-chapter "
-              id="work-school"
-              aria-labelledby="work-title-school"
+              id="work-blachecker"
+              aria-labelledby="work-title-blachecker"
               style={
                 {
-                  "--chapter-bg": "#e5e8f4",
+                  "--chapter-bg": "#e2ede8",
                   "--chapter-order": 4,
                 } as React.CSSProperties
               }
             >
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
-                  <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>05 — 05</span>
+                  <span>GO CONNECTIVO / LIVE PLATFORM</span>
+                  <span>05 — 08</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
-                    <p className="eyebrow">MULTI-ROLE SOFTWARE PLATFORM</p>
-                    <h2 id="work-title-school">School CRM</h2>
+                    <p className="eyebrow">ENTERPRISE DNC COMPLIANCE &amp; LEAD VERIFICATION</p>
+                    <h2 id="work-title-blachecker">BLA Checker</h2>
                     <p className="chapter-description">
-                      A school CRM designed around distinct logins and
-                      dashboards for the people who use it, including super
-                      admins, administrators, teachers, accounts teams, parents
-                      and students.
+                      Enterprise-grade platform featuring automated bulk lead
+                      verification, high-speed DNC database matching, duplicate
+                      detection, and BLA API integration with clean CSV/Excel
+                      exports, RBAC, and detailed audit logs.
                     </p>
                     <div className="chapter-tags">
-                      <span>Role-based dashboards</span>
-                      <span>Custom software</span>
-                      <span>UI / UX</span>
+                      <span>BLA API Integration</span>
+                      <span>DNC Scrubbing Engine</span>
+                      <span>CSV &amp; Excel Exports</span>
                     </div>
-                    <a className="chapter-case" href="/project-school">
+                    <a className="chapter-case" href="/project-blachecker">
                       EXPLORE THE CASE STUDY <span>↗</span>
                     </a>
                   </div>
                   <div className="work-chapter-art">
-                    <div className="showcase" data-showcase="school" />
+                    <div className="showcase" data-showcase="blachecker" />
                   </div>
                 </div>
                 <div className="work-chapter-bottom">
                   <p>
-                    The displayed timetable and class content are illustrative
-                    design samples, not verified product records or a
-                    demonstration of live functionality.
+                    Live Compliance Dashboard capture showing automated
+                    multi-stage scrubbing across 14.3M+ leads and 10M+ DNC
+                    records.
+                  </p>
+                  <a href="#work-voip">NEXT / VoIP Portal ↓</a>
+                </div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
+            <section
+              className="work-chapter "
+              id="work-voip"
+              aria-labelledby="work-title-voip"
+              style={
+                {
+                  "--chapter-bg": "#ebe9f5",
+                  "--chapter-order": 5,
+                } as React.CSSProperties
+              }
+            >
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top">
+                  <span>GO CONNECTIVO / LIVE PLATFORM</span>
+                  <span>06 — 08</span>
+                </div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">TELECOM EXPENSE &amp; REPORTING MANAGEMENT</p>
+                    <h2 id="work-title-voip">VoIP Portal</h2>
+                    <p className="chapter-description">
+                      Advanced telecom expense and reporting platform featuring
+                      shift-based dialer and vendor spend tracking with
+                      half-hourly intervals, campaign-wise analytics, RBAC,
+                      audit trails, CSV exports, and PostgreSQL storage.
+                    </p>
+                    <div className="chapter-tags">
+                      <span>PostgreSQL</span>
+                      <span>Half-Hourly Reporting</span>
+                      <span>RBAC &amp; Audit Trails</span>
+                    </div>
+                    <a className="chapter-case" href="/project-voip">
+                      EXPLORE THE CASE STUDY <span>↗</span>
+                    </a>
+                  </div>
+                  <div className="work-chapter-art">
+                    <div className="showcase" data-showcase="voip" />
+                  </div>
+                </div>
+                <div className="work-chapter-bottom">
+                  <p>
+                    Live Operations Overview capture showcasing multi-campaign
+                    VoIP spend and timezone-aware financial reporting.
+                  </p>
+                  <a href="#work-qa">NEXT / BaliTech QA ↓</a>
+                </div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
+            <section
+              className="work-chapter work-chapter-dark"
+              id="work-qa"
+              aria-labelledby="work-title-qa"
+              style={
+                {
+                  "--chapter-bg": "#101219",
+                  "--chapter-order": 6,
+                } as React.CSSProperties
+              }
+            >
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top">
+                  <span>GO CONNECTIVO / LIVE PLATFORM</span>
+                  <span>07 — 08</span>
+                </div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">ENTERPRISE QA DESK</p>
+                    <h2 id="work-title-qa">BaliTech QA</h2>
+                    <p className="chapter-description">
+                      Centralized Quality Assurance Management System
+                      streamlining employee performance evaluations, structured
+                      scorecards, quality monitoring, evaluation history, and
+                      management analytics for operational efficiency.
+                    </p>
+                    <div className="chapter-tags">
+                      <span>Structured Scorecards</span>
+                      <span>Call Monitoring</span>
+                      <span>Performance Analytics</span>
+                    </div>
+                    <a className="chapter-case" href="/project-qa">
+                      EXPLORE THE CASE STUDY <span>↗</span>
+                    </a>
+                  </div>
+                  <div className="work-chapter-art">
+                    <div className="showcase" data-showcase="qadesk" />
+                  </div>
+                </div>
+                <div className="work-chapter-bottom">
+                  <p>
+                    Live Enterprise QA Desk capture displaying Manager Dashboard
+                    evaluations, transfer metrics, and dialer sales tracking.
+                  </p>
+                  <a href="#work-leadflow">NEXT / LeadFlow CRM ↓</a>
+                </div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
+            <section
+              className="work-chapter work-chapter-dark"
+              id="work-leadflow"
+              aria-labelledby="work-title-leadflow"
+              style={
+                {
+                  "--chapter-bg": "#11182c",
+                  "--chapter-order": 7,
+                } as React.CSSProperties
+              }
+            >
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top">
+                  <span>GO CONNECTIVO / LIVE PLATFORM</span>
+                  <span>08 — 08</span>
+                </div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">DIALER, SALES &amp; LEAD MANAGEMENT CRM</p>
+                    <h2 id="work-title-leadflow">LeadFlow CRM</h2>
+                    <p className="chapter-description">
+                      Enterprise LeadFlow CRM built for high-volume sales and
+                      dialer teams, centralizing campaign routing, lead
+                      assignments, real-time dialer sales tracking, and
+                      reCAPTCHA-protected agent access.
+                    </p>
+                    <div className="chapter-tags">
+                      <span>Lead Assignment</span>
+                      <span>Dialer &amp; Sales Tracking</span>
+                      <span>Role-Based CRM</span>
+                    </div>
+                    <a className="chapter-case" href="/project-leadflow">
+                      EXPLORE THE CASE STUDY <span>↗</span>
+                    </a>
+                  </div>
+                  <div className="work-chapter-art">
+                    <div className="showcase" data-showcase="leadflow" />
+                  </div>
+                </div>
+                <div className="work-chapter-bottom">
+                  <p>
+                    Live LeadFlow CRM capture across Manager Dashboard metrics,
+                    transfer call monitoring, and secure Balitech CRM sign-in.
                   </p>
                   <a href="/contact">YOUR PROJECT NEXT ↗</a>
                 </div>

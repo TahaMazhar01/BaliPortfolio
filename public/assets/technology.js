@@ -15,6 +15,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
   const clone = group.cloneNode(true);
   clone.setAttribute('aria-hidden', 'true');
   clone.inert = true;
+  clone.querySelectorAll('img').forEach(img => { img.loading = 'lazy'; img.decoding = 'async'; });
   track.append(group, clone);
   deck.append(track);
 
@@ -22,7 +23,7 @@ document.querySelectorAll('.technology-section').forEach(section => {
   const layer = section.closest('[data-stack-layer]');
   const surface = section.closest('[data-stack-surface]');
   let offset = 0, last = 0, visible = false, raf = 0, current = '', holdUntil = 0, animations = [];
-  let period = 0, cardCenters = [], deckCenterOffset = 0;
+  let period = 0, cardCenters = [], deckCenterOffset = 0, nameWidth = 0, nameHeight = 0;
 
   const quiet = () => reduced.matches || document.body.classList.contains('motion-paused');
   const covered = () => (layer && layer.dataset.stackCovered === 'true') || (surface && surface.inert);
@@ -31,6 +32,8 @@ document.querySelectorAll('.technology-section').forEach(section => {
     period = clone.offsetLeft - group.offsetLeft;
     deckCenterOffset = deck.clientWidth / 2;
     cardCenters = all.map(c => c.offsetLeft + c.offsetWidth / 2);
+    nameWidth = name.clientWidth;
+    nameHeight = name.clientHeight;
     if (period) offset %= period;
     fit();
   }
@@ -43,25 +46,24 @@ document.querySelectorAll('.technology-section').forEach(section => {
       c.classList.toggle('is-active', active);
       c.setAttribute('aria-pressed', String(active));
     });
-    if (text === current) return;
     current = text;
     animations.forEach(a => a.cancel());
-    name.replaceChildren(...[...text].map(c => {
-      const s = document.createElement('span');
-      s.textContent = c === ' ' ? '\u00a0' : c;
-      return s;
-    }));
+    animations = [];
+    name.textContent = text;
     fit();
-    if (!quiet()) {
-      animations = [...name.children].map((s, i) => s.animate([
-        { opacity: 0, transform: `translateY(${i % 2 ? 70 : -70}%)` },
+    if (!quiet() && visible && !covered()) {
+      const a = name.animate([
+        { opacity: 0.25, transform: 'translateY(14px)' },
         { opacity: 1, transform: 'none' }
-      ], { duration: 550, delay: i * 22, easing: 'cubic-bezier(.16,1,.3,1)' }));
+      ], { duration: 380, easing: 'cubic-bezier(.16,1,.3,1)' });
+      animations = [a];
+      a.onfinish = () => { animations = []; };
     }
   }
 
   function fit() {
-    name.style.fontSize = Math.min(240, name.clientHeight * .86, name.clientWidth / (Math.max(current.length, 4) * 0.62)) + 'px';
+    if (!nameHeight || !nameWidth) return;
+    name.style.fontSize = Math.min(240, nameHeight * .86, nameWidth / (Math.max(current.length, 4) * 0.62)) + 'px';
   }
 
   function tick(t) {

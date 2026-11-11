@@ -79,57 +79,121 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <section className="page-intro">
-            <p className="eyebrow">WORK / 03 / GO CONNECTIVO</p>
+            <p className="eyebrow">WORK / 04 / GO CONNECTIVO</p>
             <h1>BALITECH HRMS</h1>
             <p className="intro-copy">
-              An internal HR platform connecting the employee experience with
-              the day-to-day work of HR and management. Its scope spans
-              attendance, recruitment, payroll-related workflows and team
-              communication.
+              HRMS is a comprehensive workforce management platform that
+              centralizes recruitment, reception, interviews, training and
+              employee administration across multiple branches.
             </p>
           </section>
           <section className="case-body">
             <div className="case-meta">
-              <span>CUSTOM BUSINESS SOFTWARE</span>
-              <span>PHP / MariaDB / WebSocket services</span>
+              <span>WORKFORCE MANAGEMENT PLATFORM</span>
+              <span>Biometric &amp; Payroll / QA &amp; Dialer / Multi-Branch Suite</span>
             </div>
             <div className="case-art">
               <div className="showcase" data-showcase="hrms" />
             </div>
             <p className="case-disclosure">
-              This is an illustrative dashboard using fictional sample content.
-              The internal application and its records are not exposed here.
+              These views feature live captures from our HRMS platform across the
+              Executive Command Center and Employee Self-Service portal.
             </p>
+            <div className="petty-case-screens">
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/hrms-command.jpg"
+                    alt="HRMS Executive Command Center showing 1,482 total users, 12 active portals, 578 today attendance, 99.9% system health, user growth trend, and department distribution"
+                    width={1024}
+                    height={571}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">01 / EXECUTIVE SUITE · COMMAND CENTER</span>
+                  <h3>Multi-Branch Finance, Payroll &amp; Portal Control</h3>
+                  <p>
+                    Integrated biometric and remote attendance, leave management,
+                    payroll administration, employee advances, payslips,
+                    bank-file exports and petty cash connect workforce and
+                    financial operations.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/hrms-dashboard.jpg"
+                    alt="HRMS Employee Self-Service dashboard displaying biometric shift timer, Launch Dialer button, reporting hierarchy, activities calendar, leave approvals, and built-in chat"
+                    width={1024}
+                    height={571}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">02 / WORKSPACE · EMPLOYEE SELF-SERVICE</span>
+                  <h3>Biometric Shifts, Dialer, QA &amp; Hierarchies</h3>
+                  <p>
+                    Employee self-service portals, reporting hierarchies, daily
+                    reports, timesheets, productivity dashboards, QA and dialer
+                    reporting provide managers with structured visibility into
+                    team activity and performance.
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
             <div className="case-story">
               <div>
-                <p className="eyebrow">01 / THE SCOPE</p>
+                <p className="eyebrow">01 / PLATFORM CAPABILITIES</p>
                 <h2>
                   WHAT WE
                   <br />
                   CONNECTED.
                 </h2>
                 <ul>
-                  <li>Employee and management portals</li>
-                  <li>Attendance, leave and recruitment</li>
-                  <li>Payroll workflows and internal chat</li>
+                  <li>
+                    Recruitment, reception, interviews, training and
+                    multi-branch employee administration
+                  </li>
+                  <li>
+                    Biometric and remote attendance, leave management, payroll
+                    administration, employee advances, payslips and bank-file
+                    exports
+                  </li>
+                  <li>
+                    Integrated petty cash linking workforce and financial
+                    operations
+                  </li>
+                  <li>
+                    Self-service portals, reporting hierarchies, daily reports,
+                    timesheets, productivity dashboards, QA and dialer reporting
+                  </li>
                 </ul>
               </div>
               <div>
-                <p className="eyebrow">02 / THE APPROACH</p>
+                <p className="eyebrow">02 / CONNECTED OPERATIONS</p>
                 <h2>
                   BUILT WITH
                   <br />
                   INTENT.
                 </h2>
                 <p>
-                  Shape the software around real operational needs, with focused
-                  roles and connected workflows instead of fragmented tools.
+                  Built-in chat, internal mail, calling, departmental service
+                  requests, policy access and system integrations help
+                  organizations simplify administration, strengthen coordination
+                  and make informed operational decisions.
                 </p>
+                <a className="cut-button" href="/contact">
+                  Build an enterprise platform ↗
+                </a>
               </div>
             </div>
-            <a className="next-project" href="/project-frontier">
+            <a className="next-project" href="/project-blachecker">
               <small>NEXT PROJECT</small>
-              <span>Frontier Bot ↗</span>
+              <span>BLA Checker ↗</span>
             </a>
           </section>
           <SiteFooter />

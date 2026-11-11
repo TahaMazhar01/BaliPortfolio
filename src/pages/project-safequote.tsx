@@ -82,25 +82,91 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <section className="page-intro">
-            <p className="eyebrow">WORK / 02 / GO CONNECTIVO</p>
+            <p className="eyebrow">WORK / 03 / GO CONNECTIVO</p>
             <h1>THE SAFE QUOTE</h1>
             <p className="intro-copy">
-              A clean insurance website with a calm visual language, clear
-              coverage information and approachable paths to a quote or
-              conversation.
+              A warm, family-focused final expense insurance website paired with
+              a custom Form Builder and lead management workspace built to turn
+              delicate conversations into clear, approachable next steps.
             </p>
           </section>
           <section className="case-body">
             <div className="case-meta">
-              <span>WEBSITE DESIGN &amp; DEVELOPMENT</span>
-              <span>Website / Responsive UI / UX design</span>
+              <span>WEBSITE &amp; LEAD WORKSPACE</span>
+              <span>Final Expense Web / Form Builder CMS / Leads &amp; Blog Admin</span>
             </div>
             <div className="case-art">
               <div className="showcase" data-showcase="safequote" />
             </div>
             <p className="case-disclosure">
-              This preview is a capture of the live public website.
+              These views feature live captures from the public The Safe Quote
+              website and internal Form Builder workspace.
             </p>
+            <div className="petty-case-screens safe-case-screens">
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/safequote-site.jpg"
+                    alt="The Safe Quote editorial hero homepage with family photography and clear quote calls to action"
+                    width={1024}
+                    height={550}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">01 / PUBLIC HOMEPAGE · HERO</span>
+                  <h3>Approachable Family-First Positioning</h3>
+                  <p>
+                    Bold editorial typography, high-trust family photography,
+                    and clear paths into plans, Why Choose Us, FAQs, and instant
+                    quote requests.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/safequote-why.jpg"
+                    alt="The Safe Quote Why Choose Us brand section presenting Our Vision, Our Mission, and Our Promise"
+                    width={1024}
+                    height={526}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">02 / BRAND STORY · WHY CHOOSE US</span>
+                  <h3>Vision, Mission &amp; No-Pressure Guidance</h3>
+                  <p>
+                    Human storytelling that communicates care across
+                    generations with transparent explanations and zero pressure
+                    to enroll.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/safequote-admin.jpg"
+                    alt="The Safe Quote workspace Form Builder admin view with live preview, versioning, leads, and blog articles"
+                    width={1024}
+                    height={489}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">03 / ADMIN PORTAL · FORM BUILDER</span>
+                  <h3>Versioned Quote Forms &amp; Leads Workspace</h3>
+                  <p>
+                    Dedicated workspace uniting incoming Leads, a versioned Form
+                    Builder (up to 30 fields with live preview), and Blog
+                    Articles management.
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
             <div className="case-story">
               <div>
                 <p className="eyebrow">01 / THE SCOPE</p>
@@ -110,9 +176,10 @@ export default function Page() {
                   CONNECTED.
                 </h2>
                 <ul>
-                  <li>Brand-led homepage experience</li>
-                  <li>Coverage and information pages</li>
-                  <li>Contact and quote journeys</li>
+                  <li>Brand-led editorial homepage and coverage pages</li>
+                  <li>Values-driven Why Choose Us, FAQs, and Blog experience</li>
+                  <li>Versioned Form Builder admin with live preview</li>
+                  <li>Centralized Leads capture and consent tracking</li>
                 </ul>
               </div>
               <div>
@@ -123,9 +190,11 @@ export default function Page() {
                   INTENT.
                 </h2>
                 <p>
-                  Give important information space to breathe. Use warm imagery,
-                  a restrained palette and clear navigation to make the next
-                  step easy to understand.
+                  Give important family coverage decisions space to breathe
+                  through warm imagery and calm typography, while equipping the
+                  internal team with a custom workspace to publish form updates,
+                  preserve historical lead schemas, and manage articles from one
+                  place.
                 </p>
                 <a
                   className="cut-button"

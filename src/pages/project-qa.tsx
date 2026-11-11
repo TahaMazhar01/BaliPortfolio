@@ -6,12 +6,13 @@ import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
 import WorkflowDialog from "@/components/WorkflowDialog";
 import SiteHeader from "@/components/SiteHeader";
+
 export default function Page() {
   return (
     <>
       <Head>
-        <title>{data["project-school"].title}</title>
-        <meta name="description" content={data["project-school"].description} />
+        <title>{data["project-qa"].title}</title>
+        <meta name="description" content={data["project-qa"].description} />
       </Head>
       <div style={{ display: "contents" } as React.CSSProperties}>
         <a className="skip-link" href="#main">
@@ -79,58 +80,121 @@ export default function Page() {
         <SiteHeader />
         <main id="main">
           <section className="page-intro">
-            <p className="eyebrow">WORK / 05 / GO CONNECTIVO</p>
-            <h1>SCHOOL CRM</h1>
+            <p className="eyebrow">WORK / 07 / GO CONNECTIVO</p>
+            <h1>BALITECH QA</h1>
             <p className="intro-copy">
-              A school CRM designed around distinct logins and dashboards for
-              the people who use it, including super admins, administrators,
-              teachers, accounts teams, parents and students.
+              BaliTech QA Management System — a centralized Quality Assurance
+              Management System developed to streamline employee performance
+              evaluations, quality monitoring, and operational workflows.
             </p>
           </section>
           <section className="case-body">
             <div className="case-meta">
-              <span>MULTI-ROLE SOFTWARE PLATFORM</span>
-              <span>Role-based dashboards / Custom software / UI / UX</span>
+              <span>ENTERPRISE QA DESK</span>
+              <span>Structured Scorecards / Call Monitoring / Performance Analytics</span>
             </div>
             <div className="case-art">
-              <div className="showcase" data-showcase="school" />
+              <div className="showcase" data-showcase="qadesk" />
             </div>
             <p className="case-disclosure">
-              The displayed timetable and class content are illustrative design
-              samples, not verified product records or a demonstration of live
-              functionality.
+              These views feature live captures from Enterprise QA Desk across
+              the Manager Dashboard and BPO QA Staff Login portal.
             </p>
+            <div className="petty-case-screens">
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/qa-dashboard.jpg"
+                    alt="Enterprise QA Desk Manager Dashboard showing LA transfer call counts, 289 total evaluations, 215 passed calls, 65 failed, 9 flagged, and today dialer sales metrics"
+                    width={1024}
+                    height={479}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">
+                    01 / MANAGER DASHBOARD · EVALUATIONS &amp; ANALYTICS
+                  </span>
+                  <h3>Quality Monitoring, Dialer Sales &amp; History</h3>
+                  <p>
+                    Features include centralized reporting, performance
+                    analytics, evaluation history, and streamlined coordination
+                    between QA teams and management.
+                  </p>
+                </figcaption>
+              </figure>
+              <figure className="petty-case-screen">
+                <div className="petty-case-img-wrap is-landscape">
+                  <img
+                    src="/assets/qa-login.jpg"
+                    alt="Enterprise QA Desk dark login portal highlighting Call Monitoring, Agent Scorecards, and Real-Time Reports for BPO teams"
+                    width={1024}
+                    height={480}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>
+                  <span className="petty-cap-tag">
+                    02 / BPO QA WORKSPACE · ROLE-GATED ACCESS
+                  </span>
+                  <h3>Scorecards, Feedback &amp; Call Monitoring</h3>
+                  <p>
+                    Designed to support structured QA assessments,
+                    scorecard-based evaluations, feedback management, and
+                    performance tracking inside one secure workspace.
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
             <div className="case-story">
               <div>
-                <p className="eyebrow">01 / THE SCOPE</p>
+                <p className="eyebrow">01 / PLATFORM CAPABILITIES</p>
                 <h2>
                   WHAT WE
                   <br />
                   CONNECTED.
                 </h2>
                 <ul>
-                  <li>Super admin and administrator access</li>
-                  <li>Teacher and accounts dashboards</li>
-                  <li>Parent and student experiences</li>
+                  <li>
+                    Structured QA assessments and scorecard-based evaluations
+                  </li>
+                  <li>
+                    Call monitoring, flagged review queues, and feedback
+                    management
+                  </li>
+                  <li>
+                    Centralized reporting, performance analytics, and evaluation
+                    history tracking
+                  </li>
+                  <li>
+                    Dialer sales tracking, campaign assignment, and team
+                    leaderboards
+                  </li>
                 </ul>
               </div>
               <div>
-                <p className="eyebrow">02 / THE APPROACH</p>
+                <p className="eyebrow">02 / ACCOUNTABILITY &amp; EFFICIENCY</p>
                 <h2>
                   BUILT WITH
                   <br />
                   INTENT.
                 </h2>
                 <p>
-                  Give every role a clear starting point while keeping the wider
-                  school experience connected. The portfolio study shows how a
-                  calm visual system can work across those views.
+                  Built to improve evaluation consistency, accountability, and
+                  overall operational efficiency—providing streamlined
+                  coordination between QA analysts, floor supervisors, and
+                  management.
                 </p>
+                <a className="cut-button" href="/contact">
+                  Build a QA platform ↗
+                </a>
               </div>
             </div>
-            <a className="next-project" href="/project-schedio">
+            <a className="next-project" href="/project-leadflow">
               <small>NEXT PROJECT</small>
-              <span>Schedio ↗</span>
+              <span>LeadFlow CRM ↗</span>
             </a>
           </section>
           <SiteFooter />
@@ -148,3 +212,4 @@ export default function Page() {
     </>
   );
 }
+

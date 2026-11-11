@@ -125,47 +125,71 @@
   }));
 
   const projects = {
+    pettycash: {
+      title: 'Petty Cash', label: 'CENTRALIZED EXPENSE MANAGEMENT', preview: 'pettycash', color: '#6d28d9',
+      description: 'Petty Cash is a centralized expense management solution that gives businesses greater control over daily spending, staff advances, and reimbursements across multiple offices.',
+      tags: ['Web, Mobile & Desktop', 'Role-based Access', 'Multi-Office Finance'],
+      scope: ['Digital receipt uploads & cash/card payment records', 'Automatic tracking of allocated funds, expenditure & balances', 'Role-based dashboards, transaction histories, alerts & reports'],
+      approach: 'Streamline expense submissions, approvals, and multi-office financial oversight across web, mobile, and desktop so finance teams reduce administrative effort and maintain consistent control over operational spending.',
+      disclosure: 'These views feature captures of our live Petty Cash product across dark financial overview and light multi-office user management modes.'
+    },
     schedio: {
-      title: 'Schedio', label: 'WEB + MOBILE APPLICATION', preview: 'schedio', color: '#ff7900',
-      description: 'A scheduling and productivity platform that brings meetings, tasks, notes and availability into a connected workspace, with a Flutter mobile application alongside the web experience.',
-      tags: ['Laravel', 'Flutter', 'API integration'],
-      scope: ['Meetings and booking flows', 'Tasks, notes and availability', 'Workspace and mobile experiences'],
-      approach: 'Bring the everyday tools of a working day into a clear, connected product. Make the journeys between web and mobile feel considered and consistent.',
+      title: 'Schedio', label: 'INTELLIGENT SCHEDULING & CRM', preview: 'schedio', color: '#ff7900',
+      description: 'Schedio is an intelligent scheduling and business management platform that brings meetings, appointments, client pipelines, and team collaboration into one seamless workspace.',
+      tags: ['Smart Scheduling', 'Client Pipelines', 'Web & Mobile Sync'],
+      scope: ['Business Development Pipeline with Kanban and Spreadsheet views', 'Executive Calendar Workspace, automated reminders & public booking links', 'Real-time Web and Mobile synchronization across deal stages & meetings'],
+      approach: 'With smart scheduling, automated reminders, and real time synchronization across web and mobile, Schedio simplifies daily operations, enhances productivity, and strengthens client relationships.',
       url: 'https://schedio.live', urlLabel: 'Visit Schedio',
-      disclosure: 'The visuals on this page are redesigned interface studies with sample content. Visit the live product to see its current interface.'
+      disclosure: 'These views feature live captures from the Schedio Web CRM pipeline, calendar workspace, and mobile companion app.'
     },
     safequote: {
-      title: 'The Safe Quote', label: 'WEBSITE DESIGN & DEVELOPMENT', image: 'assets/safequote-site.jpg', color: '#3160e5',
-      description: 'A clean insurance website with a calm visual language, clear coverage information and approachable paths to a quote or conversation.',
-      tags: ['Website', 'Responsive UI', 'UX design'],
-      scope: ['Brand-led homepage experience', 'Coverage and information pages', 'Contact and quote journeys'],
-      approach: 'Give important information space to breathe. Use warm imagery, a restrained palette and clear navigation to make the next step easy to understand.',
+      title: 'The Safe Quote', label: 'WEBSITE & LEAD WORKSPACE', image: 'assets/safequote-site.jpg', color: '#3160e5',
+      description: 'A warm, conversion-focused final expense insurance website paired with a custom Form Builder and lead management workspace.',
+      tags: ['Website', 'Form Builder CMS', 'Leads & Blog Admin'],
+      scope: ['Brand-led editorial homepage & quote paths', 'Values-driven Why Choose Us & coverage pages', 'Versioned Form Builder (8/30 fields), live preview & lead/blog workspace'],
+      approach: 'Give important family coverage decisions space to breathe through calm imagery and clear hierarchy, while empowering internal teams with a published versioned form builder and real-time lead workspace.',
       url: 'https://thesafequote.com/', urlLabel: 'Visit the website',
-      disclosure: 'This preview is a capture of the live public website.'
+      disclosure: 'These previews show captures from the live public website and custom admin workspace.'
     },
     hrms: {
-      title: 'BaliTech HRMS', label: 'CUSTOM BUSINESS SOFTWARE', preview: 'hrms', color: '#dfe1e6',
-      description: 'An internal HR platform connecting the employee experience with the day-to-day work of HR and management. Its scope spans attendance, recruitment, payroll-related workflows and team communication.',
-      tags: ['PHP', 'MariaDB', 'WebSocket services'],
-      scope: ['Employee and management portals', 'Attendance, leave and recruitment', 'Payroll workflows and internal chat'],
-      approach: 'Shape the software around real operational needs, with focused roles and connected workflows instead of fragmented tools.',
-      disclosure: 'This is an illustrative dashboard using fictional sample content. The internal application and its records are not exposed here.'
+      title: 'BaliTech HRMS', label: 'WORKFORCE MANAGEMENT PLATFORM', preview: 'hrms', color: '#0b0f18',
+      description: 'HRMS is a comprehensive workforce management platform that centralizes recruitment, reception, interviews, training and employee administration across multiple branches.',
+      tags: ['Multi-Branch Suite', 'Biometric & Payroll', 'QA, Dialer & Chat'],
+      scope: ['Recruitment, reception, interviews, training & employee administration', 'Biometric/remote attendance, leave, payroll, advances, payslips, bank exports & petty cash', 'Self-service portals, reporting hierarchies, daily reports, timesheets, QA & dialer reporting', 'Built-in chat, internal mail, calling, departmental service requests, policy access & integrations'],
+      approach: 'Connect workforce and financial operations inside one cohesive enterprise portal suite — pairing a dark Command Center across 12 portals with a daily Employee Self-Service hub for biometric shifts, dialer launches, and team approvals.',
+      disclosure: 'These views feature captures of the live HRMS application across the Executive Command Center and Employee Self-Service portal.'
     },
-    frontier: {
-      title: 'Frontier Bot', label: 'AI CALLING & VOICE INTEGRATION', preview: 'voice', color: '#111216',
-      description: 'An AI calling integration that supports conversations, qualification questions and transfers to a human closer group within a connected dialer workflow.',
-      tags: ['AI integration', 'Voice workflows', 'Dialer integration'],
-      scope: ['Conversational call handling', 'Qualification workflow', 'Transfer to a human team'],
-      approach: 'Connect the automated part of a conversation to a useful next step. Keep the human handoff visible within the wider voice workflow.',
-      disclosure: 'The conversation and waveform shown here are a visual simulation. This portfolio does not place calls or connect to a live AI service.'
+    blachecker: {
+      title: 'BLA Checker', label: 'ENTERPRISE DNC COMPLIANCE & LEAD VERIFICATION', preview: 'blachecker', color: '#070d0a',
+      description: 'Enterprise-grade platform featuring automated bulk lead verification, high-speed DNC database matching, duplicate detection, and BLA API integration.',
+      tags: ['BLA API Integration', 'DNC Scrubbing Engine', 'Bulk CSV/Excel Exports'],
+      scope: ['Multi-stage scrubbing engine with automatic DNC synchronization', 'Real-time processing insights across 14M+ leads & 10M+ DNC records', 'Role-based access control, centralized DNC management, audit logs & configurable API processing'],
+      approach: 'Engineered to process high-volume lead datasets with deterministic deduplication and automated DNC compliance checks, lowering external API verification costs while improving data accuracy.',
+      disclosure: 'This view features the live BLA Checker Compliance Dashboard displaying active verification volume and suppression breakdown.'
     },
-    school: {
-      title: 'School CRM', label: 'MULTI-ROLE SOFTWARE PLATFORM', preview: 'school', color: '#e6eaf3',
-      description: 'A school CRM designed around distinct logins and dashboards for the people who use it, including super admins, administrators, teachers, accounts teams, parents and students.',
-      tags: ['Role-based dashboards', 'Custom software', 'UI / UX'],
-      scope: ['Super admin and administrator access', 'Teacher and accounts dashboards', 'Parent and student experiences'],
-      approach: 'Give every role a clear starting point while keeping the wider school experience connected. The portfolio study shows how a calm visual system can work across those views.',
-      disclosure: 'The displayed timetable and class content are illustrative design samples, not verified product records or a demonstration of live functionality.'
+    voip: {
+      title: 'VoIP Portal', label: 'TELECOM EXPENSE & REPORTING MANAGEMENT', preview: 'voip', color: '#161326',
+      description: 'Developed a comprehensive VoIP Expense Management Platform featuring shift-based dialer and vendor spend tracking with half-hourly and hourly reporting intervals.',
+      tags: ['PostgreSQL', 'Half-Hourly Reporting', 'RBAC & Audit Trails'],
+      scope: ['Real-time cost calculations, campaign-wise analytics & cumulative spend monitoring', 'Interactive financial dashboards with advanced date-range filtering & CSV exports', 'Role-based access control, detailed audit trails, historical data management & report restoration'],
+      approach: 'Designed with timezone-aware reporting, transactional data handling, and secure PostgreSQL storage to ensure accurate financial tracking and operational transparency.',
+      disclosure: 'These views feature live captures of the VoIP Portal Operations Overview dashboard and connected operations workspace gateway.'
+    },
+    qadesk: {
+      title: 'BaliTech QA', label: 'ENTERPRISE QA MANAGEMENT SYSTEM', preview: 'qadesk', color: '#0b0f17',
+      description: 'Developed a centralized Quality Assurance Management System to streamline employee performance evaluations, quality monitoring, and operational workflows.',
+      tags: ['Structured Scorecards', 'Call Monitoring', 'Performance Analytics'],
+      scope: ['Structured QA assessments, scorecard-based evaluations & feedback management', 'Centralized reporting, performance analytics & full evaluation history', 'Dialer transfer metrics, flagged call review & QA-to-management coordination'],
+      approach: 'Built to improve evaluation consistency, accountability, and overall operational efficiency across BPO quality teams and leadership.',
+      disclosure: 'These views feature live captures from Enterprise QA Desk across the Manager Dashboard and QA login portal.'
+    },
+    leadflow: {
+      title: 'LeadFlow CRM', label: 'DIALER, SALES & LEAD MANAGEMENT CRM', preview: 'leadflow', color: '#11182c',
+      description: 'Enterprise LeadFlow CRM built for high-volume sales and dialer teams, centralizing campaign routing, lead assignments, real-time dialer sales tracking, and reCAPTCHA-protected agent access.',
+      tags: ['Lead Assignment', 'Dialer & Sales Tracking', 'Role-Based CRM'],
+      scope: ['Secure CRM gateway with username authentication & reCAPTCHA protection', 'Manager Dashboard tracking dialer searches, transfer calls & daily sales pipeline', 'Agent-wise sales comparisons, campaign allocation & assigned call workflows'],
+      approach: 'Give supervisors and sales teams one unified CRM workspace to assign leads, monitor transfer calls across Medicare campaigns, and track accepted, flagged, or pending sales in real time.',
+      disclosure: 'These views feature live captures from LeadFlow CRM across the Manager Dashboard and secure Balitech CRM sign-in gateway.'
     }
   };
   const projectDialog = $('#project-dialog');
@@ -202,7 +226,7 @@
     openDialog(projectDialog);
     $('[data-build-similar]', projectDialog).addEventListener('click', () => {
       projectDialog.close();
-      const service = id === 'safequote' ? 'Website' : id === 'frontier' ? 'AI & automation' : 'Custom software';
+      const service = id === 'safequote' ? 'Website' : 'Custom software';
       openContact(service);
       $('#project-brief textarea').value = `I'm interested in a project similar to ${p.title}.\n\nHere's what I have in mind: `;
     });

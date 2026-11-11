@@ -1,5 +1,117 @@
 [
   {
+    "name": "The Safe Quote — Hero",
+    "image": "assets/web-gallery/user-safequote-hero.jpg",
+    "width": 1024,
+    "height": 550,
+    "providedBy": "User",
+    "sha256": "578cdd73140cd93cb1d7ac1e78c29e1182454abcb3187e33f9022f17bd4e1af0"
+  },
+  {
+    "name": "The Safe Quote — Why Choose Us",
+    "image": "assets/web-gallery/user-safequote-why.jpg",
+    "width": 1024,
+    "height": 526,
+    "providedBy": "User",
+    "sha256": "2e6fa2b2ddb9509a4128a7d5c1df5423d151e1406669e3a2b9a5caefe8fbdcc3"
+  },
+  {
+    "name": "The Safe Quote — Form Builder Admin",
+    "image": "assets/web-gallery/user-safequote-admin.jpg",
+    "width": 1024,
+    "height": 489,
+    "providedBy": "User",
+    "sha256": "4c6511609256ac2c3a878f36b83bbde1aea3ac1f6bd67e23711cbd6fd7f89419"
+  },
+  {
+    "name": "BaliTech HRMS — Employee Self-Service",
+    "image": "assets/hrms-dashboard.jpg",
+    "width": 1024,
+    "height": 571,
+    "providedBy": "User",
+    "sha256": "388408968d3a9f82342c50333ebeb9d7638b61e414b2ace9d83636eef64f260f"
+  },
+  {
+    "name": "BaliTech HRMS — Command Center",
+    "image": "assets/hrms-command.jpg",
+    "width": 1024,
+    "height": 571,
+    "providedBy": "User",
+    "sha256": "8ddc65ac845979fe08001747829bc42f6e931daf65bb68ce9afd10a30b040b0c"
+  },
+  {
+    "name": "Schedio — Business Development Pipeline",
+    "image": "assets/web-gallery/user-schedio-pipeline.jpg",
+    "width": 1024,
+    "height": 485,
+    "providedBy": "User",
+    "sha256": "174896c9c9a3eeb0034df96a9d31e00ba8b798aa29bc10b969a72207e3c440c1"
+  },
+  {
+    "name": "Schedio — Executive Calendar Workspace",
+    "image": "assets/web-gallery/user-schedio-overview.jpg",
+    "width": 1024,
+    "height": 489,
+    "providedBy": "User",
+    "sha256": "b10f6b88984fee760fc8128a070aa97fabfd0f240d4ca0eead766671cba3683d"
+  },
+  {
+    "name": "BLA Checker — Enterprise DNC Compliance",
+    "image": "assets/web-gallery/user-bla-checker.jpg",
+    "width": 1024,
+    "height": 476,
+    "providedBy": "User",
+    "sha256": "2fa814cd9eef0425e845195838bdd2f8ad13d920b807c4893b4f1d3c91f63c9e"
+  },
+  {
+    "name": "VoIP Portal — Operations Overview",
+    "image": "assets/web-gallery/user-voip-dashboard.jpg",
+    "width": 1024,
+    "height": 485,
+    "providedBy": "User",
+    "sha256": "c602f23cb6a4dc9330cd3a0efad555fdfe0a507af46a02a85bcac4d6b03da128"
+  },
+  {
+    "name": "VoIP Portal — Workspace Sign-In",
+    "image": "assets/web-gallery/user-voip-login.jpg",
+    "width": 1024,
+    "height": 480,
+    "providedBy": "User",
+    "sha256": "981ff98b391ba1e1893a2a7eec7aae0efedfc36933b4da41c7a1aa1b297a2cce"
+  },
+  {
+    "name": "BaliTech QA — Manager Dashboard",
+    "image": "assets/web-gallery/user-qa-dashboard.jpg",
+    "width": 1024,
+    "height": 479,
+    "providedBy": "User",
+    "sha256": "e0620d0161e74ce5e58141b4befa8fef05ffe78f5ec728897823a1ec45b36131"
+  },
+  {
+    "name": "BaliTech QA — Enterprise QA Desk Portal",
+    "image": "assets/web-gallery/user-qa-login.jpg",
+    "width": 1024,
+    "height": 480,
+    "providedBy": "User",
+    "sha256": "a9459a2a5fe9a157e94b6c099d7691910f8796a9392fe64f05819e070e351e65"
+  },
+  {
+    "name": "LeadFlow CRM — Manager Dashboard",
+    "image": "assets/web-gallery/user-leadflow-dashboard.jpg",
+    "width": 1024,
+    "height": 479,
+    "providedBy": "User",
+    "sha256": "e0620d0161e74ce5e58141b4befa8fef05ffe78f5ec728897823a1ec45b36131"
+  },
+  {
+    "name": "LeadFlow CRM — Balitech CRM Sign-In",
+    "image": "assets/web-gallery/user-leadflow-login.jpg",
+    "width": 1024,
+    "height": 491,
+    "providedBy": "User",
+    "sha256": "eed892a13f246e9d67320cebf4197938b9a41a9f0a9202b724dfb745bc0bccac"
+  },
+  {
     "name": "Haven",
     "image": "assets/web-gallery/user-haven.jpg",
     "width": 735,
