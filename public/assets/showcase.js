@@ -17,7 +17,7 @@
   const pettyUsersImage = new URL('petty-cash-users.jpg', assetURL).href;
   const voipDashboardImage = new URL('voip-dashboard.jpg', assetURL).href;
   const qaDashboardImage = new URL('qa-dashboard.jpg', assetURL).href;
-  const leadflowDashboardImage = new URL('leadflow-dashboard.jpg', assetURL).href;
+  const leadflowDashboardImage = new URL('crm/dashboard.webp', assetURL).href;
   const glyphs = {
     grid: '<rect x="3" y="3" width="6" height="6" rx="1.4"/><rect x="13" y="3" width="6" height="6" rx="1.4"/><rect x="3" y="13" width="6" height="6" rx="1.4"/><rect x="13" y="13" width="6" height="6" rx="1.4"/>',
     calendar: '<rect x="3" y="5" width="16" height="15" rx="3"/><path d="M7 2v6m8-6v6M3 11h16m-11 4h2m3 0h2"/>',
@@ -80,7 +80,7 @@
   }
 
   function hrms() {
-    return '<div class="sc-art sc-hrms" role="img" aria-label="BaliTech HRMS Executive Command Center dashboard">' + topLine('BaliTech <span>HRMS</span>', 'WORKFORCE &amp; OPERATIONS SUITE', 'people') +
+    return '<div class="sc-art sc-hrms" role="img" aria-label="People Operations HRMS Executive Command Center dashboard">' + topLine('People Operations <span>HRMS</span>', 'WORKFORCE &amp; OPERATIONS SUITE', 'people') +
       '<div class="sc-hr-stage">' +
         '<div class="sc-hr-frame"><img src="' + hrmsCommandImage + '" alt="HRMS Command Center dashboard showing 1,482 users, 12 active portals, attendance metrics, and system health" width="1024" height="571" loading="eager" decoding="async"></div>' +
       '</div>' +
@@ -88,7 +88,7 @@
   }
 
   function leadflow() {
-    return '<div class="sc-art sc-leadflow" role="img" aria-label="LeadFlow CRM Manager Dashboard and Balitech CRM platform">' +
+    return '<div class="sc-art sc-leadflow" role="img" aria-label="LeadFlow CRM Manager Dashboard and Go Connectivo CRM platform">' +
       topLine('LEADFLOW <span>CRM</span>', 'DIALER &amp; LEAD WORKSPACE', 'people') +
       '<div class="sc-leadflow-stage">' +
         '<div class="sc-leadflow-frame"><img src="' + leadflowDashboardImage + '" alt="LeadFlow CRM Manager Dashboard showing dialer search, dialer sales, campaign assignment, transfer call metrics, and lead pipeline status" width="1024" height="479" loading="eager" decoding="async"></div>' +
@@ -138,8 +138,8 @@
   }
 
   function qadesk() {
-    return '<div class="sc-art sc-qadesk" role="img" aria-label="BaliTech QA Management System Enterprise QA Desk Manager Dashboard">' +
-      topLine('BaliTech <span>QA</span>', 'ENTERPRISE QA DESK', 'check') +
+    return '<div class="sc-art sc-qadesk" role="img" aria-label="Quality Assurance Management System Enterprise QA Desk Manager Dashboard">' +
+      topLine('Go Connectivo <span>QA</span>', 'ENTERPRISE QA DESK', 'check') +
       '<div class="sc-qa-stage">' +
         '<div class="sc-qa-frame"><img src="' + qaDashboardImage + '" alt="Enterprise QA Desk Manager Dashboard showing LA transfer call metrics, 289 total evaluations, 215 passed calls, and today dialer sales" width="1024" height="479" loading="eager" decoding="async"></div>' +
       '</div>' +

@@ -1,6 +1,6 @@
 .page-stack{position:relative;isolation:isolate;background:#101114;overflow:visible}
 .page-stack-layer{position:sticky;top:var(--pin-top,0px)}
-.page-stack-layer:last-child{position:relative;top:auto}
+.page-stack-layer:last-child,.page-stack-layer.stack-flow{position:relative;top:auto}
 .page-stack-surface{position:relative;transform-origin:center center}
 .page-stack-shade{position:absolute;inset:0;opacity:0;background:#08090b;pointer-events:none}
 .has-page-stack .page-stack-content{position:relative!important;top:auto!important;z-index:auto!important;margin-top:0;margin-bottom:0}

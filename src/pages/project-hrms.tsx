@@ -80,7 +80,7 @@ export default function Page() {
         <main id="main">
           <section className="page-intro">
             <p className="eyebrow">WORK / 04 / GO CONNECTIVO</p>
-            <h1>BALITECH HRMS</h1>
+            <h1>PEOPLE OPERATIONS HRMS</h1>
             <p className="intro-copy">
               HRMS is a comprehensive workforce management platform that
               centralizes recruitment, reception, interviews, training and

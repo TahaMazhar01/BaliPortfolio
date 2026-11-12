@@ -112,7 +112,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <span>01 — 08</span>
+                  <span>01 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -162,7 +162,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <span>02 — 08</span>
+                  <span>02 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -212,7 +212,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>03 — 08</span>
+                  <span>03 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -241,7 +241,7 @@ export default function Page() {
                     These previews feature captures from the live public
                     website and internal Form Builder workspace.
                   </p>
-                  <a href="#work-hrms">NEXT / BaliTech HRMS ↓</a>
+                  <a href="#work-hrms">NEXT / People Operations HRMS ↓</a>
                 </div>
               </div>
               <div className="chapter-cover" aria-hidden="true" />
@@ -260,12 +260,12 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>04 — 08</span>
+                  <span>04 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">WORKFORCE MANAGEMENT PLATFORM</p>
-                    <h2 id="work-title-hrms">BaliTech HRMS</h2>
+                    <h2 id="work-title-hrms">People Operations HRMS</h2>
                     <p className="chapter-description">
                       HRMS is a comprehensive workforce management platform that
                       centralizes recruitment, reception, interviews, training
@@ -310,7 +310,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>05 — 08</span>
+                  <span>05 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -360,7 +360,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>06 — 08</span>
+                  <span>06 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -390,7 +390,7 @@ export default function Page() {
                     Live Operations Overview capture showcasing multi-campaign
                     VoIP spend and timezone-aware financial reporting.
                   </p>
-                  <a href="#work-qa">NEXT / BaliTech QA ↓</a>
+                  <a href="#work-qa">NEXT / Quality Assurance ↓</a>
                 </div>
               </div>
               <div className="chapter-cover" aria-hidden="true" />
@@ -409,12 +409,12 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>07 — 08</span>
+                  <span>07 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">ENTERPRISE QA DESK</p>
-                    <h2 id="work-title-qa">BaliTech QA</h2>
+                    <h2 id="work-title-qa">Quality Assurance</h2>
                     <p className="chapter-description">
                       Centralized Quality Assurance Management System
                       streamlining employee performance evaluations, structured
@@ -458,7 +458,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>08 — 08</span>
+                  <span>08 — 09</span>
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -486,8 +486,42 @@ export default function Page() {
                 <div className="work-chapter-bottom">
                   <p>
                     Live LeadFlow CRM capture across Manager Dashboard metrics,
-                    transfer call monitoring, and secure Balitech CRM sign-in.
+                    transfer call monitoring, and secure Go Connectivo CRM sign-in.
                   </p>
+                  <a href="#work-crm">NEXT / Business CRM ↓</a>
+                </div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
+            <section
+              className="work-chapter work-chapter-dark"
+              id="work-crm"
+              aria-labelledby="work-title-crm"
+              style={{ "--chapter-bg": "#16181d", "--chapter-order": 8 } as React.CSSProperties}
+            >
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top">
+                  <span>GO CONNECTIVO / SELECTED WORK</span>
+                  <span>09 — 09</span>
+                </div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">CUSTOM BUSINESS SOFTWARE</p>
+                    <h2 id="work-title-crm">Business CRM</h2>
+                    <p className="chapter-description">
+                      Track lead operations, monitor campaigns, and configure filtered data exports.
+                    </p>
+                    <a className="chapter-case" href="/project-crm">
+                      EXPLORE THE CASE STUDY <span>↗</span>
+                    </a>
+                  </div>
+                  <div className="work-chapter-art">
+                    <figure className="crm-screen">
+                      <img src="/assets/crm/dashboard.webp" alt="Business CRM command center" width={1294} height={674} loading="lazy" decoding="async" />
+                    </figure>
+                  </div>
+                </div>
+                <div className="work-chapter-bottom">
                   <a href="/contact">YOUR PROJECT NEXT ↗</a>
                 </div>
               </div>

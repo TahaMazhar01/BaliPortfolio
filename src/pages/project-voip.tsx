@@ -197,7 +197,7 @@ export default function Page() {
             </div>
             <a className="next-project" href="/project-qa">
               <small>NEXT PROJECT</small>
-              <span>BaliTech QA ↗</span>
+              <span>Quality Assurance ↗</span>
             </a>
           </section>
           <SiteFooter />

@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { useVisibleCycle } from '../useVisibleCycle';
 const items = [
- {title:'Discover',category:'Research',src:'/assets/reference-previews/process-1.webp',alt:'Team discovering insights'},
- {title:'Design',category:'Experience',src:'/assets/reference-previews/process-2.webp',alt:'Design collaboration'},
- {title:'Develop',category:'Engineering',src:'/assets/reference-previews/process-3.webp',alt:'Developers coding'},
- {title:'Deploy',category:'Launch',src:'/assets/reference-previews/process-4.webp',alt:'Product launch'},
+ {title:'Discover',category:'Research',src:'/assets/process-hover/discover-collage.webp',alt:'Robot exploring a website, mobile app and software dashboard'},
+ {title:'Design',category:'Experience',src:'/assets/process-hover/design-poster.webp',alt:'Robot surrounded by interface designs'},
+ {title:'Develop',category:'Engineering',src:'/assets/process-hover/develop-approved.png',alt:'Robot developing software at a laptop and desktop monitor'},
+ {title:'Deploy',category:'Launch',src:'/assets/process-hover/deploy-poster.webp',alt:'Robot presenting a completed website for launch'},
 ];
 export function RollingTextList(){
  const { ref, index } = useVisibleCycle(items.length, 2800);

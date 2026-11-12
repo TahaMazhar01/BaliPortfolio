@@ -208,7 +208,7 @@ export default function Page() {
             </div>
             <a className="next-project" href="/project-hrms">
               <small>NEXT PROJECT</small>
-              <span>BaliTech HRMS ↗</span>
+              <span>People Operations HRMS ↗</span>
             </a>
           </section>
           <SiteFooter />

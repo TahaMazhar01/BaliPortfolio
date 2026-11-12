@@ -1,3 +1,5 @@
+.section{border:14px solid #ff7900;box-sizing:border-box}
+@media(max-width:700px){.section{border-width:8px}}
 .grid{width:min(100%,1080px);margin-inline:auto;gap:24px;align-items:stretch}
 .card.card{position:relative;isolation:isolate;min-width:0;min-height:530px;aspect-ratio:0.62;padding:0;overflow:hidden;display:flex;flex-direction:column;border:7px solid #303332;border-radius:32px;background:#252c2c;box-shadow:0 8px 24px #1112;color:#fff;transition:border-color .4s}
 .card.card::after{content:"";position:absolute;inset:0;border:1px solid #ffffff26;border-radius:24px;pointer-events:none;z-index:3}

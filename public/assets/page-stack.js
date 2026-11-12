@@ -10,8 +10,10 @@
  sections[0].before(stack);
 
  const items = sections.map((section, index) => {
+  const naturalFlow = section.matches('.cinematic-projects, .rolling-process, #home-studio.studio-glass-section');
   const layer = document.createElement('div');
   layer.className = 'page-stack-layer';
+  layer.classList.toggle('stack-flow', naturalFlow);
   layer.dataset.stackLayer = '';
   layer.style.zIndex = index + 1;
 
@@ -30,7 +32,7 @@
   layer.append(surface, shade);
   stack.append(layer);
 
-  return { layer, surface, shade, section, height: 0, lastProgress: -1, covered: false };
+  return { layer, surface, shade, section, naturalFlow, height: 0, lastProgress: -1, covered: false };
  });
 
  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -59,7 +61,7 @@
 
   items.forEach((item, index) => {
    const nextTop = tops[index + 1];
-   const progress = (enabled && nextTop !== undefined) ? Math.max(0, Math.min(1, 1 - nextTop / viewHeight)) : 0;
+   const progress = (enabled && !item.naturalFlow && nextTop !== undefined) ? Math.max(0, Math.min(1, 1 - nextTop / viewHeight)) : 0;
    const isCovered = progress >= 0.999;
    const offscreen = isCovered || tops[index] >= viewHeight || tops[index] + item.height <= 0;
    item.layer.classList.toggle('stack-offscreen', offscreen);

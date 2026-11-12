@@ -1,0 +1,23 @@
+.root{position:relative;background:#f2e9df;color:#090909;isolation:isolate}
+.scene{position:relative;min-height:170svh;--travel:0}
+.stage{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden;background:#f2e9df;isolation:isolate}
+.title{position:absolute;z-index:3;left:5%;top:8%;margin:0!important;max-width:90%;font-family:'Oswald',sans-serif!important;font-weight:700!important;line-height:.98!important;letter-spacing:-.045em}
+.root .title>span{display:block;font-size:clamp(68px,9vw,150px)!important;line-height:.98!important;color:#090909!important;font-family:'Oswald',sans-serif!important;font-weight:700!important}
+.title small{display:block;font-size:clamp(32px,4.3vw,68px);margin-top:12px;font-weight:700;letter-spacing:-.035em}
+.root .words{display:block;font:inherit!important;color:inherit!important;line-height:inherit!important;letter-spacing:inherit!important}
+.root .words>span{display:inline-block;white-space:pre;font:inherit!important;color:inherit!important;line-height:inherit!important;letter-spacing:inherit!important}
+.ghost{position:absolute;z-index:0;left:-2%;top:38%;font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(150px,22vw,370px);line-height:.9;color:#ded5cb;letter-spacing:-.04em;transform:translateY(calc(var(--travel)*-65px));pointer-events:none}
+.visual{position:absolute;z-index:1;inset:0;pointer-events:none;mix-blend-mode:multiply}
+.visual video{position:absolute;right:4%;bottom:-3%;height:105%;width:68%;display:block;object-fit:contain;object-position:center bottom;filter:brightness(1.08);mask-image:radial-gradient(ellipse 48% 49% at 50% 52%,#000 56%,rgba(0,0,0,.92) 68%,transparent 100%)}
+.caption{position:absolute;z-index:3;left:5%;bottom:12%;max-width:28%;transform:translateY(calc(var(--travel)*-24px))}
+.caption p{font-family:'Manrope',sans-serif;font-size:clamp(17px,1.7vw,27px);font-weight:500;line-height:1.35;margin:0 0 28px;color:#090909}
+.caption a{font-family:'Manrope',sans-serif;display:inline-flex;align-items:center;gap:18px;font-size:clamp(14px,1.55vw,24px);font-weight:800;color:#090909;text-decoration:none;white-space:nowrap}
+.caption a span{color:#e76b00;transition:transform .2s}.caption a:hover span{transform:translate(3px,-3px)}
+.curves{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#c9beb2;stroke-opacity:.35;stroke-width:3;transform:translateY(calc(var(--travel)*-45px));pointer-events:none}
+.scene:nth-child(2) .visual video{height:100%;right:0;width:70%;bottom:0}
+@media(max-width:760px){.scene{min-height:150svh}.title{left:6%;top:7%;max-width:90%}.root .title>span{font-size:clamp(44px,13vw,95px)!important}.title small{font-size:clamp(25px,6.6vw,50px);margin-top:9px}.ghost{top:30%;font-size:39vw}.visual video{right:-12%;width:124%;height:78%;bottom:6%}.caption{left:6%;bottom:4%;max-width:88%;}.caption p{font-size:clamp(14px,3.8vw,19px);margin-bottom:10px;max-width:290px}.caption a{font-size:13px;gap:10px}.scene:nth-child(2) .visual video{height:77%;bottom:9%;right:-12%;width:124%}}
+@media(prefers-reduced-motion:reduce){.scene{min-height:0}.stage{position:relative}.ghost,.caption,.curves{transform:none}.root .words>span{transform:none!important;opacity:1!important}.caption a span{transition:none}}
+/* Mask the actual portrait frame, rather than a wider object-fit letterbox. */
+.visual video{width:auto;max-width:none;right:13%;object-fit:fill;mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 15%,#000 78%,transparent);mask-composite:intersect}
+.scene:nth-child(2) .visual video{width:auto;right:10%}
+@media(max-width:760px){.visual video,.scene:nth-child(2) .visual video{width:auto;height:72%;right:50%;bottom:10%;transform:translateX(50%)}.scene:nth-child(2) .visual video{height:70%;bottom:13%}.ghost{opacity:.55}}

@@ -98,14 +98,14 @@ export default function Page() {
             </div>
             <p className="case-disclosure">
               These views feature live captures from LeadFlow CRM across the
-              Manager Dashboard and secure Balitech CRM sign-in gateway.
+              command center and filtered data export workflow.
             </p>
             <div className="petty-case-screens">
               <figure className="petty-case-screen">
                 <div className="petty-case-img-wrap is-landscape">
                   <img
-                    src="/assets/leadflow-dashboard.jpg"
-                    alt="LeadFlow CRM Manager Dashboard displaying dialer search, dialer sales, LA transfer calls, campaign lead assignment, and daily sales breakdown"
+                    src="/assets/crm/dashboard.webp"
+                    alt="CRM command center showing lead totals, campaigns and data refinement"
                     width={1024}
                     height={479}
                     loading="lazy"
@@ -114,21 +114,19 @@ export default function Page() {
                 </div>
                 <figcaption>
                   <span className="petty-cap-tag">
-                    01 / MANAGER DASHBOARD · DIALER &amp; LEADS
+                    01 / CRM COMMAND CENTER
                   </span>
-                  <h3>Dialer Search, Lead Assignment &amp; Sales</h3>
+                  <h3>Lead Operations &amp; Campaign Overview</h3>
                   <p>
-                    Real-time visibility into transfer calls, agent-wise sales
-                    comparisons, accepted or flagged dispositions, campaign
-                    filters, and assigned call queues across floor teams.
+                    An overview of uploaded leads, campaign activity, and data refinement.
                   </p>
                 </figcaption>
               </figure>
               <figure className="petty-case-screen">
                 <div className="petty-case-img-wrap is-landscape">
                   <img
-                    src="/assets/leadflow-login.jpg"
-                    alt="Balitech CRM Welcome Back login gateway with username, password, and reCAPTCHA verification"
+                    src="/assets/crm/export-workflow.webp"
+                    alt="CRM export workflow with campaign, vendor and state filters"
                     width={1024}
                     height={491}
                     loading="lazy"
@@ -137,13 +135,11 @@ export default function Page() {
                 </div>
                 <figcaption>
                   <span className="petty-cap-tag">
-                    02 / BALITECH CRM PORTAL · PROTECTED SIGN-IN
+                    02 / DATA EXPORT WORKFLOW
                   </span>
-                  <h3>reCAPTCHA-Protected CRM Access</h3>
+                  <h3>Filtered Data Exports</h3>
                   <p>
-                    Clean role-gated entry portal protecting internal lead
-                    inventories, campaign pipelines, and agent workspaces with
-                    credential and reCAPTCHA verification.
+                    Configure campaign, vendor, data preset and state filters before exporting available records.
                   </p>
                 </figcaption>
               </figure>

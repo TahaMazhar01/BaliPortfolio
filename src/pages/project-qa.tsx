@@ -81,9 +81,9 @@ export default function Page() {
         <main id="main">
           <section className="page-intro">
             <p className="eyebrow">WORK / 07 / GO CONNECTIVO</p>
-            <h1>BALITECH QA</h1>
+            <h1>QUALITY ASSURANCE</h1>
             <p className="intro-copy">
-              BaliTech QA Management System — a centralized Quality Assurance
+              Quality Assurance Management System — a centralized Quality Assurance
               Management System developed to streamline employee performance
               evaluations, quality monitoring, and operational workflows.
             </p>

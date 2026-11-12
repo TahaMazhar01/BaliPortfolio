@@ -1,4 +1,5 @@
 import BehindTheBuild from "@/components/BehindTheBuild";
+import ExploreReveal from "@/components/ExploreReveal";
 import BaliProcess from "@/components/BaliProcess";
 import PricingSection from "@/components/PricingSection";
 import AIDashboard from "@/components/AIDashboard";
@@ -339,11 +340,11 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={3}
-                            aria-label="Enlarge BaliTech HRMS Employee Self-Service dashboard"
+                            aria-label="Enlarge People Operations HRMS Employee Self-Service dashboard"
                           >
                             <img
                               src="/assets/hrms-dashboard.jpg"
-                              alt="BaliTech HRMS Employee Self-Service dashboard"
+                              alt="People Operations HRMS Employee Self-Service dashboard"
                               width={1024}
                               height={571}
                               loading="eager"
@@ -390,11 +391,11 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={10}
-                            aria-label="Enlarge BaliTech QA Manager Dashboard design"
+                            aria-label="Enlarge Quality Assurance Manager Dashboard design"
                           >
                             <img
                               src="/assets/web-gallery/user-qa-dashboard.jpg"
-                              alt="BaliTech QA Management System Manager Dashboard"
+                              alt="Quality Assurance Management System Manager Dashboard"
                               width={1024}
                               height={479}
                               loading="lazy"
@@ -427,7 +428,7 @@ export default function Page() {
                             aria-label="Enlarge LeadFlow CRM Manager Dashboard design"
                           >
                             <img
-                              src="/assets/web-gallery/user-leadflow-dashboard.jpg"
+                              src="/assets/crm/dashboard.webp"
                               alt="LeadFlow CRM Manager Dashboard showing dialer sales and campaign tracking"
                               width={1024}
                               height={479}
@@ -498,12 +499,12 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={3}
-                            aria-label="Enlarge BaliTech HRMS Employee Self-Service dashboard"
+                            aria-label="Enlarge People Operations HRMS Employee Self-Service dashboard"
                             tabIndex={-1}
                           >
                             <img
                               src="/assets/hrms-dashboard.jpg"
-                              alt="BaliTech HRMS Employee Self-Service dashboard"
+                              alt="People Operations HRMS Employee Self-Service dashboard"
                               width={1024}
                               height={571}
                               loading="eager"
@@ -552,12 +553,12 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={10}
-                            aria-label="Enlarge BaliTech QA Manager Dashboard design"
+                            aria-label="Enlarge Quality Assurance Manager Dashboard design"
                             tabIndex={-1}
                           >
                             <img
                               src="/assets/web-gallery/user-qa-dashboard.jpg"
-                              alt="BaliTech QA Management System Manager Dashboard"
+                              alt="Quality Assurance Management System Manager Dashboard"
                               width={1024}
                               height={479}
                               loading="lazy"
@@ -592,7 +593,7 @@ export default function Page() {
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-leadflow-dashboard.jpg"
+                              src="/assets/crm/dashboard.webp"
                               alt="LeadFlow CRM Manager Dashboard showing dialer sales and campaign tracking"
                               width={1024}
                               height={479}
@@ -645,11 +646,11 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={4}
-                            aria-label="Enlarge BaliTech HRMS Command Center dashboard"
+                            aria-label="Enlarge People Operations HRMS Command Center dashboard"
                           >
                             <img
                               src="/assets/hrms-command.jpg"
-                              alt="BaliTech HRMS Executive Command Center dashboard"
+                              alt="People Operations HRMS Executive Command Center dashboard"
                               width={1024}
                               height={571}
                               loading="eager"
@@ -716,8 +717,8 @@ export default function Page() {
                             aria-label="Enlarge LeadFlow CRM Sign-In portal design"
                           >
                             <img
-                              src="/assets/web-gallery/user-leadflow-login.jpg"
-                              alt="LeadFlow Balitech CRM secure reCAPTCHA sign-in gateway"
+                              src="/assets/crm/export-workflow.webp"
+                              alt="CRM filtered data export workflow"
                               width={1024}
                               height={491}
                               loading="lazy"
@@ -803,12 +804,12 @@ export default function Page() {
                             type="button"
                             className="web-gallery-card"
                             data-gallery-source={4}
-                            aria-label="Enlarge BaliTech HRMS Command Center dashboard"
+                            aria-label="Enlarge People Operations HRMS Command Center dashboard"
                             tabIndex={-1}
                           >
                             <img
                               src="/assets/hrms-command.jpg"
-                              alt="BaliTech HRMS Executive Command Center dashboard"
+                              alt="People Operations HRMS Executive Command Center dashboard"
                               width={1024}
                               height={571}
                               loading="eager"
@@ -879,8 +880,8 @@ export default function Page() {
                             tabIndex={-1}
                           >
                             <img
-                              src="/assets/web-gallery/user-leadflow-login.jpg"
-                              alt="LeadFlow Balitech CRM secure reCAPTCHA sign-in gateway"
+                              src="/assets/crm/export-workflow.webp"
+                              alt="CRM filtered data export workflow"
                               width={1024}
                               height={491}
                               loading="lazy"
@@ -2535,18 +2536,23 @@ export default function Page() {
                 <a className="design-link" href="/studio">
                   MEET YOUR DIGITAL TEAM <span>↗</span>
                 </a>
+                <div className="studio-poster-actions">
+                  <a href="/process">See our process <span aria-hidden="true">↗</span></a>
+                  <button type="button" data-contact>Start a project <span aria-hidden="true">↗</span></button>
+                </div>
               </div>
             </div>
-            <div className="studio-service-cards">
+            <div className="studio-service-cards studio-reveal-buttons">
               {[
-                {number:"01",title:"A clear plan.",text:"Define the problem, understand your users and agree on the first milestone.",tag:"SCOPE / USER JOURNEYS",image:"planning",alt:"Planning tasks on a glass project board",shape:"plan"},
-                {number:"02",title:"Design you can explore.",text:"See the screens and try the interactions before development begins.",tag:"UI / UX / PROTOTYPE",image:"design",alt:"Travel website interface design reference",shape:"design"},
-                {number:"03",title:"Ready for the real world.",text:"Build, connect and test your product. Launch with a clear handover.",tag:"BUILD / TEST / LAUNCH",image:"launch",alt:"Team collaborating at a project handover",shape:"build"}
-              ].map(card=><article className={"studio-service-card glass-studio-card card-"+card.shape} key={card.number}>
-                <img className="studio-card-photo" src={"/assets/studio-glass/"+card.image+".jpg"} alt={card.alt} loading="lazy" />
-                <div className="glass-card-heading"><span className="glass-card-count" aria-label={"Step " + card.number}>{card.number}<i aria-hidden="true">/ 03</i></span><h3>{card.title}</h3></div>
-                <div className="glass-card-panel"><div className="glass-card-caption"><strong>Go Connectivo</strong><span>{card.shape === "plan" ? "Strategy & discovery" : card.shape === "design" ? "Design & prototyping" : "Development & launch"}</span></div><a href="/process#process" aria-label={"Explore " + card.title}>Explore</a></div>
-              </article>)}
+                {number:"01",title:"Choosing the digital way. Human thinking. Connected technology.",image:"digital-way"},
+                {number:"02",title:"The future is connected. Ideas, systems and intelligence working together.",image:"connected-future"},
+                {number:"03",title:"Always connected. Ready for next. Keep the conversation moving.",image:"ready-for-next"},
+                {number:"04",title:"Let’s build together. Your idea. Our next build.",image:"build-together-peach-v2"}
+              ].map(card => <ExploreReveal key={card.number} title={card.title} number={card.number}>
+                <article className="studio-poster-card">
+                  <img src={"/assets/studio-posters/"+card.image+".webp"} alt={card.title} width={1122} height={1402} loading="lazy" decoding="async" />
+                </article>
+              </ExploreReveal>)}
             </div>
           </section>
           <PricingSection />
@@ -2565,7 +2571,3 @@ export default function Page() {
     </>
   );
 }
-
-
-
-

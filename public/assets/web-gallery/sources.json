@@ -24,7 +24,7 @@
     "sha256": "4c6511609256ac2c3a878f36b83bbde1aea3ac1f6bd67e23711cbd6fd7f89419"
   },
   {
-    "name": "BaliTech HRMS — Employee Self-Service",
+    "name": "People Operations HRMS — Employee Self-Service",
     "image": "assets/hrms-dashboard.jpg",
     "width": 1024,
     "height": 571,
@@ -32,7 +32,7 @@
     "sha256": "388408968d3a9f82342c50333ebeb9d7638b61e414b2ace9d83636eef64f260f"
   },
   {
-    "name": "BaliTech HRMS — Command Center",
+    "name": "People Operations HRMS — Command Center",
     "image": "assets/hrms-command.jpg",
     "width": 1024,
     "height": 571,
@@ -80,7 +80,7 @@
     "sha256": "981ff98b391ba1e1893a2a7eec7aae0efedfc36933b4da41c7a1aa1b297a2cce"
   },
   {
-    "name": "BaliTech QA — Manager Dashboard",
+    "name": "Quality Assurance — Manager Dashboard",
     "image": "assets/web-gallery/user-qa-dashboard.jpg",
     "width": 1024,
     "height": 479,
@@ -88,7 +88,7 @@
     "sha256": "e0620d0161e74ce5e58141b4befa8fef05ffe78f5ec728897823a1ec45b36131"
   },
   {
-    "name": "BaliTech QA — Enterprise QA Desk Portal",
+    "name": "Quality Assurance — Enterprise QA Desk Portal",
     "image": "assets/web-gallery/user-qa-login.jpg",
     "width": 1024,
     "height": 480,
@@ -97,15 +97,15 @@
   },
   {
     "name": "LeadFlow CRM — Manager Dashboard",
-    "image": "assets/web-gallery/user-leadflow-dashboard.jpg",
+    "image": "assets/crm/dashboard.webp",
     "width": 1024,
     "height": 479,
     "providedBy": "User",
     "sha256": "e0620d0161e74ce5e58141b4befa8fef05ffe78f5ec728897823a1ec45b36131"
   },
   {
-    "name": "LeadFlow CRM — Balitech CRM Sign-In",
-    "image": "assets/web-gallery/user-leadflow-login.jpg",
+    "name": "LeadFlow CRM — Data Export Workflow",
+    "image": "assets/crm/export-workflow.webp",
     "width": 1024,
     "height": 491,
     "providedBy": "User",

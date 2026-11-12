@@ -152,7 +152,7 @@
       disclosure: 'These previews show captures from the live public website and custom admin workspace.'
     },
     hrms: {
-      title: 'BaliTech HRMS', label: 'WORKFORCE MANAGEMENT PLATFORM', preview: 'hrms', color: '#0b0f18',
+      title: 'People Operations HRMS', label: 'WORKFORCE MANAGEMENT PLATFORM', preview: 'hrms', color: '#0b0f18',
       description: 'HRMS is a comprehensive workforce management platform that centralizes recruitment, reception, interviews, training and employee administration across multiple branches.',
       tags: ['Multi-Branch Suite', 'Biometric & Payroll', 'QA, Dialer & Chat'],
       scope: ['Recruitment, reception, interviews, training & employee administration', 'Biometric/remote attendance, leave, payroll, advances, payslips, bank exports & petty cash', 'Self-service portals, reporting hierarchies, daily reports, timesheets, QA & dialer reporting', 'Built-in chat, internal mail, calling, departmental service requests, policy access & integrations'],
@@ -176,7 +176,7 @@
       disclosure: 'These views feature live captures of the VoIP Portal Operations Overview dashboard and connected operations workspace gateway.'
     },
     qadesk: {
-      title: 'BaliTech QA', label: 'ENTERPRISE QA MANAGEMENT SYSTEM', preview: 'qadesk', color: '#0b0f17',
+      title: 'Quality Assurance', label: 'ENTERPRISE QA MANAGEMENT SYSTEM', preview: 'qadesk', color: '#0b0f17',
       description: 'Developed a centralized Quality Assurance Management System to streamline employee performance evaluations, quality monitoring, and operational workflows.',
       tags: ['Structured Scorecards', 'Call Monitoring', 'Performance Analytics'],
       scope: ['Structured QA assessments, scorecard-based evaluations & feedback management', 'Centralized reporting, performance analytics & full evaluation history', 'Dialer transfer metrics, flagged call review & QA-to-management coordination'],
@@ -189,7 +189,7 @@
       tags: ['Lead Assignment', 'Dialer & Sales Tracking', 'Role-Based CRM'],
       scope: ['Secure CRM gateway with username authentication & reCAPTCHA protection', 'Manager Dashboard tracking dialer searches, transfer calls & daily sales pipeline', 'Agent-wise sales comparisons, campaign allocation & assigned call workflows'],
       approach: 'Give supervisors and sales teams one unified CRM workspace to assign leads, monitor transfer calls across Medicare campaigns, and track accepted, flagged, or pending sales in real time.',
-      disclosure: 'These views feature live captures from LeadFlow CRM across the Manager Dashboard and secure Balitech CRM sign-in gateway.'
+      disclosure: 'These views feature live captures from LeadFlow CRM across the Manager Dashboard and secure Go Connectivo CRM sign-in gateway.'
     }
   };
   const projectDialog = $('#project-dialog');
