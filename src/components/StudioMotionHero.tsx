@@ -54,13 +54,21 @@ export default function StudioMotionHero() {
     const update = () => { reduced.current = motion.matches; if (motion.matches) { reset(); setStamps([]); } };
     update();
     motion.addEventListener('change', update);
-    const observer = new IntersectionObserver(([entry]) => {
-      visible.current = entry.isIntersecting;
-      if (entry.isIntersecting && entry.intersectionRatio >= .2) setReady(true);
-      else if (!entry.isIntersecting) { setReady(false); reset(); setStamps([]); }
-    }, { threshold: [0, .2] });
-    if (stage.current) observer.observe(stage.current);
-    return () => { observer.disconnect(); motion.removeEventListener('change', update); timers.current.forEach(clearTimeout); timers.current.clear(); };
+    const checkVisibility = () => {
+      const box = stage.current?.getBoundingClientRect();
+      if (!box) return;
+      const shown = Math.max(0, Math.min(box.bottom, innerHeight) - Math.max(box.top, 0));
+      const inView = shown >= Math.min(box.height, innerHeight) * .2;
+      if (inView) { visible.current = true; setReady(true); }
+      else if (visible.current) { visible.current = false; setReady(false); reset(); setStamps([]); }
+    };
+    const observer = new IntersectionObserver(checkVisibility, { threshold: [0, .2] });
+    const resize = new ResizeObserver(checkVisibility);
+    if (stage.current) { observer.observe(stage.current); resize.observe(stage.current); }
+    const initial = requestAnimationFrame(checkVisibility);
+    window.addEventListener('scroll', checkVisibility, { passive: true });
+    window.addEventListener('resize', checkVisibility);
+    return () => { cancelAnimationFrame(initial); observer.disconnect(); resize.disconnect(); window.removeEventListener('scroll', checkVisibility); window.removeEventListener('resize', checkVisibility); motion.removeEventListener('change', update); timers.current.forEach(clearTimeout); timers.current.clear(); };
   }, []);
   const move = (event: PointerEvent<HTMLDivElement>) => {
     if (event.pointerType === 'touch' || reduced.current) return;

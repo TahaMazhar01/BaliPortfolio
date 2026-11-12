@@ -381,6 +381,9 @@
 .page-stack-layer:has(.expertise-motion-hero),.page-stack-surface:has(>.expertise-motion-hero){min-height:0}
 @media(max-width:700px){.has-page-stack .page-stack-content.expertise-motion-hero{min-height:680px}}
 /* A quiet closing line for each capability gallery. */
-.expertise-wheel-section .expertise-build-line{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin:24px 0 0;padding:18px 12px 0;border-top:1px solid #ffffff26;color:#e9e6df;font:500 12px/1.6 'Space Grotesk',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.expertise-wheel-section .expertise-build-line{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin:24px 0 0;padding:18px 12px;border:0;border-top:1px solid #ffffff26;background:transparent;cursor:pointer;min-height:44px;transition:color .25s ease,background-color .25s ease,border-color .25s ease;color:#e9e6df;font:500 12px/1.6 'Space Grotesk',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center}
 .expertise-build-line span{color:#ff8a24;font-size:18px;flex:none}
 @media(max-width:700px){.expertise-wheel-section .expertise-build-line{margin-top:20px;padding-top:16px;font-size:10px;letter-spacing:.035em;gap:9px}.expertise-build-line span{font-size:15px}}
+.expertise-wheel-section .expertise-build-line:hover,.expertise-wheel-section .expertise-build-line:focus-visible{color:#ffab62;background:#ff8a2410;border-top-color:#ff8a2460}
+.expertise-wheel-section .expertise-build-line:focus-visible{outline:2px solid #ff8a24;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.expertise-wheel-section .expertise-build-line{transition:none}}

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 
 const projects = [
+ { title: 'Sales Arena', category: 'Sales performance / Gamification platform', href: '/project-sales-arena', image: '/assets/sales-arena/championship.jpg' },
  { title: 'Business CRM', category: 'Lead operations / Web software', href: '/project-crm', image: '/assets/crm/dashboard.webp' },
  { title: 'Schedio', category: 'Productivity / Web + Mobile', href: '/project-schedio', image: '/assets/schedio-pipeline.jpg' },
  { title: 'The Safe Quote', category: 'Insurance / Digital experience', href: '/project-safequote', image: '/assets/safequote-site.jpg' },

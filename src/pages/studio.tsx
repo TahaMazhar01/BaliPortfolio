@@ -1,3 +1,4 @@
+import BaliProcess from "@/components/BaliProcess";
 import StudioContactCTA from "@/components/StudioContactCTA";
 import SectionProjectButton from "@/components/SectionProjectButton";
 import Head from "next/head";
@@ -84,6 +85,7 @@ export default function Page() {
         <main id="main">
           <StudioMotionHero />
           <WorkingTogether />
+          <BaliProcess />
           <section
             className="studio-section"
             id="studio"
@@ -179,8 +181,6 @@ export default function Page() {
               <span>[ 03 ] BUILT TOGETHER</span>
             </div>
           </section>
-
-
        <StudioContactCTA />
        <SiteFooter />
         </main>

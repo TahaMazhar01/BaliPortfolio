@@ -35,3 +35,11 @@
 :global(.motion-paused) .char{font-size:1em}
 /* Each satellite crosses the text plane independently; the wrapper must not isolate it. */
 .satellite{backface-visibility:hidden;filter:drop-shadow(0 var(--depth-shadow,10px) 9px #20221f16)}
+/* Crisp solid badges: perspective and visible thickness create depth, not fading. */
+.satellite{opacity:1;filter:none;transform-style:preserve-3d}
+.sticker{position:relative;transform-style:preserve-3d;box-shadow:1px 1px 0 #30322e,2px 2px 0 #30322e,3px 3px 0 #30322e,4px 4px 0 #30322e,5px 5px 0 #30322e,6px 6px 0 #30322e,7px 7px 0 #30322e,8px 8px 0 #30322e,0 16px 18px #20221f18,inset 2px 3px 0 #ffffff85,inset -2px -2px 0 #20221f20}
+.sticker::before{content:"";position:absolute;inset:-3px;border:3px solid #30322e;border-radius:inherit;background:#30322e;transform:translateZ(-9px);pointer-events:none}
+.sticker svg,.sticker strong{transform:translateZ(5px)}
+.photo img{transform:translateZ(2px)}
+.satellite:hover .sticker,.satellite:focus-visible .sticker{transform:translateZ(12px) scale(1.08);box-shadow:1px 1px 0 #30322e,3px 3px 0 #30322e,5px 5px 0 #30322e,7px 7px 0 #30322e,9px 9px 0 #30322e,0 20px 24px #20221f22,inset 2px 3px 0 #ffffff85}
+@media(max-width:700px){.sticker{box-shadow:1px 1px 0 #30322e,2px 2px 0 #30322e,3px 3px 0 #30322e,4px 4px 0 #30322e,0 10px 12px #20221f18,inset 1px 2px 0 #ffffff85}.sticker::before{inset:-2px;border-width:2px;transform:translateZ(-5px)}}

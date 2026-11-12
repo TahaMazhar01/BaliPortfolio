@@ -11,3 +11,6 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Generated media branding
 
 For all new generated images and videos, omit BALI/Balo text and character name badges. The Go Connectivo logo may be included when appropriate. Preserve the robot character when requested.
+
+## Section motion continuity
+Preserve the existing scroll-stacking card transition for new sections. Keep new top-level sections in the page-stack system; for scroll-scrubbed media, preserve inner sticky playback while allowing the next section to cover the finished section. Respect reduced-motion and the site motion toggle.

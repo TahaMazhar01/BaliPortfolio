@@ -46,17 +46,17 @@ export default function ExpertiseMotionHero() {
       const phase = angle + index * Math.PI * 2 / items.length - Math.PI / 2;
       const size = width <= 700 ? 62 : Math.min(150, Math.max(90, width * .098));
       // A rounded rectangular orbit keeps the larger stickers outside the text.
-      const radiusX = width / 2 - (width <= 700 ? size * .5 + 4 : size * .68 + 10);
+      const radiusX = width / 2 - (width <= 700 ? size * .5 + 4 : size * .85 + 12);
       const radiusY = height / 2 - size * .68 - 70;
       const cos = Math.cos(phase), sin = Math.sin(phase);
       const curve = width <= 700 ? .25 : .65;
       const x = Math.sign(cos) * Math.pow(Math.abs(cos), curve) * radiusX;
       const y = Math.sign(sin) * Math.pow(Math.abs(sin), curve) * radiusY;
       // Upper arc recedes behind the copy; lower arc comes toward the viewer.
-      const depth = sin * (width <= 700 ? 35 : 135);
-      node.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px) perspective(900px) translateZ(${depth}px) rotateX(${-sin * 12}deg) rotateY(${-cos * 16}deg) rotateZ(${Math.sin(phase * 2) * 7}deg)`;
+      const depth = sin * (width <= 700 ? 45 : 210);
+      node.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px) perspective(800px) translateZ(${depth}px) rotateX(${-sin * 26}deg) rotateY(${-cos * 32}deg) rotateZ(${Math.sin(phase * 2) * 7}deg)`;
       node.style.zIndex = sin >= 0 ? '3' : '1';
-      node.style.opacity = String(.86 + sin * .14);
+      node.style.opacity = '1';
       node.style.setProperty('--depth-shadow', `${8 + (sin + 1) * 7}px`);
     });
     const tick = (now: number) => {

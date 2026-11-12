@@ -511,6 +511,23 @@ export default function Page() {
               </div>
               <div className="chapter-cover" aria-hidden="true" />
             </section>
+            <section className="work-chapter work-chapter-dark" id="work-sales-arena" aria-labelledby="work-title-sales-arena" style={{ "--chapter-bg": "#121022", "--chapter-order": 9 } as React.CSSProperties}>
+              <div className="work-chapter-inner">
+                <div className="work-chapter-top"><span>GO CONNECTIVO / SALES GAMIFICATION</span><SectionProjectButton /></div>
+                <div className="work-chapter-layout">
+                  <div className="work-chapter-copy">
+                    <p className="eyebrow">REAL-TIME PERFORMANCE. SHARED CELEBRATIONS.</p>
+                    <h2 id="work-title-sales-arena">Sales Arena</h2>
+                    <p className="chapter-description">Validated sales become live broadcasts, dynamic leaderboards, team competitions and milestone celebrations. Automated rewards, cash bonuses and Spin &amp; Win bring recognition to the sales floor, with centralized controls, CRM integration and multi-screen displays.</p>
+                    <div className="chapter-tags"><span>Live Leaderboards</span><span>Team Competitions</span><span>Rewards &amp; Spin to Win</span></div>
+                    <a className="chapter-case" href="/project-sales-arena">EXPLORE THE PROJECT <span>↗</span></a>
+                  </div>
+                  <div className="work-chapter-art"><figure className="crm-screen"><img src="/assets/sales-arena/championship.jpg" alt="Sales Arena monthly championship and live sales leaderboard" width={800} height={450} loading="lazy" decoding="async" /></figure></div>
+                </div>
+                <div className="work-chapter-bottom"><p>Real platform screens: monthly championships and head-to-head team competitions.</p><a href="/project-sales-arena">VIEW BOTH SCREENS ↗</a></div>
+              </div>
+              <div className="chapter-cover" aria-hidden="true" />
+            </section>
           </div>
           <SiteFooter />
         </main>
