@@ -297,6 +297,7 @@ export default function Page() {
               </div>
             </div>
             <span className="wheel-announcement sr-only" aria-live="polite" />
+            <p className="expertise-build-line"><span aria-hidden="true">✳</span>AI projects we can build for you<span aria-hidden="true">↗</span></p>
           </section>
           <section
             className="expertise-wheel-section"
@@ -408,6 +409,7 @@ export default function Page() {
               </div>
             </div>
             <span className="wheel-announcement sr-only" aria-live="polite" />
+            <p className="expertise-build-line"><span aria-hidden="true">✳</span>Apps we can build for you<span aria-hidden="true">↗</span></p>
           </section>
           <section
             className="expertise-wheel-section"
@@ -576,6 +578,7 @@ export default function Page() {
               </div>
             </div>
             <span className="wheel-announcement sr-only" aria-live="polite" />
+            <p className="expertise-build-line"><span aria-hidden="true">✳</span>Web designs we can build for you<span aria-hidden="true">↗</span></p>
           </section>
 
 
