@@ -1,3 +1,4 @@
+import SectionProjectButton from "@/components/SectionProjectButton";
 
 import Head from "next/head";
 import ResponsiveHeroBanner from "@/components/ui/responsive-hero-banner";
@@ -88,7 +89,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>01 / THE TOOLKIT</span>
-              <span>64 TOOLS · ONE CONNECTED WORLD</span>
+              <SectionProjectButton />
             </div>
             <div className="sphere-layout">
               <div className="sphere-copy">
@@ -305,7 +306,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>03 / APPS & SOFTWARE</span>
-              <span>DESIGN × ENGINEERING</span>
+              <SectionProjectButton />
             </div>
             <div className="ex-heading">
               <h2>
@@ -416,7 +417,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>04 / WEBSITE FOUNDATIONS</span>
-              <span>DESIGN × ENGINEERING</span>
+              <SectionProjectButton />
             </div>
             <div className="ex-heading">
               <h2>

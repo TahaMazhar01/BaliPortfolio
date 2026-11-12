@@ -1,3 +1,5 @@
+import VisualExplorations from "@/components/VisualExplorations";
+import SectionProjectButton from "@/components/SectionProjectButton";
 import Head from "next/head";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
@@ -78,25 +80,7 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-          <h1 className="work-sr">Selected work — Go Connectivo</h1>
-          <section className="tilted-work" id="web-designs">
-            <div className="tilted-copy">
-              <p className="eyebrow">WEB DESIGN / VISUAL EXPLORATIONS</p>
-              <h1>
-                EVERY FRAME.
-                <br />
-                <em>A NEW PERSPECTIVE.</em>
-              </h1>
-            </div>
-            <div className="tilted-band" aria-hidden="true" />
-            <div className="tilted-bottom">
-              <p>
-                A collection of website design references.
-                <br />
-                Explore our selected project case studies below.
-              </p>
-            </div>
-          </section>
+          <VisualExplorations />
           <div className="work-cinema">
             <section
               className="work-chapter work-chapter-dark"
@@ -112,7 +96,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <span>01 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -162,7 +146,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <span>02 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -212,7 +196,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>03 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -260,7 +244,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>04 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -310,7 +294,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>05 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -360,7 +344,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>06 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -409,7 +393,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>07 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -458,7 +442,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <span>08 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
@@ -502,7 +486,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <span>09 — 09</span>
+                  <SectionProjectButton />
                 </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">

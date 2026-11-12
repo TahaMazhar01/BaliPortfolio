@@ -1,3 +1,4 @@
+import SectionProjectButton from "@/components/SectionProjectButton";
 import BehindTheBuild from "@/components/BehindTheBuild";
 import ExploreReveal from "@/components/ExploreReveal";
 import BaliProcess from "@/components/BaliProcess";
@@ -1291,7 +1292,7 @@ export default function Page() {
           >
             <div className="design-kicker">
               <span>03 / YOUR NEXT MOVE</span>
-              <span>START WITH WHAT MATTERS.</span>
+              <SectionProjectButton />
             </div>
             <div className="design-heading">
               <h2>
@@ -2514,7 +2515,7 @@ export default function Page() {
           <section className="home-studio designed-section studio-glass-section" id="home-studio">
             <div className="design-kicker">
               <span>05 / THE PEOPLE BEHIND THE BUILD</span>
-              <span>GO CONNECTIVO</span>
+              <SectionProjectButton />
             </div>
             <div className="studio-card-intro">
               <div>

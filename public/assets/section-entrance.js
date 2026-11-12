@@ -4,7 +4,7 @@ const initializeSectionEntrance=()=>{
  const disabled=()=>reduce.matches||document.body.classList.contains('motion-paused');
  const playing=new Set();const groups=[];
  document.querySelectorAll('main section, .case-body, .site-footer').forEach(section=>{
-  if(section.classList.contains('work-chapter'))return;
+  if(section.matches('.work-chapter, .visual-explorations, .studio-motion-hero, .studio-contact-cta'))return;
   if(section.id==='connected'||section.id==='systems')return;
   const headings=[...section.querySelectorAll('h1,h2')].filter(el=>el.closest('section')===section||!section.matches('section'));
   const visuals=[...section.querySelectorAll('.bali-stage,.project-plate,.case-art,.studio-composition,.system-map,.technology-stage')];

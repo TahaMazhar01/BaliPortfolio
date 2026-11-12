@@ -1,4 +1,7 @@
+import StudioContactCTA from "@/components/StudioContactCTA";
+import SectionProjectButton from "@/components/SectionProjectButton";
 import Head from "next/head";
+import StudioMotionHero from "@/components/StudioMotionHero";
 import WorkingTogether from "@/components/WorkingTogether";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
@@ -79,16 +82,7 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-          <section className="page-intro studio-brand-hero" aria-labelledby="studio-hero-title">
-            <div className="studio-brand-copy">
-              <p className="eyebrow">03 / GO CONNECTIVO</p>
-              <h1 id="studio-hero-title">ONE CONNECTED TEAM.<br /><span>FROM IDEA TO LAUNCH.</span></h1>
-              <p className="intro-copy">We’re Go Connectivo. We bring design, software development and AI together to build websites, apps and systems around your business.</p>
-            </div>
-            <div className="studio-brand-visual">
-              <img src="/assets/studio-bali-brand-1200.webp" srcSet="/assets/studio-bali-brand-640.webp 640w, /assets/studio-bali-brand-1200.webp 1200w" sizes="(max-width: 700px) 85vw, 46vw" width={1254} height={1254} alt="Bali, the Go Connectivo robot mascot, with our orange triple-C emblem" fetchPriority="high" decoding="async" />
-            </div>
-          </section>
+          <StudioMotionHero />
           <WorkingTogether />
           <section
             className="studio-section"
@@ -102,7 +96,7 @@ export default function Page() {
             />
             <div className="section-label">
               <span>03 / INSIDE THE STUDIO</span>
-              <span>THINK CLEARLY. BUILD CAREFULLY.</span>
+              <SectionProjectButton />
             </div>
             <div className="studio-layout">
               <div className="studio-heading">
@@ -187,6 +181,7 @@ export default function Page() {
           </section>
 
 
+       <StudioContactCTA />
        <SiteFooter />
         </main>
         <NavigationDialog />
@@ -202,4 +197,3 @@ export default function Page() {
     </>
   );
 }
-

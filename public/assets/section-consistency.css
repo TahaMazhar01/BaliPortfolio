@@ -358,11 +358,21 @@
 .rolling-image img{object-fit:contain}
 .rolling-image>span{display:none}
 @media(max-width:700px){
- .rolling-process-list{padding-right:0;padding-bottom:294px}
+ .rolling-process-list{display:flow-root;padding-right:0;padding-bottom:0}
+ .rolling-process-list::after{content:"";display:block;width:min(100%,360px);aspect-ratio:4/5;margin:16px auto}
  .rolling-process-row{position:static}
  .rolling-text-track>span,.rolling-process-row.is-active .rolling-text-track>span{font-size:clamp(36px,9vw,48px)}
- .rolling-image{top:auto;bottom:16px;right:0;width:100%;height:270px;max-height:none;transform:translateY(8px);visibility:hidden}
+ .rolling-image{top:auto;bottom:16px;right:50%;translate:50% 0;width:min(100%,360px);height:auto;aspect-ratio:4/5;max-height:none;transform:translateY(8px);visibility:hidden}
  .rolling-process-row.is-active .rolling-image{transform:none;visibility:visible}
 }
 @media(prefers-reduced-motion:reduce){.rolling-process-row{transition:none}}
-
+/* Section actions replace the former right-hand captions. */
+:is(.section-label,.design-kicker,.ex-kicker,.work-chapter-top){align-items:center;gap:16px}
+:is(.section-label,.design-kicker,.ex-kicker,.work-chapter-top)>span:first-child{min-width:0}
+@media(max-width:540px){:is(.section-label,.design-kicker,.ex-kicker,.work-chapter-top){display:flex;justify-content:space-between;gap:10px}:is(.section-label,.design-kicker,.ex-kicker,.work-chapter-top)>span:first-child{font-size:10px;max-width:54%;white-space:normal}}
+/* The contact pill needs comfortable space, not a full empty mobile screen. */
+@media(max-width:700px){
+ .has-page-stack .page-stack-content.studio-contact-cta,
+ .page-stack-layer:has(.studio-contact-cta),
+ .page-stack-surface:has(>.studio-contact-cta){min-height:0}
+}

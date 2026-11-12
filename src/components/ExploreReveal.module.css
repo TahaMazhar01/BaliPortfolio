@@ -55,6 +55,8 @@
 :global(#home-studio .studio-poster-actions) :is(a, button):focus-visible { outline: 3px solid #a84400; outline-offset: 3px; }
 
 @media (max-width: 900px) {
+  /* Keep the entrance inside the gap above the following card counter. */
+  .panel { transform: translateY(16px) scale(.96); }
   :global(#home-studio.studio-glass-section) > :global(.studio-service-cards.studio-reveal-buttons) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 680px;
