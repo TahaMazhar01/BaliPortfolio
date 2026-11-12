@@ -1,7 +1,7 @@
 import SectionProjectButton from "@/components/SectionProjectButton";
 
 import Head from "next/head";
-import ResponsiveHeroBanner from "@/components/ui/responsive-hero-banner";
+import ExpertiseMotionHero from "@/components/ExpertiseMotionHero";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
 import NavigationDialog from "@/components/NavigationDialog";
@@ -81,7 +81,7 @@ export default function Page() {
         </div>
         <SiteHeader />
         <main id="main">
-          <ResponsiveHeroBanner />
+          <ExpertiseMotionHero />
           <section
             id="toolkit"
             className="tool-sphere-section"

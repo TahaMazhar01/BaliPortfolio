@@ -1,0 +1,27 @@
+.hero{position:relative;isolation:isolate;overflow:hidden;height:calc(100svh - 132px);min-height:720px;background:#faf7f0;color:#20221f;display:grid;place-items:center}
+.top{position:absolute;top:22px;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;gap:15px;z-index:4;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:.06em}
+.content{position:relative;z-index:2;text-align:center;width:78%;pointer-events:none}
+.eyebrow{font:400 clamp(17px,1.9vw,26px)/1.3 Georgia,serif;margin:0 0 24px}
+.title{display:flex;align-items:baseline;justify-content:center;gap:.22em;font-size:clamp(48px,7vw,120px);line-height:1.15;letter-spacing:-.045em;margin:0!important;white-space:nowrap;pointer-events:auto;user-select:none}
+.sans{font-family:'Oswald',sans-serif;font-weight:700}.serif{font-family:Georgia,serif;font-weight:400;color:#d65b00;letter-spacing:-.065em}
+.char{display:inline-block;transform:scaleX(calc(1 + var(--near,0)*.15)) scaleY(calc(1 + var(--near,0)*.045));padding-inline:calc(var(--near,0)*.025em);transition:transform .24s ease-out,padding .24s ease-out,-webkit-text-stroke-width .24s ease-out}
+.serif .char{-webkit-text-stroke:calc(var(--near,0)*.018em) currentColor}
+.sans .char{transform:scaleX(calc(1 - var(--near,0)*.1)) scaleY(calc(1 + var(--near,0)*.045))}
+.hero[data-ready=true] .content{animation:enter .9s cubic-bezier(.16,1,.3,1) both}
+.description{font:400 clamp(14px,1.4vw,20px)/1.55 'Space Grotesk',sans-serif;max-width:49ch;margin:25px auto 0}
+.orbit{position:absolute;inset:0;z-index:1;pointer-events:none}
+.satellite{position:absolute;left:50%;top:50%;width:clamp(70px,8.2vw,125px);text-decoration:none;color:#20221f;pointer-events:auto;will-change:transform;outline:none}
+.sticker{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;aspect-ratio:1;padding:10%;border:3px solid currentColor;border-radius:24%;box-shadow:4px 4px 0 #20221f;transition:transform .45s cubic-bezier(.2,.9,.2,1),box-shadow .3s;transform:scale(1)}
+.sticker svg{display:block;width:65%;height:auto}.sticker strong{font:700 clamp(9px,1vw,15px)/1.05 'Oswald',sans-serif;text-align:center;letter-spacing:-.03em}
+.tone0{background:#ff8a24;border-radius:50%}.tone1{background:#d4c8ee;transform:rotate(-6deg)}.tone2{background:#f9e69a;border-radius:18% 42% 18% 42%}.tone3{background:#bbd3b5;border-radius:45% 15% 45% 15%}
+.photo{background:#fff;border-radius:4px;padding:5px;aspect-ratio:1.13;box-shadow:4px 5px 0 #20221f}.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.satellite:hover,.satellite:focus-visible{z-index:5}.satellite:hover .sticker,.satellite:focus-visible .sticker{transform:scale(1.28) rotate(0deg);box-shadow:7px 9px 0 #20221f}
+.satellite:focus-visible .sticker{outline:3px solid #d65b00;outline-offset:5px}
+.tooltip{position:absolute;top:110%;left:50%;transform:translate(-50%,8px);padding:7px 9px;background:#20221f;color:#fff8ed;border-radius:4px;white-space:nowrap;font:500 11px 'Space Grotesk',sans-serif;opacity:0;transition:.25s;pointer-events:none}
+.satellite:hover .tooltip,.satellite:focus-visible .tooltip{opacity:1;transform:translate(-50%,0)}
+.bottom{position:absolute;bottom:22px;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;gap:15px;z-index:4}
+.bottom a,.bottom button{color:inherit;background:none;border:0;border-bottom:1px solid #20221f55;text-decoration:none;padding:12px 0;min-height:44px;font:500 10px/1.4 'Space Grotesk',sans-serif;cursor:pointer}
+@keyframes enter{from{opacity:0;translate:0 45px}to{opacity:1;translate:0 0}}
+@media(max-width:700px){.hero{height:760px;min-height:680px;max-height:1000px}.top{top:18px;font-size:9px}.content{width:83%}.eyebrow{font-size:14px;max-width:18ch;margin:0 auto 18px}.title{flex-direction:column;align-items:center;gap:0;font-size:9.2vw;line-height:1.2}.sans{font-size:1.35em}.description{font-size:12px;max-width:20ch;margin-top:16px}.satellite{width:54px}.sticker{padding:7%;border-width:2px;gap:2px;box-shadow:2px 3px 0 #20221f}.sticker strong{font-size:8px}.photo{padding:3px}.bottom{bottom:18px}.bottom a,.bottom button{font-size:9px}.tooltip{display:none}}
+@media(prefers-reduced-motion:reduce){.hero[data-ready=true] .content{animation:none}.char,.sticker,.tooltip{transition:none}.char{transform:none!important;padding:0!important;-webkit-text-stroke:0!important}}
+:global(.motion-paused) .char{transform:none!important;padding:0!important}

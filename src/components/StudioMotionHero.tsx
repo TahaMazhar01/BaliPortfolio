@@ -56,9 +56,9 @@ export default function StudioMotionHero() {
     motion.addEventListener('change', update);
     const observer = new IntersectionObserver(([entry]) => {
       visible.current = entry.isIntersecting;
-      if (entry.isIntersecting) setReady(true);
-      else { reset(); setStamps([]); }
-    }, { threshold: .2 });
+      if (entry.isIntersecting && entry.intersectionRatio >= .2) setReady(true);
+      else if (!entry.isIntersecting) { setReady(false); reset(); setStamps([]); }
+    }, { threshold: [0, .2] });
     if (stage.current) observer.observe(stage.current);
     return () => { observer.disconnect(); motion.removeEventListener('change', update); timers.current.forEach(clearTimeout); timers.current.clear(); };
   }, []);

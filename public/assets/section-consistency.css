@@ -376,3 +376,7 @@
  .page-stack-layer:has(.studio-contact-cta),
  .page-stack-surface:has(>.studio-contact-cta){min-height:0}
 }
+/* Keep the orbit hero within its intended viewport instead of stack defaults. */
+.has-page-stack .page-stack-content.expertise-motion-hero{min-height:720px}
+.page-stack-layer:has(.expertise-motion-hero),.page-stack-surface:has(>.expertise-motion-hero){min-height:0}
+@media(max-width:700px){.has-page-stack .page-stack-content.expertise-motion-hero{min-height:680px}}
