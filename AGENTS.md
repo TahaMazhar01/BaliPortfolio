@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Generated media branding
+
+For all new generated images and videos, omit BALI/Balo text and character name badges. The Go Connectivo logo may be included when appropriate. Preserve the robot character when requested.

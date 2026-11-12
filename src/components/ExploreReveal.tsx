@@ -18,7 +18,7 @@ export default function ExploreReveal({ title, number, children }: Props) {
     const observer = new IntersectionObserver(([entry]) => {
       clearTimeout(revealTimer.current);
       if (!entry.isIntersecting) { setOpen(false); return; }
-      const delay = window.innerWidth > 900 ? (Number(number) - 1) * 180 : 0;
+      const delay = window.innerWidth > 900 ? (Number(number) - 1) * 300 : 0;
       revealTimer.current = setTimeout(() => setOpen(true), delay);
     }, { threshold: 0.25 });
     observer.observe(card);
@@ -27,7 +27,7 @@ export default function ExploreReveal({ title, number, children }: Props) {
   return (
     <div ref={root} className={styles.root} data-open={open} data-step={number}>
       <button type="button" className={styles.trigger} aria-expanded={open} aria-controls={id} aria-label={(open ? "Hide " : "Show ") + title} onClick={() => { clearTimeout(revealTimer.current); setOpen(current => !current); }}>
-        <span>{number}</span><span className={styles.plus} aria-hidden="true">{open ? "−" : "+"}</span>
+        <span className={styles.count}>{number}<small> / 04</small></span><span className={styles.rule} aria-hidden="true" /><span className={styles.plus} aria-hidden="true">{open ? "↗" : "↓"}</span>
       </button>
       <div className={styles.panel} id={id} role="region" aria-label={title} aria-hidden={!open} inert={!open}>
         {children}

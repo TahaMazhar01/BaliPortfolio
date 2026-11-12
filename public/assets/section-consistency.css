@@ -365,3 +365,5 @@
  .rolling-process-row.is-active .rolling-image{transform:none;visibility:visible}
 }
 @media(prefers-reduced-motion:reduce){.rolling-process-row{transition:none}}
+
+.rolling-image.has-heading{display:flex;flex-direction:column;justify-content:center;background:#f5f1eb}.process-image-heading{display:block;padding:18px 12px 12px;text-align:center;color:#111;font:700 48px/1 'Oswald',sans-serif;letter-spacing:-.03em}.rolling-image.has-heading img{min-height:0;height:auto;max-height:calc(100% - 78px);object-fit:contain}.rolling-image.has-heading>span{display:none}@media(max-width:700px){.process-image-heading{padding:10px;font-size:32px}.rolling-image.has-heading img{max-height:calc(100% - 52px)}}
