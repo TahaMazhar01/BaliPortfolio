@@ -10,7 +10,7 @@
  sections[0].before(stack);
 
  const items = sections.map((section, index) => {
-  const naturalFlow = section.matches('.cinematic-projects, .rolling-process, #web-designs, #home-studio.studio-glass-section');
+  const naturalFlow = section.matches('.cinematic-projects, #web-designs, #home-studio.studio-glass-section');
   const layer = document.createElement('div');
   layer.className = 'page-stack-layer';
   layer.classList.toggle('stack-flow', naturalFlow);
