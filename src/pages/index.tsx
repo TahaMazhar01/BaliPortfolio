@@ -2,7 +2,6 @@ import SectionProjectButton from "@/components/SectionProjectButton";
 import BehindTheBuild from "@/components/BehindTheBuild";
 import ExploreReveal from "@/components/ExploreReveal";
 
-import PricingSection from "@/components/PricingSection";
 import AIDashboard from "@/components/AIDashboard";
 import Head from "next/head";
 import data from "@/data/pages.json";
@@ -2556,7 +2555,6 @@ export default function Page() {
               </ExploreReveal>)}
             </div>
           </section>
-          <PricingSection />
           <SiteFooter />
         </main>
         <NavigationDialog />
