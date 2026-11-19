@@ -1,6 +1,7 @@
 import Head from "next/head";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import NavigationDialog from "@/components/NavigationDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
@@ -197,6 +198,7 @@ export default function Page() {
               <span>LeadFlow CRM ↗</span>
             </a>
           </section>
+          <StudioContactCTA />
           <SiteFooter />
         </main>
         <NavigationDialog />

@@ -4,6 +4,7 @@ import ProcessShowcase from "@/components/ProcessShowcase";
 import Head from "next/head";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import NavigationDialog from "@/components/NavigationDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
@@ -84,7 +85,8 @@ export default function Page() {
           <ConnectedSystem />
           <RollingTextList />
           <ProcessShowcase />
-       <SiteFooter />
+       <StudioContactCTA />
+          <SiteFooter />
         </main>
         <NavigationDialog />
         <ProjectDialog />

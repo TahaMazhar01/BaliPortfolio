@@ -1,6 +1,5 @@
 import BaliProcess from "@/components/BaliProcess";
 import StudioContactCTA from "@/components/StudioContactCTA";
-import SectionProjectButton from "@/components/SectionProjectButton";
 import Head from "next/head";
 import StudioMotionHero from "@/components/StudioMotionHero";
 import WorkingTogether from "@/components/WorkingTogether";
@@ -98,8 +97,7 @@ export default function Page() {
             />
             <div className="section-label">
               <span>03 / INSIDE THE STUDIO</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="studio-layout">
               <div className="studio-heading">
                 <h2 className="display reveal" id="studio-title">

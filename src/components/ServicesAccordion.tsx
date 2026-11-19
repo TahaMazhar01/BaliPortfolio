@@ -1,4 +1,3 @@
-import SectionProjectButton from "@/components/SectionProjectButton";
 export default function ServicesAccordion() {return (
           <section
             className="services-section"
@@ -7,8 +6,7 @@ export default function ServicesAccordion() {return (
           >
             <div className="section-label">
               <span>04 / OUR EXPERTISE</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="expertise-heading">
               <h2 id="services-title" className="display reveal">
                 ONE TEAM.

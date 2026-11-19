@@ -1,9 +1,9 @@
-import SectionProjectButton from "@/components/SectionProjectButton";
 
 import Head from "next/head";
 import ExpertiseMotionHero from "@/components/ExpertiseMotionHero";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import NavigationDialog from "@/components/NavigationDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
@@ -89,8 +89,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>01 / THE TOOLKIT</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="sphere-layout">
               <div className="sphere-copy">
                 <p className="eyebrow">DESIGN. CODE. INTELLIGENCE.</p>
@@ -307,8 +306,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>03 / APPS & SOFTWARE</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="ex-heading">
               <h2>
                 APPS THAT WORK.
@@ -419,8 +417,7 @@ export default function Page() {
           >
             <div className="ex-kicker">
               <span>04 / WEBSITE FOUNDATIONS</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="ex-heading">
               <h2>
                 A STRONG START.
@@ -816,6 +813,7 @@ export default function Page() {
             </div>
           </section>
 
+          <StudioContactCTA />
           <SiteFooter />
         </main>
         <NavigationDialog />

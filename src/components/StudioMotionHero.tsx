@@ -1,4 +1,3 @@
-import SectionProjectButton from "./SectionProjectButton";
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
 import styles from './StudioMotionHero.module.css';
 
@@ -85,13 +84,13 @@ export default function StudioMotionHero() {
     }
   };
   return <section className={`studio-motion-hero ${styles.hero}`} aria-labelledby="studio-hero-title">
-    <div className={styles.meta}><span>03 / GO CONNECTIVO</span><SectionProjectButton /></div>
+    <div className={styles.meta}><span>03 / GO CONNECTIVO</span></div>
     <div ref={stage} className={styles.stage} data-ready={ready} onPointerMove={move} onPointerLeave={reset} onPointerDown={event => { if (event.pointerType === 'touch') { const r = event.currentTarget.getBoundingClientRect(); stamp(event.clientX-r.left,event.clientY-r.top); } }}>
       <h1 id="studio-hero-title" className={styles.title} aria-label="Studio">{word.split('').map((char,i)=><span className={styles.slot} key={i} style={{'--i':i} as CSSProperties}><span ref={el=>{letters.current[i]=el;}} className={styles.letter} aria-hidden="true"><span className={styles.reel}>{[0,1,2,3].map(copy=><span key={copy}>{char}</span>)}</span></span></span>)}</h1>
       <div className={styles.trail} aria-hidden="true">{stamps.map(item=><span className={styles.stamp} key={item.id} style={{left:item.x,top:item.y,'--angle':`${item.angle}deg`} as CSSProperties}><Sticker kind={item.kind}/></span>)}</div>
-      <div className={styles.playline}><span className={styles.hint}>MOVE YOUR CURSOR. MAKE A LITTLE MAGIC.</span><span className={styles.touchHint}>TAP THE LETTERS. MAKE A LITTLE MAGIC.</span><button className={styles.play} type="button" onClick={burst} aria-label="Play studio sticker animation">PLAY <span aria-hidden="true">✳</span></button></div>
     </div>
-    <div className={styles.bottom}><h2>GOOD PEOPLE.<br/><em>GREAT BUILDS.</em></h2><p>We’re Go Connectivo. Designers, developers and curious minds building websites, apps and software that work beautifully together.</p><div className={styles.links}><a href="/process">Explore our process <span aria-hidden="true">↗</span></a><button type="button" data-contact>Start a project <span aria-hidden="true">↗</span></button></div></div>
+    <div className={styles.playline}><span className={styles.hint}>MOVE YOUR CURSOR. MAKE A LITTLE MAGIC.</span><span className={styles.touchHint}>TAP THE LETTERS. MAKE A LITTLE MAGIC.</span><button className={styles.play} type="button" onClick={burst} aria-label="Play studio sticker animation">PLAY <span aria-hidden="true">✳</span></button></div>
+    <div className={styles.bottom}><h2>GOOD PEOPLE.<br/><em>GREAT BUILDS.</em></h2><p>Designers, developers and curious minds building websites, apps and software that work beautifully together.</p><div className={styles.links}><a href="/process">Explore our process <span aria-hidden="true">↗</span></a></div></div>
     <div className={styles.foot}><span>WEB / APPS / SOFTWARE / AI</span><span>FROM THE FIRST QUESTION TO THE FINAL LAUNCH. ↓</span></div>
   </section>;
 }

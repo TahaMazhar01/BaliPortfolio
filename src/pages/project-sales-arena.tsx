@@ -3,6 +3,7 @@ import NavigationDialog from "@/components/NavigationDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import SiteHeader from "@/components/SiteHeader";
 import WorkflowDialog from "@/components/WorkflowDialog";
 import data from "@/data/pages.json";
@@ -67,7 +68,8 @@ export default function SalesArenaProject() {
             <span>Explore all work ↗</span>
           </a>
         </section>
-        <SiteFooter />
+        <StudioContactCTA />
+          <SiteFooter />
       </main>
       <NavigationDialog />
       <ProjectDialog />

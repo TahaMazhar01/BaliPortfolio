@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
-import SectionProjectButton from './SectionProjectButton';
 import styles from './ExpertiseMotionHero.module.css';
 
 const items = [
@@ -92,7 +91,7 @@ export default function ExpertiseMotionHero() {
     });
   };
   return <section ref={root} className={`expertise-motion-hero ${styles.hero}`} data-ready={ready} aria-labelledby="expertise-hero-title">
-    <div className={styles.top}><span>02 / OUR EXPERTISE</span><SectionProjectButton /></div>
+    <div className={styles.top}><span>02 / OUR EXPERTISE</span></div>
     <div className={styles.orbit} aria-label="Explore our capabilities">{items.map((item, index) =>
       <a key={item.label} ref={el => { satellites.current[index] = el; }} className={styles.satellite} href={item.href} aria-label={item.label} style={{ '--tone': index % 4 } as CSSProperties}>
         <span className={`${styles.sticker} ${item.image ? styles.photo : styles['tone' + index % 4]}`}>

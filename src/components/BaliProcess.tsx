@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import SectionProjectButton from './SectionProjectButton';
 import styles from './BaliProcess.module.css';
 
 const projects = [
@@ -104,7 +103,7 @@ export default function BaliProcess() {
   const project = projects[active];
   return <section ref={root} id="bali-process" data-static={staticMode} className={styles.root} aria-label="Built with you — real projects in motion">
     <div className={styles.stage}>
-      <header className={styles.header}><span>THE PROCESS / BUILT WITH YOU</span><SectionProjectButton /></header>
+      <header className={styles.header}><span>THE PROCESS / BUILT WITH YOU</span></header>
       <div className={styles.layout}>
         <div className={styles.copy}>
           <p className={styles.eyebrow}>CONNECTED THINKING. REAL PRODUCTS.</p>

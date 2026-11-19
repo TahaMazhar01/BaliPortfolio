@@ -1,8 +1,8 @@
 import VisualExplorations from "@/components/VisualExplorations";
-import SectionProjectButton from "@/components/SectionProjectButton";
 import Head from "next/head";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import NavigationDialog from "@/components/NavigationDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
@@ -96,8 +96,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">WEB + MOBILE + DESKTOP PLATFORM</p>
@@ -146,8 +145,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PRODUCT</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">INTELLIGENT SCHEDULING &amp; CRM</p>
@@ -196,8 +194,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">WEBSITE &amp; LEAD WORKSPACE</p>
@@ -244,8 +241,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">WORKFORCE MANAGEMENT PLATFORM</p>
@@ -294,8 +290,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">ENTERPRISE DNC COMPLIANCE &amp; LEAD VERIFICATION</p>
@@ -344,8 +339,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">TELECOM EXPENSE &amp; REPORTING MANAGEMENT</p>
@@ -393,8 +387,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">ENTERPRISE QA DESK</p>
@@ -442,8 +435,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / LIVE PLATFORM</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">DIALER, SALES &amp; LEAD MANAGEMENT CRM</p>
@@ -486,8 +478,7 @@ export default function Page() {
               <div className="work-chapter-inner">
                 <div className="work-chapter-top">
                   <span>GO CONNECTIVO / SELECTED WORK</span>
-                  <SectionProjectButton />
-                </div>
+                                  </div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">CUSTOM BUSINESS SOFTWARE</p>
@@ -513,7 +504,7 @@ export default function Page() {
             </section>
             <section className="work-chapter work-chapter-dark" id="work-sales-arena" aria-labelledby="work-title-sales-arena" style={{ "--chapter-bg": "#121022", "--chapter-order": 9 } as React.CSSProperties}>
               <div className="work-chapter-inner">
-                <div className="work-chapter-top"><span>GO CONNECTIVO / SALES GAMIFICATION</span><SectionProjectButton /></div>
+                <div className="work-chapter-top"><span>GO CONNECTIVO / SALES GAMIFICATION</span></div>
                 <div className="work-chapter-layout">
                   <div className="work-chapter-copy">
                     <p className="eyebrow">REAL-TIME PERFORMANCE. SHARED CELEBRATIONS.</p>
@@ -529,6 +520,7 @@ export default function Page() {
               <div className="chapter-cover" aria-hidden="true" />
             </section>
           </div>
+          <StudioContactCTA />
           <SiteFooter />
         </main>
         <NavigationDialog />

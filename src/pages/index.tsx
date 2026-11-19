@@ -1,4 +1,3 @@
-import SectionProjectButton from "@/components/SectionProjectButton";
 import BehindTheBuild from "@/components/BehindTheBuild";
 import ExploreReveal from "@/components/ExploreReveal";
 
@@ -6,6 +5,7 @@ import AIDashboard from "@/components/AIDashboard";
 import Head from "next/head";
 import data from "@/data/pages.json";
 import SiteFooter from "@/components/SiteFooter";
+import StudioContactCTA from "@/components/StudioContactCTA";
 import NavigationDialog from "@/components/NavigationDialog";
 import ProjectDialog from "@/components/ProjectDialog";
 import ProjectBriefDialog from "@/components/ProjectBriefDialog";
@@ -1291,8 +1291,7 @@ export default function Page() {
           >
             <div className="design-kicker">
               <span>03 / YOUR NEXT MOVE</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="design-heading">
               <h2>
                 WHAT COMES
@@ -2514,8 +2513,7 @@ export default function Page() {
           <section className="home-studio designed-section studio-glass-section" id="home-studio">
             <div className="design-kicker">
               <span>05 / THE PEOPLE BEHIND THE BUILD</span>
-              <SectionProjectButton />
-            </div>
+                          </div>
             <div className="studio-card-intro">
               <div>
                 <span className="studio-small">
@@ -2555,6 +2553,7 @@ export default function Page() {
               </ExploreReveal>)}
             </div>
           </section>
+          <StudioContactCTA />
           <SiteFooter />
         </main>
         <NavigationDialog />
