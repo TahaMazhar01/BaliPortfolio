@@ -1,5 +1,6 @@
 const nextConfig = {
   reactStrictMode: false,
+  experimental: { agentUpgrade: 'security' },
   async redirects() {
     const names = [
       "work",
