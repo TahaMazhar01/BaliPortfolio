@@ -16,10 +16,28 @@ const projects = [
   { name: 'BrandLyft', kind: 'DESIGN DEMO / CREATOR PLATFORM', description: 'A content-led landing page concept connecting brands, creators and video campaigns.', image: '/assets/web-gallery/user-brandlyft.jpg', href: '/assets/web-gallery/user-brandlyft.jpg', label: 'Put creative work in the spotlight.', demo: true },
   { name: 'Foods', kind: 'DESIGN DEMO / FOOD ORDERING', description: 'A food ordering interface concept with visual menus, product choices and a clear purchase journey.', image: '/assets/web-gallery/user-foods.jpg', href: '/assets/web-gallery/user-foods.jpg', label: 'Make the next choice feel effortless.', demo: true },
 ];
-const movie = '/assets/bali-process-scrub.mp4';
-const poster = '/assets/bali-process-poster.jpg';
+const animationAssets = {
+  mobile: {
+    movie: '/assets/bali-process-scrub.mp4',
+    poster: '/assets/bali-process-poster.jpg',
+    posterAlt: 'Bali presenting a mobile app',
+    videoLabel: 'Scroll to see Bali present a mobile app and give a thumbs-up',
+  },
+  cube: {
+    movie: '/assets/flow-cube/go-connectivo-cube-charcoal.webm',
+    poster: '/assets/flow-cube/go-connectivo-cube-charcoal-poster.png',
+    posterAlt: 'Go Connectivo robot presenting the studio logo',
+    videoLabel: 'Scroll to turn the puzzle cube and reveal Go Connectivo',
+  },
+} as const;
 
-export default function BaliProcess() {
+type BaliProcessProps = {
+  animation?: keyof typeof animationAssets;
+};
+
+export default function BaliProcess({ animation = 'mobile' }: BaliProcessProps) {
+  const mediaAssets = animationAssets[animation];
+  const movie = mediaAssets.movie;
   const root = useRef<HTMLElement>(null);
   const video = useRef<HTMLVideoElement>(null);
   const [active, setActive] = useState(0);
@@ -98,9 +116,9 @@ export default function BaliProcess() {
       document.removeEventListener('visibilitychange', schedule); document.removeEventListener('connectivo:motion', syncMotion);
       reduced.removeEventListener('change', syncMotion);
     };
-  }, []);
+  }, [movie]);
   const project = projects[active];
-  return <section ref={root} id="bali-process" data-static={staticMode} className={styles.root} aria-label="Built with you — real projects in motion">
+  return <section ref={root} id="bali-process" data-static={staticMode} className={`${styles.root} ${animation === 'cube' ? styles.cube : ''}`} aria-label="Built with you — real projects in motion">
     <div className={styles.stage}>
       <header className={styles.header}><span>THE PROCESS / BUILT WITH YOU</span></header>
       <div className={styles.layout}>
@@ -114,8 +132,8 @@ export default function BaliProcess() {
           </article>
         </div>
         <div className={styles.robot}>
-          <img className={styles.poster} src={poster} alt="Bali presenting a mobile app" style={{ opacity: ready && !staticMode && !failed ? 0 : 1 }} />
-          <video ref={video} muted playsInline preload="none" aria-label="Scroll to see Bali present a mobile app and give a thumbs-up" style={{ opacity: ready && !staticMode && !failed ? 1 : 0 }} />
+          <img className={styles.poster} src={mediaAssets.poster} alt={mediaAssets.posterAlt} style={{ opacity: ready && !staticMode && !failed ? 0 : 1 }} />
+          <video ref={video} muted playsInline preload="none" aria-label={mediaAssets.videoLabel} style={{ opacity: ready && !staticMode && !failed ? 1 : 0 }} />
         </div>
         <div className={styles.preview}>
           <div key={project.image} className={styles.glassPanel}><a className={styles.browser} href={project.href} aria-label={`Explore ${project.name}`}>

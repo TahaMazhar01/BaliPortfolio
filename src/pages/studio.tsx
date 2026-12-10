@@ -1,3 +1,4 @@
+import BaliProcess from "@/components/BaliProcess";
 import StudioContactCTA from "@/components/StudioContactCTA";
 import Head from "next/head";
 import StudioMotionHero from "@/components/StudioMotionHero";
@@ -83,6 +84,7 @@ export default function Page() {
         <main id="main">
           <StudioMotionHero />
           <WorkingTogether />
+          <BaliProcess animation="cube" />
           <section
             className="studio-section"
             id="studio"

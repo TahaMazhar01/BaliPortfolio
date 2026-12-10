@@ -38,6 +38,7 @@
 @media(max-width:700px){.robot video,.poster{top:50%;bottom:auto;transform:translate(-50%,-50%)}}
 /* More frequent project chapters, framed in frosted glass. */
 .root{height:320svh}
+.cube{background:#08090a}
 .glassPanel{position:relative;isolation:isolate;padding:18px;border:1px solid #ffffff38;border-radius:24px;background:linear-gradient(135deg,#ffffff20,#ffffff08 48%,#ff79000d);box-shadow:inset 0 1px 0 #ffffff38,0 24px 64px #0006;backdrop-filter:blur(24px) saturate(130%);-webkit-backdrop-filter:blur(24px) saturate(130%)}
 .preview::before{content:"";position:absolute;inset:8% -2% 0 12%;border-radius:50%;background:radial-gradient(ellipse at 75% 25%,#ff79002b,transparent 62%),radial-gradient(ellipse at 20% 80%,#b8d6e322,transparent 65%);filter:blur(28px);pointer-events:none;z-index:-1}
 .glassPanel .browser{background:#ffffff07;border-color:#ffffff24;box-shadow:0 10px 30px #0003}
