@@ -11,14 +11,13 @@ const projects = [
   { name: 'Quality Assurance', kind: 'WEB APP / QUALITY MONITORING', description: 'Employee evaluations, structured scorecards and team performance in one focused workspace.', image: '/assets/web-gallery/user-qa-dashboard.jpg', href: '/project-qa', label: 'Make quality part of every day.' },
   { name: 'LeadFlow CRM', kind: 'SOFTWARE / SALES OPERATIONS', description: 'Lead assignments, campaign routing and dialer sales tracking, connected for busy sales teams.', image: '/assets/web-gallery/user-leadflow-dashboard.jpg', href: '/project-leadflow', label: 'Keep your next opportunity in view.' },
   { name: 'Business CRM', kind: 'SOFTWARE / CAMPAIGN MANAGEMENT', description: 'Lead operations, campaign monitoring and filtered data exports in one clear command centre.', image: '/assets/crm/dashboard.webp', href: '/project-crm', label: 'Your operations, working together.' },
-  { name: 'Haven', kind: 'DESIGN DEMO / AI PRODUCT', description: 'A calm, landscape-led landing page direction for an AI design product.', image: '/assets/web-gallery/user-haven.jpg', href: '/assets/web-gallery/user-haven.jpg', label: 'A calmer way to introduce your product.', demo: true },
   { name: 'Railroad', kind: 'DESIGN DEMO / PRODUCTIVITY APP', description: 'An immersive product launch concept built around focus, clarity and a simple waitlist.', image: '/assets/web-gallery/user-railroad.jpg', href: '/assets/web-gallery/user-railroad.jpg', label: 'Give your next idea room to breathe.', demo: true },
   { name: 'Hydraoo', kind: 'DESIGN DEMO / FLEET SOFTWARE', description: 'A cinematic website direction for a maritime intelligence and fleet management platform.', image: '/assets/web-gallery/user-hydraoo.jpg', href: '/assets/web-gallery/user-hydraoo.jpg', label: 'Complex technology. A clear first impression.', demo: true },
   { name: 'BrandLyft', kind: 'DESIGN DEMO / CREATOR PLATFORM', description: 'A content-led landing page concept connecting brands, creators and video campaigns.', image: '/assets/web-gallery/user-brandlyft.jpg', href: '/assets/web-gallery/user-brandlyft.jpg', label: 'Put creative work in the spotlight.', demo: true },
   { name: 'Foods', kind: 'DESIGN DEMO / FOOD ORDERING', description: 'A food ordering interface concept with visual menus, product choices and a clear purchase journey.', image: '/assets/web-gallery/user-foods.jpg', href: '/assets/web-gallery/user-foods.jpg', label: 'Make the next choice feel effortless.', demo: true },
 ];
-const movie = '/assets/flow-cube/go-connectivo-cube-charcoal.webm';
-const poster = '/assets/flow-cube/go-connectivo-cube-charcoal-poster.png';
+const movie = '/assets/bali-process-scrub.mp4';
+const poster = '/assets/bali-process-poster.jpg';
 
 export default function BaliProcess() {
   const root = useRef<HTMLElement>(null);
@@ -115,8 +114,8 @@ export default function BaliProcess() {
           </article>
         </div>
         <div className={styles.robot}>
-          <img className={styles.poster} src={poster} alt="Go Connectivo robot presenting the studio logo" style={{ opacity: ready && !staticMode && !failed ? 0 : 1 }} />
-          <video ref={video} muted playsInline preload="none" aria-label="Scroll to turn the puzzle cube and reveal Go Connectivo" style={{ opacity: ready && !staticMode && !failed ? 1 : 0 }} />
+          <img className={styles.poster} src={poster} alt="Bali presenting a mobile app" style={{ opacity: ready && !staticMode && !failed ? 0 : 1 }} />
+          <video ref={video} muted playsInline preload="none" aria-label="Scroll to see Bali present a mobile app and give a thumbs-up" style={{ opacity: ready && !staticMode && !failed ? 1 : 0 }} />
         </div>
         <div className={styles.preview}>
           <div key={project.image} className={styles.glassPanel}><a className={styles.browser} href={project.href} aria-label={`Explore ${project.name}`}>

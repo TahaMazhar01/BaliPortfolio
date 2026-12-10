@@ -112,14 +112,6 @@
     "sha256": "eed892a13f246e9d67320cebf4197938b9a41a9f0a9202b724dfb745bc0bccac"
   },
   {
-    "name": "Haven",
-    "image": "assets/web-gallery/user-haven.jpg",
-    "width": 735,
-    "height": 544,
-    "providedBy": "User",
-    "sha256": "d37ac5bbd11b499e729aaebf8c52e3f999248ac1a8d1e47a0cdc965a0cfdfee6"
-  },
-  {
     "name": "Railroad",
     "image": "assets/web-gallery/user-railroad.jpg",
     "width": 1200,

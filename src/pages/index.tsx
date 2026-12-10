@@ -1,4 +1,5 @@
 import BehindTheBuild from "@/components/BehindTheBuild";
+import BaliProcess from "@/components/BaliProcess";
 import ExploreReveal from "@/components/ExploreReveal";
 
 import AIDashboard from "@/components/AIDashboard";
@@ -438,21 +439,6 @@ export default function Page() {
                           </button>
 
 
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={14}
-                            aria-label="Enlarge Haven design"
-                          >
-                            <img
-                              src="/assets/web-gallery/user-haven.jpg"
-                              alt="Haven website design reference"
-                              width={735}
-                              height={544}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
                         </div>
                         <div
                           className="web-gallery-group"
@@ -603,22 +589,6 @@ export default function Page() {
                           </button>
 
 
-                          <button
-                            type="button"
-                            className="web-gallery-card"
-                            data-gallery-source={14}
-                            aria-label="Enlarge Haven design"
-                            tabIndex={-1}
-                          >
-                            <img
-                              src="/assets/web-gallery/user-haven.jpg"
-                              alt="Haven website design reference"
-                              width={735}
-                              height={544}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </button>
                         </div>
                       </div>
                     </div>
@@ -764,7 +734,7 @@ export default function Page() {
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={15}
+                            data-gallery-source={14}
                             aria-label="Enlarge Railroad design"
                           >
                             <img
@@ -929,7 +899,7 @@ export default function Page() {
                           <button
                             type="button"
                             className="web-gallery-card"
-                            data-gallery-source={15}
+                            data-gallery-source={14}
                             aria-label="Enlarge Railroad design"
                             tabIndex={-1}
                           >
@@ -1264,6 +1234,7 @@ export default function Page() {
             </section>
           </div>
 
+          <BaliProcess />
           <section
             id="home-visuals"
             className="image-stream"
